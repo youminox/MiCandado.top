@@ -1,0 +1,196 @@
+{
+  "id": 91,
+  "slug": "como-instalar-caja-guardallaves-exterior-airbnb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Cómo Instalar una Caja Guardallaves Exterior de Forma Segura",
+  "metaDescription": "Guía práctica sobre como instalar caja guardallaves exterior pared: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "como instalar caja guardallaves exterior pared",
+  "secondaryKeywords": [
+    "como instalar caja guardallaves exterior pared",
+    "guia candados",
+    "seguridad fisica",
+    "abus 787 keygarage"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como instalar caja guardallaves exterior pared",
+  "amazonBrandsModels": [
+    "ABUS 787 KeyGarage"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "Montaje mural (4 puntos)",
+    "materialAlloy": "Fundición de zinc / Chapa de acero",
+    "securityRating": "Uso residencial y alquiler turístico",
+    "weatherRating": "Tapa protectora IP54–IP55",
+    "mechanismType": "Dial mecánico 4 ruedas reiniciable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aprender como instalar caja guardallaves exterior pared impide que un ladrón la arranque con una palanca en segundos. Fija siempre una caja mural mediante cuatro anclajes expansivos o tacos químicos de al menos 8 mm sobre hormigón o ladrillo macizo, nunca sobre madera fina o pladur, con tornillos inoxidables ocultos tras la puerta cerrada y resguardada de la lluvia.",
+  "comparisonTable": {
+    "caption": "Anclajes recomendados según el tipo de pared exterior al instalar una caja guardallaves",
+    "headers": [
+      "Tipo de muro o soporte",
+      "Anclaje técnico recomendado",
+      "Métrica mínima de tornillo",
+      "Resistencia a tracción y palanca",
+      "Precaución en exterior"
+    ],
+    "rows": [
+      [
+        "Hormigón o piedra natural",
+        "Taco metálico de expansión o anclaje de golpe",
+        "M6 – M8 x 50–60 mm",
+        "Muy Alta (sin holgura frontal)",
+        "Usar acero inoxidable A2/A4"
+      ],
+      [
+        "Ladrillo macizo o bloque",
+        "Taco de nylon de 4 zonas + tirafondo",
+        "Ø 8–10 mm (tornillo 6 mm)",
+        "Alta si evita juntas de mortero",
+        "Limpiar polvo del taladro antes"
+      ],
+      [
+        "Ladrillo hueco o termoarcilla",
+        "Taco químico con tamiz perforado",
+        "Varilla roscada M6–M8",
+        "Alta (evita rotura de tabiquillo)",
+        "No usar percusión al taladrar"
+      ],
+      [
+        "Fachada SATE / aislamiento térmico",
+        "Distanciador térmico hasta muro portante",
+        "Varilla M8 larga (120+ mm)",
+        "Media–Alta si ancla en soporte real",
+        "Sellar junta con masilla MS polímero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS 787 KeyGarage",
+      "badge": "Referencia mural robusta",
+      "bestFor": "Alojamientos turísticos (Airbnb), asistencia domiciliaria y accesos de obra",
+      "shackleSpec": "Fijación atornillada a pared con 4 puntos internos ocultos (sin arco expuesto)",
+      "securitySpec": "Carcasa maciza de fundición de zinc y código mecánico de 4 dígitos (10.000 combinaciones)",
+      "priceRange": "35 € – 52 €",
+      "keySpecs": [
+        "Aloja hasta 20 llaves estándar o unas 14 tarjetas magnéticas de acceso",
+        "Tapa frontal abatible de plástico resistente que protege los diales de la lluvia y suciedad",
+        "Palanca interna protegida para cambiar el código tras cada salida de huéspedes",
+        "Ganchos interiores integrados para colgar llaves de forma ordenada"
+      ],
+      "pros": [
+        "Sin arco exterior vulnerable a cizallas o golpes directos",
+        "Ruedas numéricas grandes y suaves que no se bloquean con facilidad por humedad",
+        "Montaje mural directo que queda enrasado contra la pared sin huecos para palanca"
+      ],
+      "cons": [
+        "Requiere taladrar la fachada (prohibido en comunidades sin permiso del portal)",
+        "Las llaves con cabezal muy grueso o mandos de garaje grandes reducen la capacidad útil"
+      ],
+      "analysis": "El ABUS 787 KeyGarage supera en solidez a cualquier caja guardallaves colgante de asa tipo candado. Al atornillarse directamente a muro mediante cuatro puntos accesibles únicamente cuando la compuerta frontal está abierta, elimina el brazo móvil que suelen cortar los ladrones con cizalla o torsión. Su carcasa de fundición metálica y su cubierta climática protegen el mecanismo mecánico de cuatro ruedas frente a heladas, polvo y lluvia.",
+      "queryES": "ABUS 787 KeyGarage caja guardallaves pared",
+      "queryUS": "ABUS 787 KeyGarage wall mount key safe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mural-vs-asa-por-que-atornillar",
+      "heading": "Caja mural atornillada frente a modelo con arco: dónde está el eslabón débil",
+      "level": 2,
+      "paragraphs": [
+        "Muchos propietarios de apartamentos turísticos optan por cajas colgantes con asa desmontable pensando en colgarlas de la reja del portal o de la manilla sin hacer agujeros. Desde el punto de vista de la seguridad física, ese formato reproduce la debilidad de un candado ligero con un cuerpo hueco muy aparatoso que facilita hacer palanca y girar el conjunto hasta fracturar el cuello de unión.",
+        "La instalación mural enrasada contra un paramento sólido reduce drásticamente el ataque por torsión. Al desaparecer el arco aéreo y ocultarse las cabezas de los tornillos en el fondo de la cámara blindada, el atacante no tiene superficie cómoda para morder con cizalla ni acceso directo a las fijaciones sin abrir primero la compuerta."
+      ],
+      "bullets": [
+        "Fijación enrasada: impide meter una barra de uña detrás de la caja si la pared es plana.",
+        "Tornillería oculta: los pernos solo quedan a la vista al introducir el código correcto y abrir la puerta.",
+        "Mayor capacidad interior útil al no estar condicionada por el mecanismo de liberación del asa."
+      ]
+    },
+    {
+      "id": "eleccion-ubicacion-clima-y-discrecion",
+      "heading": "Dónde colocar la caja en fachada: discreción, permiso y protección IP",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en Airbnb y viviendas unifamiliares es instalar la caja guardallaves justo al lado del timbre o en plena línea visual desde la acera. Eso actúa como un reclamo directo indicando qué vivienda utiliza acceso desatendido y dónde reposan las llaves de la puerta principal.",
+        "Busca un rincón sombreado, bajo un alero o dentro de un zaguan protegido, idealmente a una altura ergonómica de entre 1,40 y 1,60 metros para que huéspedes o personal de asistencia puedan leer los números sin agacharse ni usar linternas llamativas. Evita por completo exponer la caja al sol directo del sur o a chorros de lluvia constantes que resequen juntas y atasquen los rodillos."
+      ],
+      "bullets": [
+        "En comunidades de vecinos, consulta siempre los estatutos o pide autorización antes de perforar fachadas comunes.",
+        "Evita instalar sobre tuberías, canalones o cajas de registro eléctrico empotradas.",
+        "Comprueba que la tapa protectora abre sin chocar contra molduras, rejas o el marco de la puerta."
+      ],
+      "callout": {
+        "label": "Consejo de Seguridad Operativa",
+        "text": "Nunca dejes dentro de la caja guardallaves una etiqueta con la dirección exacta del piso ni el número de puerta. Si alguien fuerza la caja o ve el código, no debería poder identificar a qué vivienda pertenece esa llave."
+      }
+    },
+    {
+      "id": "instalacion-paso-a-paso-en-pared",
+      "heading": "Proceso técnico de instalación en pared paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Abre la compuerta frontal, retira las llaves o accesorios y apoya el cuerpo trasero sobre la pared para marcar los cuatro orificios con un nivel de burbuja. Perfora con broca de widia del diámetro exacto especificado por el taco —habitualmente 8 mm— utilizando taladro sin percusión si el muro es de ladrillo hueco para no reventar la pared interior del ladrillo.",
+        "Aspira o sopla el polvo del taladro antes de insertar los tacos; un taco introducido sobre serrín de ladrillo gira en vacío al apretar el tornillo y cede a la primera palanca. Emplea tornillos de cabeza ancha o arandela de acero inoxidable A2 o A4 para evitar manchas de óxido sobre la fachada y mejorar el reparto de cargas contra la chapa trasera."
+      ],
+      "bullets": [
+        "Apoya la parte trasera perfectamente plana contra el muro; si la pared es rugosa, aplica un cordón fino de sellador elástico perimetral para impedir la entrada de agua y cuchillas.",
+        "Aprieta los cuatro tornillos de manera cruzada y progresiva para no deformar la base de fundición.",
+        "Antes de cerrar definitivamente, prueba cinco veces la apertura y el cambio de combinación con la puerta abierta."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-gestion-codigos",
+      "heading": "Rotación de códigos, mantenimiento de rodillos y errores graves",
+      "level": 2,
+      "paragraphs": [
+        "Un hardware bien anclado pierde eficacia si el propietario mantiene el mismo código de fábrica o la combinación 1234 durante meses. En alquileres vacacionales, cambia los cuatro dígitos tras cada estancia o al menos tras huéspedes conflictivos, evitando secuencias evidentes como años de nacimiento o el número del portal.",
+        "Una vez cada seis meses, limpia la tapa protectora y aplica una cantidad mínima de lubricante seco de PTFE sobre los ejes de los diales giratorios. Nunca utilices aceites espesos ni grasas multiusos pegajosas en exterior, ya que atrapan arena y polvo en suspensión hasta trabar el sistema de leva interna."
+      ],
+      "bullets": [
+        "Desordena siempre los cuatro diales al cerrar la puerta; dejar el código puesto anula por completo la seguridad.",
+        "Anota la combinación vigente en un gestor cifrado por si el muelle de reseteo falla tras un cambio apresurado.",
+        "Si el portal no permite perforar la fachada, valora una cerradura inteligente interior con teclado Bluetooth o apertura remota."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo dimensionar y elegir tu caja guardallaves exterior",
+    "paragraphs": [
+      "Antes de comprar, mide la longitud total de tus llaves —especialmente si son llaves de puntos con cabezal plástico ancho o llaves de seguridad largas— para asegurar que caben dentro de la cavidad sin golpear la leva de cierre. Una caja forzada por dentro suele bloquear el pestillo desde el interior, impidiendo que la compuerta abra incluso con el código correcto.",
+      "Modelos murales consolidados como el ABUS 787 KeyGarage ofrecen una combinación equilibrada entre fundición metálica gruesa, cuatro puntos de anclaje ocultos y tapa climática. Acompañado de tacos adecuados al soporte real de tu pared y una rotación disciplinada de contraseñas, resuelve el acceso compartido sin comprometer la puerta principal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo instalar una caja guardallaves exterior con cinta de doble cara o silicona?",
+      "answer": "No. Ningún adhesivo ni masilla de montaje sustituye a la fijación mecánica en exterior. Los cambios de temperatura degradan los polímeros y un atacante puede despegar la caja entera de un tirón con una espátula o palanca en menos de diez segundos."
+    },
+    {
+      "question": "¿Qué hago si mi comunidad de vecinos prohíbe taladrar la fachada del portal?",
+      "answer": "Si no tienes autorización para anclar a la pared, evita colgar una caja con asa en puntos visibles de la calle. Es mucho más seguro instalar un bombín motorizado o cerradura inteligente en la puerta de tu vivienda o llegar a un acuerdo de custodia con un comercio cercano."
+    },
+    {
+      "question": "¿Resisten la lluvia y las heladas las cajas guardallaves mecánicas?",
+      "answer": "Los modelos con tapa protectora de goma o polímero sellado resisten la lluvia habitual, pero en zonas con heladas severas conviene instalarlas bajo un techo o soportal y lubricar los diales con PTFE seco antes del invierno para evitar que el hielo bloquee las ruedas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

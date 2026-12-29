@@ -1,0 +1,195 @@
+{
+  "id": 112,
+  "slug": "como-sacar-llave-partida-dentro-candado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-portacandados-cadenas-mantenimiento",
+  "title": "Qué Hacer si la Llave se Parte Dentro de un Candado",
+  "metaDescription": "Guía práctica sobre como sacar llave rota dentro de candado: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "como sacar llave rota dentro de candado",
+  "secondaryKeywords": [
+    "como sacar llave rota dentro de candado",
+    "guia candados",
+    "seguridad fisica",
+    "abus ps88 spray"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como sacar llave rota dentro de candado",
+  "amazonBrandsModels": [
+    "ABUS PS88 Spray"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "Universal (bombines de pines y discos)",
+    "materialAlloy": "Latón niquelado / acero en cilindros exteriores",
+    "securityRating": "Mantenimiento preventivo y extracción segura",
+    "weatherRating": "Desplazante de humedad sin grasas ni silicona",
+    "mechanismType": "Cilindros de pernos, regata y discos rotatorios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1866,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de intentar extraer una llave partida, comprueba que el rotor esté en posición neutra (0°) y aplica un lubricante específico no graso para cerraduras. Si asoma un milímetro, tira en línea recta con pinzas finas; si quedó al ras dentro, usa una hoja fina de sierra de calar o un extractor espiral enganchando los dientes hacia fuera, evitando pegamentos o taladros.",
+  "comparisonTable": {
+    "caption": "Guía rápida de actuación según posición de la llave rota y tipo de cilindro",
+    "headers": [
+      "Escenario del problema",
+      "Herramienta recomendada",
+      "Viabilidad de rescate",
+      "Qué NO hacer nunca"
+    ],
+    "rows": [
+      [
+        "Asoma 1–3 mm en rotor alineado (0°)",
+        "Alicates de punta fina + spray limpio (ABUS PS88)",
+        "Muy alta (extracción en 1–2 min)",
+        "Girar haciendo palanca con la punta"
+      ],
+      [
+        "Rotura al ras en bombín de pines (0°)",
+        "Hoja de sierra de calar fina invertida o gancho extractor",
+        "Alta con paciencia y lubricación limpia",
+        "Empujar el trozo hacia el fondo del rotor"
+      ],
+      [
+        "Llave partida con rotor girado (30–90°)",
+        "Alinear primero el rotor a 0° con la cabeza rota o destornillador fino",
+        "Media (los pines bloquean la salida si está girado)",
+        "Tirar a lo bruto sin devolver el bombín al punto neutro"
+      ],
+      [
+        "Cilindro de discos (XPlus / Granit) atascado",
+        "Alineador plano de discos + servicio técnico / corte controlado",
+        "Baja de forma casera si los discos giraron",
+        "Echar pegamento rápido o aceites densos de cocina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS PS88 Spray",
+      "badge": "Lubricante Técnico de Cerrajería",
+      "bestFor": "Desatascar bombines de candados exteriores, persianas metálicas, anclajes y cerraduras",
+      "shackleSpec": "Cánula aplicadora de precisión · bote compacto 50 ml / 125 ml",
+      "securitySpec": "Fórmula sin grasas, sin siliconas y no resinosa específica para cilindros",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Limpiador y lubricante no graso formulado específicamente para cilindros de precisión",
+        "Disuelve restos de óxido ligero, salitre y suciedad compactada sin crear pasta abrasiva",
+        "Desplaza la humedad en candados expuestos a lluvia en portones, cadenas y cortinas metálicas",
+        "Incluye cánula fina para dirigir el producto al fondo del bocallave sin manchar"
+      ],
+      "pros": [
+        "No atrae polvo ni arena como los aceites espesos o las grasas multiuso",
+        "Libera los pernos y muelles agarrotados facilitando que el fragmento de llave salga sin trabarse",
+        "Previene futuras roturas de llave si se aplica dos veces al año en exterior"
+      ],
+      "cons": [
+        "Precio por mililitro superior a aerosoles multiuso genéricos de ferretería",
+        "No repara piezas mecánicas rotas ni sustituye a un extractor físico si el fragmento ya está partido"
+      ],
+      "analysis": "Más de la mitad de las roturas de llave en candados exteriores ocurren por exactamente el mismo motivo: un cilindro reseco, oxidado por la lluvia o empastado con aceite inadecuado que obliga a aplicar demasiada fuerza de giro. El spray ABUS PS88 actúa en dos frentes: cuando la llave ya se ha partido, una aplicación precisa con su cánula ayuda a despegar los pines sucios que están mordiendo los dientes del fragmento roto para poder deslizarlo hacia fuera sin resistencia extra. A diferencia de las grasas densas, la vaselina o los aceites multiuso tradicionales —que con el tiempo se resinifican y atrapan polvo como una lija dentro del bombín—, el PS88 es una solución limpia sin siliconas ni resinas que protege muelles, discos y pernos en anclajes de moto, candados de persianas o cortinas metálicas y cerraduras a la intemperie.",
+      "queryES": "ABUS PS88 spray lubricante cerraduras",
+      "queryUS": "ABUS PS88 lock spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-previo-alineacion-rotor",
+      "heading": "Primer paso obligatorio: comprobar la posición del rotor antes de tirar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas como sacar llave rota dentro de candado, el instinto inmediato suele ser intentar pellizcar el metal con cualquier aguja o empujar el trozo restante esperando que el candado abra. Antes de tocar nada, observa la orientación de la ranura del bocallave: ¿está vertical en su posición de reposo (0°), o la llave se partió a medio giro, dejando el rotor inclinado 30°, 45° o 90°?",
+        "Este detalle técnico marca la diferencia entre sacar la pieza en treinta segundos o bloquearla de por vida. En cualquier bombín de pernos tradicional, los contrapines mantienen una muesca de seguridad en los dientes de la llave que solo permite extraerla cuando el rotor regresa exactamente a su punto neutro (donde la llave entra y sale normalmente). Si el cilindro quedó girado, primero debes devolverlo suavemente a 0° usando la propia cabeza partida o un destornillador plano fino sin forzar."
+      ],
+      "bullets": [
+        "Si el candado está abierto o suelto (no cerrado en una cadena), colócalo con el bocallave mirando hacia abajo para aprovechar la gravedad.",
+        "Ilumina el interior con una linterna de móvil para ver si el fragmento está al ras o hundido varios milímetros.",
+        "No metas la parte de la llave que conservas en la mano golpeándola hacia dentro: solo encajarás más el trozo partido."
+      ]
+    },
+    {
+      "id": "metodo-limpio-extraccion-segun-profundidad",
+      "heading": "Métodos seguros para extraer el fragmento paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Una vez verificado el punto neutro del rotor, aplica un par de pulverizaciones breves de un spray específico sin grasas ni resinas (como el ABUS PS88) y espera un minuto a que penetre por los pernos. Si el extremo partido sobresale al menos uno o dos milímetros del bocallave, sujétalo con unos alicates de punta muy fina o pinzas de precisión y tira recto hacia fuera, sin balancear arriba y abajo para no partir la rebaba restante.",
+        "Si la fractura quedó completamente al ras o metida dentro del canal, necesitarás una herramienta fina con diente de arrastre. El recurso casero más eficaz es una hoja estrecha de segueta o sierra de calar para metal (recortada longitudinalmente si es demasiado ancha): introdúcela junto al lomo liso o en el espacio libre sobre los dientes de la llave con los dientes de la sierra apuntando hacia ti y hacia arriba, gírala levemente para morder el latón de la llave partida y extráela tirando en ángulo recto. Alternativamente, dos agujas rígidas o clips acerados introducidos por ambos lados pueden hacer efecto pinza si el perfil del canal es ancho."
+      ],
+      "bullets": [
+        "Orientación de la hoja de sierra: los dientes deben mirar hacia fuera para enganchar al tirar, nunca hacia el fondo.",
+        "Usa guantes y gafas si cortas una hoja de sierra de calar para ajustarla al ancho del bocallave.",
+        "Si el candado ya está desbloqueado en un portacandados, ábrelo primero con la parte restante si logra llegar al último perno, y trabaja con el candado en una mesa."
+      ],
+      "callout": {
+        "label": "Por qué falla el truco del pegamento rápido",
+        "text": "Aplicar cianoacrilato (pegamento instantáneo) en la punta de la llave rota para unirla dentro del bombín es la causa número uno de condena definitiva del candado: por capilaridad el líquido se filtra entre el rotor y el cuerpo y suelda los pines para siempre."
+      }
+    },
+    {
+      "id": "errores-que-destruyen-el-bombim",
+      "heading": "Cuatro errores frecuentes que arruinan el candado por completo",
+      "level": 2,
+      "paragraphs": [
+        "Además del pegamento rápido, existe la tentación de emplear el trozo de silicona caliente derretida de una barra de pistola térmica. Aunque es menos destructivo que el cianoacrilato, en bocallaves estrechos rara vez logra adherencia suficiente sobre un metal lubricado y frío, y si se cuela hacia el primer perno empeora el atasco. Tampoco intentes taladrar el cilindro a pulso si nunca lo has hecho: una broca mal guiada suele partirse dentro del acero endurecido antitaladro de los candados medios y altos, bloqueando incluso al cerrajero.",
+        "Otro fallo muy extendido ocurre después de sacar la llave o cuando notas que un candado empieza a ir duro en una persiana o cortina metálica: rociar grasa consistente, aceite de cocina o lubricantes multiuso inadecuados. Esos productos ablandan el atasco el primer día, pero retienen polvo ambiental y acaban cementando los muelles en pocos meses, preparando la siguiente rotura de llave."
+      ],
+      "bullets": [
+        "Jamás uses cianoacrilato ni resinas epoxi dentro del cilindro.",
+        "Evita golpear el cuerpo del candado con un martillo si tiene cierre por bolas: no suelta la llave y puede dañar el muelle interno.",
+        "No fuerces una llave ligeramente doblada o agrietada en su cuello; en cuanto notes torsión, pasa inmediatamente a la copia de repuesto."
+      ]
+    },
+    {
+      "id": "cilindros-de-discos-y-cuando-toca-cortar",
+      "heading": "Qué cambia en cilindros de discos (XPlus / Granit) y cuándo cortar el candado",
+      "level": 2,
+      "paragraphs": [
+        "En candados de alta seguridad con cilindro de discos rotatorios (como los ABUS Plus/XPlus, Kryptonite de disco o cadenas homologadas SRA), sacar una llave partida resulta mucho más complejo que en un bombín de latón de 5 pines. Al partirse la llave, los discos internos pueden quedar girados en ángulos distintos sin muelles que los devuelvan a cero, impidiendo cualquier extracción directa con una sierra fina.",
+        "Si tras alinear visualmente los discos con una pletina metálica estrecha y lubricar con spray limpio el fragmento no sale, o si el candado cerró una reja, trastero o cadena anclada a un punto fijo de moto y necesitas recuperarlo con urgencia, la vía más rápida y segura es acudir a un cerrajero profesional (que dispone de extractores espirales templados) o realizar un corte controlado con radial o amoladora con disco fino para metal, protegiendo siempre chispas y pintura cercana."
+      ],
+      "bullets": [
+        "En candados de discos, guarda siempre la tarjeta de código para pedir duplicados originales en lugar de copias malas en ferretería.",
+        "Muchas llaves se rompen porque el arco o el portacandados ejercen tensión lateral: empuja o alinea la puerta antes de girar la llave.",
+        "Si vas a cortar con radial, recuerda que un candado con doble bloqueo por bolas exige realizar dos cortes en el arco o atacar el pasador."
+      ],
+      "callout": {
+        "label": "Prevención en menos de 10 segundos al año",
+        "text": "Aplica un spray seco específico de cerrajería cada seis meses en candados exteriores, anclajes al suelo y cerraduras de trastero, y no uses nunca la llave como tirador para abrir una puerta o persiana pesada."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hacer después de extraer la llave para que no vuelva a partirse",
+    "paragraphs": [
+      "Una vez recuperado el trozo partido, no intentes seguir utilizando el candado con una copia desgastada obtenida a partir de las dos mitades pegadas con cinta: las rebabas y desviaciones de décimas de milímetro fuerzan los pines y aceleran la fatiga del latón. Utiliza siempre tu llave de repuesto original de fábrica y encarga duplicados sobre ella en una cerrajería especializada, o pide una llave nueva mediante la tarjeta de código del fabricante en cilindros de alta seguridad.",
+      "Acto seguido, realiza una limpieza interna completa del bombín aplicando ABUS PS88 o un lubricante técnico equivalente sin grasas ni siliconas mientras introduces y sacas la llave sana varias veces para arrastrar virutas de latón y óxido residual. Si el candado está instalado en exterior (verjas, anclajes al suelo o cortinas metálicas), considera colocar un modelo con tapa antipolvo en el bocallave o un protector de goma para aislarlo del agua y el polvo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar imán de neodimio para sacar una llave rota del candado?",
+      "answer": "En la gran mayoría de candados no funciona. Casi todas las llaves estándar están fabricadas en latón o alpaca (aleaciones de cobre, zinc y níquel) que no son ferromagnéticas, por lo que un imán no las atrae. Además, los pines y el contacto físico mantienen el trozo retenido."
+    },
+    {
+      "question": "¿Es recomendable usar WD-40 multiuso clásico o aceite 3 en 1 para sacar la llave?",
+      "answer": "De urgencia un spray penetrante ligero ayuda a desplazar suciedad momentáneamente para extraer la pieza, pero no es lo ideal como lubricante permanente porque con el tiempo deja residuo que atrapa polvo en los muelles. Después conviene limpiar y proteger con un spray específico de cerrajería sin grasas como ABUS PS88."
+    },
+    {
+      "question": "¿Cómo evito que la llave se parta cuando el candado de la persiana va muy duro?",
+      "answer": "Comprueba primero si la persiana metálica o el portacandados están haciendo fuerza lateral sobre el arco del candado: alivia el peso o presiona la hoja antes de girar la llave. Nunca tires de la puerta agarrando la llave puesta ni fuerces el giro si notas un tope seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-suelo-pared-moto-bicicleta",
+    "mejores-portacandados-aldabas-anticizalla-cadenas",
+    "abus-granit-wba-100-anclaje-analisis",
+    "urban-security-ur55-anclaje-analisis"
+  ]
+}

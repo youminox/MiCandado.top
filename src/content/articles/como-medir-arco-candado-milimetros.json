@@ -1,0 +1,198 @@
+{
+  "id": 89,
+  "slug": "como-medir-arco-candado-milimetros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-alta-seguridad-exteriores",
+  "title": "Cómo Medir el Diámetro y Luz Interior del Arco en Milímetros",
+  "metaDescription": "Guía práctica sobre como medir arco candado milimetros: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "como medir arco candado milimetros",
+  "secondaryKeywords": [
+    "como medir arco candado milimetros",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 140eurd"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como medir arco candado milimetros",
+  "amazonBrandsModels": [
+    "Master Lock 140EURD"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "4–14 mm",
+    "materialAlloy": "Acero cementado / Carburo de boro",
+    "securityRating": "UNE-EN 12320 CEN 1–6",
+    "weatherRating": "IP54–IP67 (según cuerpo)",
+    "mechanismType": "Arco abierto, largo o semioculto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1659,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Saber como medir arco candado milimetros evita comprar un cierre incompatible con tu portacandados o cadena. Las cotas críticas son cuatro: anchura del cuerpo (A), diámetro del arco (B), altura interior (C) y anchura entre patas (D). Mide con calibre y deja entre 1 y 2 mm de holgura sin regalar espacio a palancas o cizallas.",
+  "comparisonTable": {
+    "caption": "Guía de dimensiones del arco según aplicación y nivel de riesgo",
+    "headers": [
+      "Aplicación real",
+      "Diámetro de arco (B)",
+      "Luz vertical habitual (C)",
+      "Luz horizontal (D)",
+      "Nivel de resistencia típico"
+    ],
+    "rows": [
+      [
+        "Equipaje TSA007 y maletas",
+        "3 – 4 mm",
+        "15 – 22 mm",
+        "10 – 15 mm",
+        "Básico (disuasión ligera)"
+      ],
+      [
+        "Taquillas / casilleros y cajas de herramientas",
+        "5 – 7 mm",
+        "20 – 26 mm",
+        "18 – 24 mm",
+        "CEN 1 – CEN 2 (uso interior)"
+      ],
+      [
+        "Trasteros, cancelas y portacandados residenciales",
+        "8 – 10 mm",
+        "24 – 38 mm",
+        "20 – 28 mm",
+        "CEN 3 – CEN 4 (acero cementado)"
+      ],
+      [
+        "Persianas / cortinas metálicas y cadenas de moto",
+        "11 – 14 mm",
+        "22 – 32 mm (compacto)",
+        "20 – 28 mm",
+        "CEN 5 – CEN 6 (carburo de boro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 140EURD",
+      "badge": "Referencia clásica de 40 mm",
+      "bestFor": "Taquillas, casilleros escolares, cajas de herramientas y cuadros eléctricos",
+      "shackleSpec": "Arco de acero endurecido de 6 mm de diámetro y luz de 22 x 21 mm",
+      "securitySpec": "Nivel 5/10 Master Lock (uso ligero-medio en interior y exterior cubierto)",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Cuerpo sólido de latón de 40 mm resistente a la corrosión",
+        "Arco de 6 mm compatible con la gran mayoría de armellas de taquilla",
+        "Cilindro de 4 pitones con buena tolerancia al uso diario",
+        "Incluye 2 llaves de serreta fáciles de duplicar"
+      ],
+      "pros": [
+        "Proporción equilibrada entre grosor de 6 mm y luz interior compacta",
+        "Latón macizo que no se oxida en vestuarios húmedos",
+        "Encaja sin forzar en pestillos estrechos donde un arco de 8 mm no entra"
+      ],
+      "cons": [
+        "No apto para portones de calle ni ataques con cizalla de brazo largo",
+        "Bloqueo por pestillo simple en lugar de doble bola templada"
+      ],
+      "analysis": "El Master Lock 140EURD ilustra perfectamente por qué medir el arco en milímetros marca la diferencia antes de pasar por caja. Con un cuerpo de 40 mm, su arco de acero endurecido de 6 mm de diámetro ofrece una luz vertical de 22 mm y horizontal de 21 mm. Esa geometría lo convierte en el estándar de referencia para taquillas o casilleros metálicos, arcones y maletas rígidas donde un candado de 10 mm jamás atravesaría el orificio de la chapa.",
+      "queryES": "Master Lock 140EURD candado laton 40mm",
+      "queryUS": "Master Lock 140EURD brass padlock 40mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nomenclatura-estandar-a-b-c-d",
+      "heading": "Las cuatro cotas universales del candado: A, B, C y D",
+      "level": 2,
+      "paragraphs": [
+        "Los catálogos técnicos de fabricantes como ABUS, Master Lock o IFAM utilizan un sistema de letras normalizado para expresar las dimensiones de cualquier candado sin ambigüedades. Entender estas cuatro cotas en milímetros es indispensable porque la medida comercial del título —por ejemplo, un candado de 40 o 50 mm— hace referencia únicamente al ancho total del cuerpo metálico y nunca al grosor real del arco ni a su espacio libre.",
+        "La cota A corresponde a la anchura del cuerpo; la cota B indica el diámetro de la barra del arco; la cota C mide la luz vertical interior desde el borde superior del cuerpo hasta la cara interna de la curva del arco cerrado; y la cota D refleja la luz horizontal interior entre las dos patas paralelas del arco. Confundir la medida exterior total con la luz útil interior es la causa principal de devoluciones al instalar cerraduras en armellas gruesas."
+      ],
+      "bullets": [
+        "Cota A (Ancho del cuerpo): determina el volumen de metal que protege los canales internos y si el candado tropieza con marcos o molduras laterales.",
+        "Cota B (Diámetro del arco): define tanto el nivel de resistencia al corte con cizalla o radial/amoladora como el límite máximo del orificio donde debe entrar.",
+        "Cota C (Altura libre interior): marca cuánto espacio vertical queda disponible cuando el arco está cerrado y bloqueado.",
+        "Cota D (Anchura libre interior): controla si dos solapas gruesas, dos eslabones de cadena o un pasador doble caben lado a lado entre ambas patas."
+      ]
+    },
+    {
+      "id": "como-medir-paso-a-paso-herramientas",
+      "heading": "Protocolo paso a paso para medir el punto de anclaje con precisión",
+      "level": 2,
+      "paragraphs": [
+        "Para acertar a la primera, no midas un candado viejo que ya estaba puesto si quieres mejorar su seguridad; mide directamente el herraje, la armella, la cadena o la orejeta de la persiana o cortina metálica. Utiliza un calibre o pie de rey digital o analógico, ya que una cinta métrica de tela o un metro de carpintero redondean fácilmente 1,5 mm por paralaje, margen suficiente para que un arco de acero cementado de 10 mm no pase por un taladro de 9,5 mm.",
+        "Introduce las mordazas interiores del calibre dentro del orificio del portacandados y toma el diámetro mínimo real. Después, cierra manualmente las dos piezas que deben quedar abrazadas y mide el espesor combinado en milímetros para confirmar que tanto la luz vertical (C) como la luz horizontal (D) del futuro candado asimilan ese volumen sin presionar el mecanismo de cierre."
+      ],
+      "bullets": [
+        "Mide el diámetro interior del ojal en dos direcciones perpendiculares por si está ovalado por golpes o desgaste.",
+        "Resta 1 mm al diámetro del agujero para obtener el diámetro máximo admisible del arco (cota B) sin rozamientos forzados.",
+        "Verifica el grosor sumado de la chapa o de los dos eslabones de cadena para validar la luz vertical (C) mínima necesaria.",
+        "Comprueba la profundidad libre alrededor del herraje por si una carcasa de candado ancho choca contra el marco de la puerta."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Cerrajería",
+        "text": "Elige siempre el arco más grueso que pase por tu herraje dejando entre 1 y 2 mm de holgura, y con la luz vertical más corta posible. Cada milímetro sobrante de luz expone acero desnudo frente a cuñas, palancas y mordazas de cizalla."
+      }
+    },
+    {
+      "id": "materiales-arco-vs-grosor-real",
+      "heading": "Diámetro frente a metalurgia: por qué 10 mm no siempre cortan igual",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar fichas técnicas verás arcos de idéntico diámetro con comportamientos radicalmente distintos ante herramientas manuales y eléctricas. Un arco de acero dulce o acero inoxidable AISI 316 de 8 mm se corta con relativa facilidad usando una cizalla mediana, pero ofrece una defensa imbatible frente a la corrosión marina donde el acero al carbono se gripa.",
+        "Por el contrario, los candados certificados UNE-EN 12320 en grados CEN 4, 5 y 6 utilizan aceros cementados endurecidos superficialmente por encima de 60 HRC o aleaciones de carburo de boro. Esta dureza obliga a emplear discos abrasivos o de diamante en una radial o amoladora y protege el arco frente a sierras de arco manuales y mordazas hidráulicas compactas."
+      ],
+      "bullets": [
+        "Acero inoxidable AISI 316: prioriza resistencia extrema a la salinidad y lluvia (IP66/IP67) frente a dureza pura al corte.",
+        "Acero cementado templado: núcleo tenaz que no parte por golpe de martillo combinado con corteza exterior muy dura.",
+        "Aleación de carburo de boro: estándar habitual en alta seguridad contra cizallas manuales y cortapernos."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-arcos-largos-y-shrouded",
+      "heading": "Errores críticos al elegir arcos largos, estrechos o semicubiertos",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido al buscar seguridad es comprar un candado de arco largo por comodidad al cerrar y dejar 40 o 50 mm de luz vertical al aire. Ese espacio permite introducir una barra de uña o un gato hidráulico pequeño y someter el cuerpo del candado a tracción pura. Si necesitas alcanzar dos puntos alejados, es más seguro usar un pasador robusto o un candado de arco protegido (shrouded) que un arco largo expuesto.",
+        "También conviene comprobar si el arco tiene doble bloqueo por bolas de acero endurecido o un simple pestillo accionado por muelle. En arcos superiores a 8 mm destinados a exteriores o almacenes, el doble bloqueo impide que el atacante inserte una lámina metálica (shim) o rompa un único punto de retención mediante torsión."
+      ],
+      "bullets": [
+        "Evita comprar un candado de arco largo si la armella acepta uno de luz corta de 20 a 25 mm.",
+        "En cadenas de seguridad, mide el paso interior del eslabón: muchas cadenas cementadas de 10 mm solo admiten arcos de 11 o 12 mm como máximo.",
+        "Si optas por un candado de arco semicubierto (hombros altos), comprueba que la orejeta del portacandados sobresalga lo suficiente para entrar en la ranura superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo interpretar el tallaje antes de comprar tu próximo candado",
+    "paragraphs": [
+      "Antes de decidirte por un modelo concreto, anota en un papel las cuatro cotas medidas directamente sobre tu puerta, taquilla o cadena. Si el herraje admite un arco de 6 mm como el del Master Lock 140EURD y está dentro de un vestuario vigilado, no tiene sentido forzar una reforma metálica. En cambio, si el portacandados solo acepta 5 mm en una puerta de trastero comunitario, el cuello de botella real es el propio herraje.",
+      "Cuando el objetivo sea proteger un bien valioso en exterior, sustituye primero la armella endeble por una pletina de acero endurecido con taladro de 12 a 14 mm. De ese modo podrás instalar un candado de discos giratorios sin muelles, doble bloqueo por bolas y arco corto de acero cementado o carburo de boro ajustado al milímetro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El tamaño de 40 mm o 50 mm en el nombre de un candado indica el ancho del arco?",
+      "answer": "No. Ese número en milímetros indica la anchura exterior del cuerpo metálico del candado (cota A). Un candado de 40 mm suele llevar un arco de entre 6 y 7 mm de diámetro, mientras que uno de 50 mm suele equipar arcos de 8 a 10 mm según la gama."
+    },
+    {
+      "question": "¿Cuánta holgura debo dejar entre el diámetro del arco y el agujero del portacandados?",
+      "answer": "La tolerancia ideal es de entre 1 y 2 milímetros. Por ejemplo, para un ojal de 12 mm conviene un arco de 10 u 11 mm. Dejar menos de 0,5 mm puede bloquear el cierre si la puerta dilata en verano o acumula pintura, mientras que dejar más de 4 mm facilita la inserción de herramientas de corte o palanca."
+    },
+    {
+      "question": "¿Puedo medir un candado con una regla escolar si no tengo pie de rey?",
+      "answer": "Sirve para estimar la luz interior (cotas C y D), pero resulta imprecisa para el diámetro del arco (cota B) porque la curvatura cilíndrica engaña a simple vista. Como alternativa casera fiable, prueba brocas de metal de 6, 8, 10 o 12 mm dentro del agujero de tu portacandados para conocer exactamente qué diámetro máximo pasa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-alta-seguridad-exterior",
+    "mejores-candados-impermeables-lluvia-antioxido",
+    "abus-granit-37-55",
+    "candados-master-lock-modelos-gamas"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 76,
+  "slug": "como-funciona-tecnologia-algopin-offline",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-inteligentes-biometricos",
+  "title": "Cómo Funcionan los Códigos PIN Temporales Offline sin Wi-Fi",
+  "metaDescription": "Guía práctica sobre como funciona algopin offline candados: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "como funciona algopin offline candados",
+  "secondaryKeywords": [
+    "como funciona algopin offline candados",
+    "guia candados",
+    "seguridad fisica",
+    "igloohome smart padlock 2"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como funciona algopin offline candados",
+  "amazonBrandsModels": [
+    "Igloohome Smart Padlock 2"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "10 mm (acero endurecido desmontable)",
+    "materialAlloy": "Aleación de zinc, acero inoxidable y policarbonato sellado",
+    "securityRating": "Cifrado AES / algoPIN offline + bloqueo antimanipulación",
+    "weatherRating": "Certificación IP66/IP67 frente a lluvia intensa y polvo",
+    "mechanismType": "Teclado numérico algoPIN + Bluetooth BLE + reloj RTC interno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1751,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tecnología algoPIN offline genera códigos PIN temporales a distancia sin que el candado necesite Wi-Fi ni tarjeta SIM. Funciona mediante una semilla criptográfica compartida durante el emparejamiento inicial y un reloj interno de precisión (RTC): el servidor calcula el código para una franja horaria concreta y el candado lo valida matemáticamente de forma local.",
+  "comparisonTable": {
+    "caption": "Comparativa de arquitecturas de acceso remoto en candados y cajas inteligentes",
+    "headers": [
+      "Tecnología de Acceso",
+      "Requiere Internet en el Candado",
+      "Códigos Temporales a Distancia",
+      "Autonomía Típica de Batería",
+      "Latencia y Punto Crítico"
+    ],
+    "rows": [
+      [
+        "algoPIN Offline (Criptografía + RTC)",
+        "No (solo Bluetooth inicial y sincronizaciones puntuales)",
+        "Sí (1 uso, por horas, días o recurrentes)",
+        "9 a 12 meses (batería CR2 o AA/litio)",
+        "Cero dependencia de router; requiere controlar deriva del reloj"
+      ],
+      [
+        "Bluetooth BLE Puro (Sin PIN algorítmico)",
+        "No",
+        "Solo enviando llave digital al móvil del invitado (requiere app)",
+        "10 a 14 meses",
+        "Obliga al usuario final a instalar aplicación y estar junto al cierre"
+      ],
+      [
+        "Wi-Fi Directo o Puente (Bridge)",
+        "Sí (router cercano estable 24/7)",
+        "Sí (revocación y registro instantáneos en la nube)",
+        "2 a 5 meses (alto consumo Wi-Fi)",
+        "Si cae el router o hay corte eléctrico pierdes la gestión remota"
+      ],
+      [
+        "Combinación Mecánica de 4 Diales",
+        "No",
+        "No (código fijo hasta cambio presencial)",
+        "Ilimitada (sin pilas)",
+        "Exige cambiar el código manualmente en el lugar tras cada visita"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Igloohome Smart Padlock 2",
+      "badge": "Referencia en algoPIN Offline",
+      "bestFor": "Trasteros, puertas de obra, alquileres vacacionales y portones sin cobertura Wi-Fi",
+      "shackleSpec": "10 mm Ø · arco corto y largo intercambiable de acero endurecido",
+      "securitySpec": "IP66/IP67 · Bloqueo temporal tras intentos erróneos · Cifrado AES",
+      "priceRange": "115 € – 155 €",
+      "keySpecs": [
+        "Genera códigos PIN de un solo uso, por duración (horas/días) y recurrentes totalmente offline",
+        "Arco macizo de acero endurecido de 10 mm y cuerpo sellado frente a lluvia y polvo",
+        "Puerto de alimentación de emergencia USB-C / batería externa por si se agota la pila CR2"
+      ],
+      "pros": [
+        "Permite dar acceso desde otro país a un repartidor o técnico sin tener Wi-Fi en el local",
+        "El invitado solo teclea un número; no necesita descargar ninguna app ni tener cuenta",
+        "Diseño robusto apto para intemperie real con tapa protectora e indicadores LED claros"
+      ],
+      "cons": [
+        "Un PIN ya generado sigue siendo válido durante su ventana temporal si el candado no se conecta por Bluetooth para revocarlo",
+        "La pila CR2 no es tan universal como una AA en tiendas de barrio, aunque dura cerca de un año"
+      ],
+      "analysis": "Cuando se analiza como funciona algopin offline candados en uso real, el Igloohome Smart Padlock 2 ilustra perfectamente por qué esta tecnología ha ganado terreno frente a los candados puramente Bluetooth o Wi-Fi. En lugar de depender de un router cercano —inexistente en un garaje subterráneo, una finca rural o una caseta de obra—, el candado integra un microcontrolador cifrado, un reloj en tiempo real (RTC) y un teclado capacitivo resistente al agua. Desde la app de gestión puedes emitir un PIN válido únicamente el martes de 10:00 a 12:00 sin estar cerca del candado. En el plano físico suma un arco de acero endurecido de 10 mm intercambiable y sellado IP66/IP67, superando claramente en robustez a los candados biométricos ligeros de interior.",
+      "queryES": "Igloohome Smart Padlock 2",
+      "queryUS": "Igloohome Smart Padlock 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-matematica-detras-del-algopin-offline",
+      "heading": "La matemática detrás del algoPIN: semilla secreta y reloj interno RTC",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista parece magia que puedas crear un código válido para hoy entre las 16:00 y las 18:00 desde tu teléfono en otra ciudad y que un candado sin antena Wi-Fi ni tarjeta SIM lo reconozca al instante. El secreto no está en ninguna conexión oculta, sino en una arquitectura criptográfica simétrica muy similar a la de los tokens bancarios OTP (One-Time Password), adaptada para durar horas, días o ciclos semanales.",
+        "Durante el emparejamiento inicial por Bluetooth junto al candado, el servidor seguro y el microcontrolador del candado intercambian una semilla criptográfica única (una clave privada larga) y sincronizan un reloj interno de cuarzo en tiempo real (RTC) alimentado por la batería principal. A partir de ese instante, tanto el servidor en la nube como el candado comparten las mismas dos variables: el secreto inicial y la hora UTC exacta. Cuando solicitas en la aplicación un PIN temporal, el servidor cifra los parámetros de fecha de inicio, duración y tipo de permiso con esa semilla, obteniendo un código numérico de 8 o 9 dígitos que nunca necesita enviarse al candado."
+      ],
+      "bullets": [
+        "Validación local: cuando el usuario teclea el código en el teclado del candado, el chip ejecuta la operación inversa usando su hora RTC y su semilla interna.",
+        "Ventana verificada: si la firma matemática coincide y la hora actual del reloj interno cae dentro del intervalo codificado, el motor libera el arco.",
+        "Privacidad física: no hay bases de datos de usuarios viajando por el aire ni vulnerabilidad por caída de red móvil."
+      ]
+    },
+    {
+      "id": "tipos-de-codigos-y-limitacion-de-revocacion",
+      "heading": "Tipos de códigos offline y el límite real frente a un candado Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Los sistemas basados en algoPIN suelen ofrecer cuatro familias de códigos: permanentes (útiles para propietarios o personal fijo), de duración definida (perfectos para alquileres de fin de semana o contratas de obra), de un solo uso (caducan tras la primera apertura dentro de una ventana de horas) y recurrentes (por ejemplo, todos los miércoles de 09:00 a 13:00 para mantenimiento o limpieza).",
+        "Sin embargo, todo experto en seguridad física debe conocer la limitación inherente a operar completamente desconectado: la revocación instantánea a distancia. Si envías un PIN válido de lunes a viernes y decides cancelarlo el martes por la tarde desde otra ciudad, el candado no lo sabrá hasta que tú (u otro móvil autorizado con la app) os acerquéis al rango Bluetooth para sincronizar una lista negra interna, o salvo que instales un puente Wi-Fi adicional cerca de la puerta. De igual modo, el registro de aperturas se almacena en la memoria local del candado y se descarga al móvil en la siguiente sincronización BLE."
+      ],
+      "bullets": [
+        "PIN de un solo uso: el chip registra localmente ese token como consumido tras abrir la primera vez para impedir reutilizaciones.",
+        "PIN por duración: ideal para estancias acotadas; cuanto más corto sea el margen horario, menor exposición si alguien comparte el número.",
+        "Sincronización periódica: pasar cada pocos meses por Bluetooth mantiene calibrado el reloj interno RTC frente a microderivas del cristal de cuarzo."
+      ],
+      "callout": {
+        "label": "Nota Técnica sobre Sincronización",
+        "text": "Los relojes internos RTC acumulan una pequeña deriva térmica de unos pocos segundos al mes. Conviene acercar el móvil del administrador cada 3–6 meses para reajustar la hora por Bluetooth y evitar desfases en códigos ajustados al minuto."
+      }
+    },
+    {
+      "id": "seguridad-frente-a-fuerza-bruta-y-bateria-agotada",
+      "heading": "Defensas contra fuerza bruta, ataques físicos y fallo de batería",
+      "level": 2,
+      "paragraphs": [
+        "Una duda razonable es si alguien puede quedarse frente al candado probando números al azar hasta acertar un código temporal. Para neutralizarlo, dispositivos serios como el Igloohome Smart Padlock 2 utilizan códigos de 8 a 9 dígitos combinados con bloqueo de seguridad antimanipulación: tras cinco intentos erróneos consecutivos, el teclado queda inhabilitado durante varios minutos y puede emitir avisos visuales o acústicos según el modelo.",
+        "En el plano mecánico y eléctrico, la fiabilidad de un candado offline depende de no quedarse encerrado fuera si la pila muere en invierno. Por ello, los modelos bien diseñados incorporan alerta previa de batería baja tanto en la app como mediante parpadeo LED en el teclado, memoria no volátil que conserva la semilla aunque quites la pila, y bornes o puerto de arranque de emergencia (pila de 9V o USB-C exterior) para alimentar temporalmente el motor desde fuera sin perder las claves."
+      ],
+      "bullets": [
+        "8–9 dígitos algoPIN: decenas de millones de combinaciones frente a las 10.000 de un dial mecánico de 4 ruedas.",
+        "Memoria flash no volátil: el candado no olvida la semilla ni la lista de códigos permanentes aunque quede sin energía.",
+        "Alimentación externa de rescate: una batería portátil USB-C o pila de 9V permite introducir tu PIN y abrir para cambiar la pila interna."
+      ]
+    },
+    {
+      "id": "cuando-compensa-algopin-frente-a-biometria-o-mecanico",
+      "heading": "Cuándo elegir un candado algoPIN frente a huella dactilar o combinación mecánica",
+      "level": 2,
+      "paragraphs": [
+        "Los candados biométricos por huella dactilar son rápidos para uso estrictamente personal (taquilla de gimnasio o puerta del garaje propio), pero fallan cuando necesitas dar acceso puntual a terceros que están lejos o cuando trabajas con guantes, manos mojadas o polvo de obra. Además, muchos biométricos económicos montan arcos finos de 5–6 mm y carcasas poco selladas.",
+        "En cambio, un candado algoPIN como el Igloohome Smart Padlock 2 resulta imbatible en trasteros comunitarios sin enchufes ni Wi-Fi, puertas de obra, contenedores, cuartos técnicos o entregas programadas de paquetería segura. Por su arco de acero endurecido de 10 mm y grado IP66/IP67 aguanta lluvia directa y cizallas de mano pequeñas, aunque en entornos de altísimo riesgo nocturno sigue siendo recomendable protegerlo con un portacandados resistente o complementarlo con cierre mecánico pesado."
+      ],
+      "bullets": [
+        "Elige algoPIN si necesitas emitir permisos horarios remotos sin router Wi-Fi.",
+        "Elige huella biométrica si solo abres tú o dos familiares a diario con las manos limpias.",
+        "Elige combinación mecánica de acero cementado si el candado pasará años sin mantenimiento ni pilas en un cobertizo olvidado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué verificar antes de comprar un candado con códigos offline algoPIN",
+    "paragraphs": [
+      "Comprueba primero tres aspectos técnicos: el grado de sellado exterior (exige mínimo IP65 o IP66 si le va a dar la lluvia directa), el diámetro del arco (al menos 9–10 mm de acero endurecido si protege una puerta real y no un casillero) y la existencia de puerto de emergencia exterior para alimentación de rescate.",
+      "Revisa también si tu flujo de trabajo necesita registro instantáneo de entradas desde otra ciudad: si te basta consultar el historial cuando visites la propiedad o mediante el móvil de un encargado, el modo 100 % offline del Igloohome Smart Padlock 2 te ahorra suscripciones, routers y recargas continuas; si necesitas anular códigos al segundo a distancia, verifica que el modelo admita puente Wi-Fi opcional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿De verdad funciona un código algoPIN si el candado está en un sótano sin cobertura móvil ni Wi-Fi?",
+      "answer": "Sí. Solo tu móvil necesita conexión a internet (o Bluetooth si usas la app en el sitio) en el momento de generar el número. El candado valida el código de forma completamente autónoma gracias a su reloj interno y a la clave criptográfica almacenada al configurarlo."
+    },
+    {
+      "question": "¿Se borran los códigos o deja de funcionar el reloj si se agota la pila por completo?",
+      "answer": "Los códigos permanentes y la semilla criptográfica quedan guardados en memoria no volátil, pero un corte total prolongado puede detener el reloj RTC. Por eso conviene cambiar la pila cuando avisa el LED y usar el puerto de emergencia externo si se agotó, reajustando luego la hora por Bluetooth."
+    },
+    {
+      "question": "¿Puede otra persona adivinar la fórmula matemática de algoPIN observando dos códigos seguidos?",
+      "answer": "No de forma práctica. La derivación usa algoritmos cifrados modernos (basados en AES/HMAC con semilla privada única por candado), de modo que conocer dos códigos temporales válidos no permite deducir la semilla ni calcular los siguientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-huella-dactilar-biometricos",
+    "mejores-candados-inteligentes-bluetooth-app",
+    "abus-touch-57-45",
+    "candados-elinksmart-modelos-gamas"
+  ]
+}

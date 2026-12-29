@@ -1,0 +1,195 @@
+{
+  "id": 300,
+  "slug": "temperatura-operativa-candados-electronicos-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-inteligentes-biometricos",
+  "title": "Rango de Temperatura Real en Candados Electrónicos Exteriores",
+  "metaDescription": "Guía práctica sobre temperatura operativa candados electronicos exterior: explicación técnica clara, tabla de referencia, errores habituales.",
+  "primaryKeyword": "temperatura operativa candados electronicos exterior",
+  "secondaryKeywords": [
+    "temperatura operativa candados electronicos exterior",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 4901eurdlh"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre temperatura operativa candados electronicos exterior",
+  "amazonBrandsModels": [
+    "Master Lock 4901EURDLH"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "9 mm aleación de boro (arco largo 51 mm)",
+    "materialAlloy": "Cuerpo de zinc de 56 mm con tapa protectora climática",
+    "securityRating": "Escala Master Lock 8/10 / Electrónica exterior",
+    "weatherRating": "Sellado exterior con tapa (IP65 típico en gama)",
+    "mechanismType": "Sensor biométrico capacitivo + teclado direccional y pila CR2"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1641,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rango operativo real de un candado electrónico exterior fiable suele situarse entre -20 °C y +60 °C si utiliza pila de litio primaria (como CR2 o CR123A) y sellado IP65–IP66. Los modelos económicos con batería recargable Li-ion USB sufren fuertes caídas de autonomía bajo 0 °C y riesgo de degradación acelerada si quedan expuestos al sol de verano.",
+  "comparisonTable": {
+    "caption": "Comportamiento térmico real según alimentación y tecnología del candado inteligente",
+    "headers": [
+      "Tipo de alimentación",
+      "Rango real de descarga estable",
+      "Comportamiento bajo 0 °C",
+      "Comportamiento sobre +45 °C al sol",
+      "Fiabilidad en exterior anual"
+    ],
+    "rows": [
+      [
+        "Litio primario CR2 / CR123A (ej. Master Lock 4901EURDLH)",
+        "-20 °C a +60 °C",
+        "Mantiene voltaje nominal con mínima pérdida",
+        "Estable dentro de caja metálica ventilada",
+        "Alta (1–2 años según ciclos y clima)"
+      ],
+      [
+        "Botón litio CR2032 (Bluetooth compacto)",
+        "-15 °C a +55 °C",
+        "Caída de corriente pico al activar motor",
+        "Correcto, aunque menor reserva de amperaje",
+        "Media-alta en uso moderado"
+      ],
+      [
+        "Batería interna recargable Li-ion (USB)",
+        "-5 °C a +45 °C (carga > 0 °C)",
+        "Autonomía cae 30–50 %; prohibido recargar helado",
+        "Envejecimiento rápido e hinchazón si supera 55 °C",
+        "Baja-media en climas extremos"
+      ],
+      [
+        "Pilas alcalinas AAA / AA comunes",
+        "0 °C a +45 °C",
+        "Colapso brusco de tensión y riesgo de fuga",
+        "Riesgo de sulfatación y fugas corrosivas",
+        "No recomendadas en exterior frío"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 4901EURDLH",
+      "badge": "Biométrico con Respaldo Físico",
+      "bestFor": "Cobertizos, portones residenciales, trasteros y cancelas con acceso compartido y clima variable",
+      "shackleSpec": "9 mm Ø de aleación de boro (arco largo de 51 mm)",
+      "securitySpec": "Biometría capacitiva (hasta 10 huellas) + código direccional de respaldo",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Alimentado por pila reemplazable de litio CR2 pensada para conservar empuje eléctrico en frío",
+        "Tapa frontal deslizable/protectora que resguarda sensor y botones frente a lluvia, polvo y heladas",
+        "Cuerpo de zinc de 56 mm con arco de boro de 9 mm y desbloqueo alternativo mediante cruceta direccional"
+      ],
+      "pros": [
+        "La pila CR2 responde muchísimo mejor bajo cero que las baterías USB-C recargables baratas",
+        "Incluye código direccional mecánico para abrir cuando llevas guantes o tienes los dedos helados",
+        "Arco de 9 mm de boro más robusto que la mayoría de candados biométricos ligeros"
+      ],
+      "cons": [
+        "Cuerpo ancho de 56 mm y tapa que requieren espacio cómodo alrededor del portacandados",
+        "Los sensores capacitivos fallan con más frecuencia si el dedo o el cristal están mojados o muy secos"
+      ],
+      "analysis": "El Master Lock 4901EURDLH ilustra las decisiones de diseño necesarias para que la temperatura operativa candados electronicos exterior no convierta una puerta en una trampa invernal. En lugar de montar una batería interna Li-ion sellada por USB —muy sensible a heladas y al calor estival bajo radiación directa—, recurre a una pila primaria de litio CR2 sustituible desde el exterior junto con contactos de arranque de emergencia si se agota. Igualmente decisiva en invierno es su doble vía de apertura: la biometría capacitiva resulta comodísima en días templados, pero cuando las yemas de los dedos están entumecidas, agrietadas por el frío o cubiertas de lluvia, poder introducir una secuencia direccional sin quitarse siquiera unos guantes finos marca la diferencia entre entrar en segundos o quedarse bloqueado fuera. Su arco de 9 mm en aleación de boro y 51 mm de altura aporta versatilidad en cierres amplios, siempre que la tapa protectora se mantenga cerrada tras cada uso para frenar la entrada de escarcha y humedad.",
+      "queryES": "Master Lock 4901EURDLH",
+      "queryUS": "Master Lock 4901EURDLH"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ficha-tecnica-miente-temperatura",
+      "heading": "Por qué el rango térmico de la ficha técnica no siempre coincide con la realidad",
+      "level": 2,
+      "paragraphs": [
+        "Al consultar la temperatura operativa candados electronicos exterior en especificaciones comerciales, muchos fabricantes imprimen un optimista '-20 °C a +65 °C'. El problema es que ese dato suele corresponder al límite teórico del microcontrolador en laboratorio seco, no al rendimiento combinado de la batería, el motor reductor, las juntas de goma y el lector biométrico trabajando juntos a la intemperie.",
+        "Un candado inteligente expuesto al sol de agosto en España o el norte de México dentro de una carcasa oscura supera fácilmente los 60 °C de temperatura superficial aunque el aire ambiente marque 38 °C. A la inversa, una noche de -8 °C con viento húmedo o lluvia helada puede congelar microgotas en la ranura del pestillo y disparar la resistencia interna de una pila gastada hasta impedir que el micromotor complete su giro."
+      ],
+      "bullets": [
+        "El sol directo sobre metal oscuro eleva la temperatura interna entre 15 °C y 25 °C por encima del ambiente.",
+        "El fallo más común en frío no es la placa electrónica, sino la caída de tensión instantánea al arrancar el motor.",
+        "La condensación interna por cambios bruscos entre día y noche oxida contactos si falla el sellado."
+      ]
+    },
+    {
+      "id": "impacto-en-baterias-litio-vs-li-ion",
+      "heading": "Qué ocurre con la batería: litio CR2/CR2032 frente a recargables Li-ion USB",
+      "level": 2,
+      "paragraphs": [
+        "La química de la pila determina el 80 % de la fiabilidad térmica de un candado electrónico. Las celdas recargables de ion-litio integradas en muchos candados biométricos económicos sufren un desplome severo de capacidad disponible por debajo de 0 °C, y presentan un riesgo técnico poco conocido: recargarlas con un powerbank cuando el núcleo está bajo cero provoca deposición de litio metálico (lithium plating), dañando la celda de forma irreversible.",
+        "Por el contrario, las pilas primarias de litio metálico como la CR2 (3 V) o la CR123A mantienen una impedancia interna muy baja hasta -20 °C o incluso -30 °C, entregando la corriente de pico que necesita el solenoide o el motor del cierre sin desplomarse. Por su parte, las pilas alcalinas convencionales deben descartarse por completo en exteriores fríos: pierden tensión rápidamente y corren riesgo de sulfatar la placa base tras varios ciclos térmicos."
+      ],
+      "bullets": [
+        "Prioriza pilas reemplazables de litio CR2 o CR123A para cualquier candado situado en exterior real.",
+        "No conectes un cargador USB a un candado Li-ion helado; espera a que temple por encima de 5 °C.",
+        "Sustituye la pila antes de que baje al 20 % si se acerca el invierno, aunque aún responda en casa."
+      ],
+      "callout": {
+        "label": "Física de la Condensación",
+        "text": "Cuando un candado pasa de 30 °C al sol a 4 °C de madrugada, el aire interior se contrae y succiona humedad exterior por cualquier junta fatigada ('efecto respiración'). Si la electrónica no lleva barniz tropicalizado y junta IP65 real, la humedad se condensa dentro del circuito aunque no llueva."
+      }
+    },
+    {
+      "id": "lectores-biometricos-y-mecanica-bajo-cero",
+      "heading": "Sensores de huella, grasa interna y dilataciones mecánicas bajo temperaturas extremas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con batería sana, el frío intenso afecta al propio dedo humano. Los lectores capacitivos empleados en candados biométricos miden microdiferencias eléctricas entre crestas y valles de la epidermis. Cuando la piel está reseca y fría por debajo de 5 °C, o mojada por lluvia, la conductividad cambia lo suficiente como para multiplicar los falsos rechazos. Por eso un candado exterior solo biométrico, sin teclado numérico, app Bluetooth ni llave física de emergencia, resulta arriesgado en montaña o invierno duro.",
+        "En el plano mecánico, las grasas convencionales usadas en los engranajes plásticos del actuador se vuelven viscosas con las heladas, aumentando el consumo del motor. Y si entra agua de deshielo en la holgura del arco para congelarse después, la expansión del hielo traba físicamente el grillete aunque el motor gire correctamente. Mantener limpia la base del arco y usar lubricante seco de silicona o PTFE en las juntas ayuda a evitar estos agarrotamientos."
+      ],
+      "bullets": [
+        "Exige siempre un método secundario (código direccional, PIN, Bluetooth o llave) además de la huella.",
+        "Registra el mismo dedo en condiciones ligeramente húmedas o frías si usas el candado en exterior.",
+        "Elige modelos con tapa física abatible sobre el lector para evitar escarcha y polvo abrasivo."
+      ]
+    },
+    {
+      "id": "como-proteger-candado-electronico-intemperie",
+      "heading": "Buenas prácticas de instalación para alargar la vida en intemperie",
+      "level": 2,
+      "paragraphs": [
+        "La ubicación exacta donde cuelgas el candado puede sumar años de vida útil. Instalar un modelo electrónico bajo un pequeño alero, chapa protectora o funda textil de neopreno reduce simultáneamente tres agresores: el choque directo de la lluvia batiente, la acumulación de hielo en la junta del arco y la radiación ultravioleta que cuartea botones de goma y tapas plásticas en apenas dos veranos.",
+        "Si el punto de cierre queda totalmente a la intemperie en zonas con inviernos por debajo de -10 °C o en primera línea de costa salina, conviene preguntarse honestamente si la comodidad de abrir sin llave compensa el mantenimiento periódico. En puertas críticas de acceso único, mantener un candado mecánico de latón, inox AISI 316 o acero cementado con cilindro de discos sigue siendo la opción libre de fallos eléctricos."
+      ],
+      "bullets": [
+        "Comprueba antes de cerrar que la tapa climática del puerto de emergencia o del sensor encaja limpia.",
+        "Evita instalar candados electrónicos orientados a pleno sol de tarde sin visera protectora.",
+        "Limpia el sensor con un paño seco de microfibra; nunca uses alcohol agresivo ni disolventes sobre recubrimientos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de instalar un candado inteligente en exterior",
+    "paragraphs": [
+      "Si buscas comodidad sin llaves para un portón secundario, un trastero bajo cubierta o un cobertizo en clima templado, un modelo con pila de litio CR2, cubierta protectora y respaldo físico como el Master Lock 4901EURDLH ofrece un margen térmico muy superior al de los candados biométricos recargables genéricos.",
+      "Antes de decidirte, verifica cuatro requisitos no negociables: certificación real mínima IP65 frente a chorros de agua, alimentación por litio primaria sustituible (o terminales externos accesibles), mecanismo de apertura de respaldo independiente de la huella y ausencia de heladas severas continuas que puedan bloquear mecánicamente el arco con hielo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede dejar un candado de huella dactilar bajo la lluvia directa todo el año?",
+      "answer": "Solo si cuenta con protección IP65 o IP66 real, tapa física sobre el sensor y juntas bien mantenidas. Aun así, instalarlo bajo un pequeño vierteaguas prolonga drásticamente la vida de la placa electrónica."
+    },
+    {
+      "question": "¿Por qué mi candado biométrico no me reconoce el dedo en invierno?",
+      "answer": "El frío reseca la piel y reduce la conductividad superficial que leen los sensores capacitivos. Calentar brevemente el dedo, secarlo o usar un modelo con teclado direccional o código PIN de respaldo soluciona el bloqueo."
+    },
+    {
+      "question": "¿Es mejor un candado electrónico con pila CR2 o con batería recargable USB-C para exterior?",
+      "answer": "Para exterior es mucho más fiable una pila de litio CR2 o CR123A: soporta mejor las temperaturas bajo cero, no sufre degradación acelerada por calor estival al cargarse y permite sustituirla en un minuto si se agota."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-huella-dactilar-biometricos",
+    "mejores-candados-inteligentes-bluetooth-app",
+    "abus-touch-57-45",
+    "candados-elinksmart-modelos-gamas"
+  ]
+}

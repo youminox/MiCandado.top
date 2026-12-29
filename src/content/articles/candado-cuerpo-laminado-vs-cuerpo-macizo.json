@@ -1,0 +1,196 @@
+{
+  "id": 311,
+  "slug": "candado-cuerpo-laminado-vs-cuerpo-macizo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-alta-seguridad-exteriores",
+  "title": "Candado de Acero Laminado vs Cuerpo Macizo: Diferencias",
+  "metaDescription": "Guía práctica sobre candado cuerpo laminado vs cuerpo macizo: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "candado cuerpo laminado vs cuerpo macizo",
+  "secondaryKeywords": [
+    "candado cuerpo laminado vs cuerpo macizo",
+    "guia candados",
+    "seguridad fisica",
+    "master lock proseries 6121"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre candado cuerpo laminado vs cuerpo macizo",
+  "amazonBrandsModels": [
+    "Master Lock ProSeries 6121"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "8 - 12 mm según gama",
+    "materialAlloy": "Placas de acero laminado remachadas vs Bloque macizo mecanizado/forjado",
+    "securityRating": "UNE-EN 12320 CEN 2 - 6",
+    "weatherRating": "Funda termoplástica (Weather Tough) vs Black Granit / latón / inoxidable",
+    "mechanismType": "Pines de latón o cilindro de discos con doble bloqueo por bolas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1713,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un candado de cuerpo laminado se construye apilando chapas de acero troqueladas unidas por remaches, destacando por su buena absorción de golpes secos y bajo coste; un candado de cuerpo macizo se mecaniza o forja a partir de una sola pieza sólida de acero, latón o Titalium, ofreciendo mucha mayor rigidez estructural, mejor sellado frente a corrosión y protección superior frente a taladro y palanca.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: candado de cuerpo laminado vs candado de cuerpo macizo",
+    "headers": [
+      "Criterio técnico",
+      "Cuerpo Laminado (Placas Remachadas)",
+      "Cuerpo Macizo (Bloque Sólido)"
+    ],
+    "rows": [
+      [
+        "Proceso de fabricación",
+        "Láminas de acero estampadas unidas por 4 a 8 remaches pasantes",
+        "Bloque sólido mecanizado CNC, forjado o fundido en una pieza"
+      ],
+      [
+        "Resistencia a golpes de martillo",
+        "Buena absorción por microdeslizamiento entre láminas",
+        "Muy alta en acero endurecido; el latón puede abollarse"
+      ],
+      [
+        "Resistencia a palanca y torsión",
+        "Media (los remaches pueden ceder o abrir las placas)",
+        "Muy alta: estructura continua sin juntas que abrir"
+      ],
+      [
+        "Protección frente a taladro",
+        "Variable (fácil atacar remaches inferiores en gamas bajas)",
+        "Superior en acero cementado y cuerpos con placa antitaladro"
+      ],
+      [
+        "Comportamiento ante humedad y lluvia",
+        "Riesgo de óxido intersticial entre chapas salvo funda sellada",
+        "Mucho mejor sellado interno y resistencia en exterior"
+      ],
+      [
+        "Nivel CEN habitual (UNE-EN 12320)",
+        "CEN 1 a CEN 3 (excepciones ProSeries CEN 3–4)",
+        "CEN 2 a CEN 6 (máxima seguridad comercial e industrial)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock ProSeries 6121",
+      "badge": "Referencia en Cuerpo Laminado Blindado",
+      "bestFor": "Puertas de almacén, verjas, contenedores, obras y entornos exteriores húmedos o polvorientos",
+      "shackleSpec": "8 mm Ø de aleación de boro endurecido (cuerpo de 54 mm de ancho)",
+      "securitySpec": "Master Lock ProSeries · Doble bloqueo por bolas · Cilindro de 5 pines recifrable",
+      "priceRange": "28 € – 42 €",
+      "keySpecs": [
+        "Cuerpo de acero laminado de 54 mm encapsulado con funda termoplástica Weather Tough",
+        "Arco de 8 mm en aleación de acero al boro endurecido de alta resistencia al corte",
+        "Cilindro de 5 pines con spools antipicking y sistema de doble cierre por bolas de acero",
+        "Tapa protectora inferior de goma que sella la entrada de llave frente a barro y lluvia"
+      ],
+      "pros": [
+        "Resuelve el punto débil del laminado clásico aislando completamente las placas contra la corrosión",
+        "Cilindro desmontable y recifrable compatible con amaestramientos comerciales",
+        "Excelente equilibrio entre absorción de impactos en obra y resistencia a intemperie"
+      ],
+      "cons": [
+        "Su arco de 8 mm y cuerpo laminado quedan por debajo de un bloque macizo CEN 5 frente a radial o cizalla pesada",
+        "La funda termoplástica abulta bastante en argollas estrechas o cajetines empotrados"
+      ],
+      "analysis": "El Master Lock ProSeries 6121 demuestra hasta dónde puede llegar un candado de cuerpo laminado cuando se corrigen sus defectos históricos de fábrica. En lugar de dejar las láminas de acero galvanizado expuestas al agua y los remaches visibles en la base, este modelo encapsula el núcleo laminado de 54 mm bajo una cubierta gruesa de elastómero termoplástico Weather Tough junto con un tapón inferior para la cerradura. Ese recubrimiento evita que el agua de lluvia o el polvo industrial penetren entre las placas y agarroten el mecanismo por óxido interno. A su vez, monta un cilindro de cinco pines con contrapines de seguridad, doble bloqueo por rodamientos y un grillete de acero al boro de 8 mm que soporta bien tenazas manuales. No iguala la rigidez estructural de un bloque macizo de acero cementado CEN 5 como un ABUS Granit 37/55, pero en obra pública, camiones o portones expuestos a golpes constantes ofrece una fiabilidad muy notable.",
+      "queryES": "Master Lock ProSeries 6121",
+      "queryUS": "Master Lock 6121 ProSeries Weather Tough Padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-fabrica-un-cuerpo-laminado",
+      "heading": "Cómo funciona un candado de cuerpo laminado y por qué sigue fabricándose",
+      "level": 2,
+      "paragraphs": [
+        "El candado de cuerpo laminado nació hace más de un siglo como una solución industrial brillante para fabricar cuerpos de acero resistentes sin los elevados costes de fresado o mecanizado que exigía un bloque sólido. Consiste en troquelar decenas de finas placas planas de acero con los huecos internos necesarios para alojar el arco, los muelles y el cilindro, apilarlas en orden y prensarlas mediante cuatro a ocho remaches de acero que atraviesan el conjunto de arriba abajo.",
+        "Cuando se intenta fracturar por impacto lateral, esa estructura por capas disipa ligeramente la vibración entre las placas y resulta más económica de producir en masa. Sin embargo, sus remaches inferiores constituyen el punto más delicado en los modelos baratos: si un atacante lima o taladra las cabezas de los remaches de la base, todo el sándwich de chapas puede separarse dejando al descubierto el mecanismo interno."
+      ],
+      "bullets": [
+        "Fabricación por estampado económico: permite ofrecer acero donde un bloque macizo requeriría latón o fundición.",
+        "En gamas bajas sin recubrimiento, los remaches expuestos y la holgura entre láminas facilitan ataques con cincel o taladro.",
+        "Las gamas profesionales (como ProSeries) ocultan y protegen el cuerpo con fundas selladas y remaches reforzados."
+      ]
+    },
+    {
+      "id": "ventajas-mecanicas-del-cuerpo-macizo",
+      "heading": "Candado de cuerpo macizo: rigidez estructural, grados CEN y defensa antitaladro",
+      "level": 2,
+      "paragraphs": [
+        "Frente al apilado de láminas, un candado de cuerpo macizo parte de un único lingote sólido —ya sea acero cementado, acero inoxidable AISI 316, latón macizo o aleación ligera Titalium— perforado y mecanizado con tolerancias precisas. Al no existir juntas horizontales ni remaches pasantes que sostengan la carcasa, el cuerpo se comporta como un bloque monolítico imposible de abrir en capas mediante cuñas, destornilladores o palanca directa.",
+        "Esta continuidad metálica permite someter el cuerpo entero a tratamientos térmicos profundos (como la cementación o endurecimiento superficial a 55–62 HRC en los modelos de acero), impidiendo que una broca convencional avance hacia el cilindro o los rodamientos de cierre. Por esa razón, prácticamente todos los candados certificados en los grados más exigentes de la norma UNE-EN 12320 (CEN 4, CEN 5 y CEN 6) emplean cuerpos macizos, a menudo prolongados en forma de hombros altos para proteger el arco."
+      ],
+      "bullets": [
+        "Ausencia total de remaches que puedan ser reventados o taladrados desde la base del candado.",
+        "Admite diseños de arco oculto o protegido (shrouded) integrados en el mismo bloque macizo.",
+        "Menor holgura mecánica interna, lo que permite usar cilindros de discos de alta seguridad con placa antitaladro."
+      ],
+      "callout": {
+        "label": "No confundas cuerpo macizo con acero macizo",
+        "text": "Un candado barato de latón o aleación de zinc (zamak) también tiene cuerpo macizo, pero su metal es blando frente a sierra, taladro y golpe de maza. Para seguridad exterior real, busca cuerpo macizo de acero endurecido o cementado, no simple fundición blanda."
+      }
+    },
+    {
+      "id": "corrosion-y-uso-exterior-laminado-vs-macizo",
+      "heading": "Corrosión intersticial y suciedad: cómo envejece cada diseño bajo la lluvia",
+      "level": 2,
+      "paragraphs": [
+        "Si el candado va a trabajar en una reja de jardín, un contenedor marítimo o el cierre de una furgoneta bajo lluvia y heladas, la arquitectura del cuerpo determina cuánto tardará en atascarse. En un candado laminado clásico sin funda, la humedad y la salinidad penetran por capilaridad entre las finas ranuras que separan cada placa de acero. Esa corrosión intersticial queda atrapada dentro del bloque, hincha el óxido entre las láminas y termina bloqueando los muelles del cilindro o del pestillo aunque engrases el ojo de la llave.",
+        "Los fabricantes resuelven este problema de dos maneras opuestas: en el formato laminado añaden una funda estanca de elastómero o acero inoxidable como en la serie Master Lock ProSeries o Excell; en el formato macizo eliminan las ranuras de raíz mediante un bloque continuo con drenajes inferiores precisos, recubrimientos tipo Black Granit o materiales naturalmente inmunes al óxido rojo como el acero inoxidable AISI 316 o el latón."
+      ],
+      "bullets": [
+        "Evita los candados laminados 'desnudos' (solo chapa galvanizada vista) en zonas costeras o de lluvia continua.",
+        "Verifica que el modelo exterior incluya tapón de cerradura inferior y orificio de drenaje para evacuar condensación.",
+        "En ambientes marinos extremos, un cuerpo macizo de acero inoxidable AISI 316 o latón marino supera a cualquier laminado."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-elegir-cuerpo",
+      "heading": "Errores habituales al comparar candados laminados y macizos",
+      "level": 2,
+      "paragraphs": [
+        "El equívoco más común en ferretería consiste en asociar el tamaño visual o el peso aparente con la resistencia real. Muchos candados laminados económicos parecen robustos por sus bordes anchos y su estética industrial tradicional, pero montan un bombín básico de cuatro pines y un cierre de lengüeta simple que cede con dos llaves inglesas o un golpe seco en el arco.",
+        "Tampoco conviene olvidar el portacandados o la cadena donde irá colgado: instalar un candado de cuerpo macizo CEN 5 sobre una aldaba de chapa fina o un pasador endeble traslada el ataque al soporte. Ajusta siempre el tipo de cuerpo al riesgo real: taquillas, casilleros o cajas de herramientas domésticas funcionan bien con cuerpos macizos pequeños de Titalium o latón o laminados ligeros; trasteros, naves y persianas exigen cuerpo macizo de acero endurecido con arco protegido."
+      ],
+      "bullets": [
+        "Error 1: comprar un laminado económico sin doble bloqueo por bolas pensando que las placas frenan la palanca.",
+        "Error 2: confundir un cuerpo macizo de zamak o latón blando con un bloque macizo de acero cementado.",
+        "Error 3: ignorar la funda protectora cuando se elige un laminado para trabajo en exteriores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación práctica: qué cuerpo elegir según tu uso",
+    "paragraphs": [
+      "Elige un candado de cuerpo macizo de acero endurecido o cementado (como un ABUS Granit o un bloque monobloque) siempre que protejas bienes de alto valor en puntos vulnerables sin vigilancia: trasteros, naves industriales, persianas o cortinas metálicas de comercios, furgonetas y cadenas de moto. La ausencia de remaches, la posibilidad de incorporar hombros protectores del arco y el uso de cilindros de discos garantizan el estándar de seguridad más alto.",
+      "Opta por un candado laminado profesional encapsulado (como el Master Lock ProSeries 6121) o un cuerpo macizo ligero de aluminio Titalium cuando necesites un candado todo-terreno para verjas residenciales, cuadros eléctricos, portones de obra o taquillas en zonas húmedas donde el golpe accidental, la suciedad y la relación coste-rendimiento importan más que resistir un ataque prolongado con amoladora."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es siempre más seguro un candado de cuerpo macizo que uno laminado?",
+      "answer": "Si el cuerpo macizo es de acero endurecido o cementado, sí: ofrece mayor rigidez frente a torsión, taladro y palanca al no tener remaches. Sin embargo, un laminado profesional con arco de boro y doble cierre por bolas (como ProSeries) puede ser más resistente que un cuerpo macizo barato de latón blando o zamak."
+    },
+    {
+      "question": "¿Por qué a los candados laminados antiguos les salía óxido entre las chapas?",
+      "answer": "Porque el agua y la humedad entran por capilaridad en las micro-juntas entre láminas estampadas y quedan atrapadas sin evaporarse. Los modelos modernos exteriores evitan esto mediante fundas selladas termoplásticas o carcasas de acero inoxidable."
+    },
+    {
+      "question": "¿Qué diferencia hay entre cuerpo macizo de acero y de Titalium o latón?",
+      "answer": "El acero cementado aporta máxima dureza contra taladros, sierras y cizallas, pero es más pesado y requiere recubrimiento antioxido. El latón y el Titalium resisten muy bien la corrosión con mucho menos peso, pero son más blandos frente a ataques mecánicos violentos, siendo ideales para taquillas, cuadros y usos ligeros o medios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-alta-seguridad-exterior",
+    "mejores-candados-impermeables-lluvia-antioxido",
+    "abus-granit-37-55",
+    "candados-master-lock-modelos-gamas"
+  ]
+}

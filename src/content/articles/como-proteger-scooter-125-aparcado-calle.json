@@ -1,0 +1,200 @@
+{
+  "id": 222,
+  "slug": "como-proteger-scooter-125-aparcado-calle",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-motocicletas-antirrobo",
+  "title": "Guía de Seguridad Real para Aparcar un Scooter 125 en Calle",
+  "metaDescription": "Guía práctica sobre como proteger scooter 125 en la calle: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "como proteger scooter 125 en la calle",
+  "secondaryKeywords": [
+    "como proteger scooter 125 en la calle",
+    "guia candados",
+    "seguridad fisica",
+    "urban security ur6"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como proteger scooter 125 en la calle",
+  "amazonBrandsModels": [
+    "Urban Security UR6"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6–16 mm (disco + cadena cementada)",
+    "materialAlloy": "Acero inoxidable / Acero cementado",
+    "securityRating": "Homologación SRA / ART 4 / CEN 4-6",
+    "weatherRating": "IP65–IP67 (electrónica sellada en alarma)",
+    "mechanismType": "Cilindro SEK de discos + alarma 120 dB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1602,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Saber como proteger scooter 125 en la calle pasa por combinar dos barreras distintas: un antirrobo de disco con alarma de 120 dB en la rueda delantera y una cadena cementada SRA o ART fijada a un punto inmóvil. Con menos de 140 kg de peso, cualquier scooter 125 puede cargarse en furgoneta en segundos si no está anclado.",
+  "comparisonTable": {
+    "caption": "Niveles de protección combinada para un scooter de 125 cc en vía pública",
+    "headers": [
+      "Estrategia antirrobo",
+      "Tiempo estimado de vulneración",
+      "Riesgo de robo en furgoneta",
+      "Portabilidad bajo el asiento",
+      "Escenario recomendado"
+    ],
+    "rows": [
+      [
+        "Solo bloqueo de dirección de fábrica",
+        "Menos de 10 segundos (patada o palanca)",
+        "Muy Alto",
+        "Integrado",
+        "Insuficiente incluso para recados de 2 minutos"
+      ],
+      [
+        "Pinza de disco básica sin alarma",
+        "20–45 segundos (corte de disco o izado)",
+        "Alto (dos personas lo cargan en vilo)",
+        "Excelente (cabe en cualquier guantera)",
+        "Paradas muy cortas en zona vigilada de día"
+      ],
+      [
+        "Antirrobo de disco con alarma 120 dB",
+        "1–3 minutos con gran exposición sonora",
+        "Alto si no va acompañado de amarre fijo",
+        "Muy buena (peso entre 500 y 900 g)",
+        "Jornada laboral diurna en calles transitadas"
+      ],
+      [
+        "Disco con alarma + cadena SRA al suelo o poste",
+        "Más de 5–8 minutos con radial o amoladora",
+        "Muy Bajo (impide el levantamiento directo)",
+        "Media (requiere hueco bajo asiento o baúl)",
+        "Estacionamiento nocturno o zonas de alto riesgo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urban Security UR6",
+      "badge": "Disco compacto con alarma 120 dB",
+      "bestFor": "Scooters 125 urbanos con espacio reducido en disco y guantera",
+      "shackleSpec": "Eje de cierre de acero endurecido de 6 mm válido para discos pequeños",
+      "securitySpec": "Alarma electrónica de 120 dB con sensor de impacto y movimiento",
+      "priceRange": "42 € – 60 €",
+      "keySpecs": [
+        "Eje de 6 mm compatible con orificios estrechos de scooters 125",
+        "Sirena integrada de 120 dB con doble función (con o sin alarma activa)",
+        "Módulo electrónico reemplazable y resistente a lluvia y lavados",
+        "Cerradura de seguridad SEK Push&Lock con llave reversible de puntos"
+      ],
+      "pros": [
+        "Cabe sin rozar en la mayoría de discos delanteros pequeños de 125 cc",
+        "Sistema de aviso previo de 6 pitidos antes de disparar los 120 dB completos",
+        "Tamaño ultraligero fácil de guardar en la guantera frontal junto al cable recordatorio"
+      ],
+      "cons": [
+        "Su eje de 6 mm ofrece menor resistencia mecánica pura que un disco SRA de 14 mm",
+        "No impide que carguen el scooter en una furgoneta si no se combina con cadena"
+      ],
+      "analysis": "El Urban Security UR6 destaca en el segmento de los scooters de 125 cc porque resuelve un problema habitual de compatibilidad: muchos discos de 125 llevan perforaciones de ventilación de apenas 7 u 8 mm donde no entra un perno de 14 mm. El UR6 combina un pasador de 6 mm de acero endurecido con cierre Push&Lock y una alarma de 120 dB con sensor de choque, actuando como primera barrera disuasoria ideal para combinar con una cadena cementada.",
+      "queryES": "Urban Security UR6 candado disco alarma",
+      "queryUS": "Urban Security UR6 disc lock alarm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-roban-scooters-125",
+      "heading": "Por qué los scooters de 125 cc son el objetivo número uno en ciudad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una motocicleta de gran cilindrada que supera los 220 kg, un scooter de 125 cc pesa entre 110 y 145 kg en orden de marcha. Esta ligereza convierte el levantamiento en vilo en el método de robo más rápido y silencioso: dos personas con una furgoneta de carga o un remolque pueden subir la moto entera en menos de quince segundos sin necesitar ninguna herramienta de corte.",
+        "Además, el parque urbano de 125 cc es masivo y comparte repuestos muy demandados —carenados, horquillas, relojes digitales, centralitas y grupos ópticos—, lo que alimenta un mercado ilegal de despiece casi inmediato. Confiar únicamente en el bloqueo de dirección del manillar resulta temerario, pues un giro seco o una palanca rompe el pasador de fundición de aluminio en cuestión de segundos."
+      ],
+      "bullets": [
+        "Peso reducido: facilita el robo por izado directo incluso con pinza de disco instalada.",
+        "Discos de freno de pequeño diámetro: limitan el paso de pernos gruesos de 14 o 16 mm en muchos modelos urbanos.",
+        "Zonas ciegas de estacionamiento: aceras estrechas o plazas entre coches donde una furgoneta tapa la visión durante la maniobra."
+      ]
+    },
+    {
+      "id": "defensa-en-capas-disco-y-cadena",
+      "heading": "La regla de las dos capas: disco con alarma delante y punto fijo detrás",
+      "level": 2,
+      "paragraphs": [
+        "La seguridad física real en la calle se basa en obligar al ladrón a emplear dos tipos de herramientas distintas y prolongar el tiempo de ataque por encima de su umbral de riesgo. La primera capa es un candado de disco con alarma de 120 dB en la rueda delantera, colocado lo más cerca posible de la pinza de freno para que el giro de la rueda sea nulo.",
+        "La segunda capa —imprescindible si el scooter duerme fuera o permanece horas en la misma calle— es una cadena de acero cementado de al menos 12 a 14 mm de eslabón o un arco en U largo que abrace una parte estructural del chasis o la rueda trasera y se fije a un bolardo, anclaje homologado o señal urbana firme. Recuerda evitar que la cadena descanse sobre el asfalto: mantenerla tensa en el aire impide apoyarla en el suelo para hacer palanca con una cizalla."
+      ],
+      "bullets": [
+        "Pinza con alarma en rueda delantera: disuade al curioso y alerta ante cualquier golpe en el manillar o intento de carga.",
+        "Cadena con certificación SRA o ART 4 en rueda trasera: evita el izado y resiste ataques silenciosos con cizalla manual.",
+        "Cable recordatorio fluorescente: evita arrancar con el candado puesto y doblar el disco de freno o romper la aleta delantera."
+      ],
+      "callout": {
+        "label": "Error Común en Scooters",
+        "text": "Nunca ates una cadena únicamente a la horquilla delantera o al asa trasera de plástico del pasajero: basta soltar cuatro tornillos de llave Allen para desmontar la pieza entera y llevarse la moto con la cadena intacta."
+      }
+    },
+    {
+      "id": "donde-aparcar-y-visibilidad-urbana",
+      "heading": "Elección de la plaza, iluminación y visibilidad frente a radiales",
+      "level": 2,
+      "paragraphs": [
+        "El entorno donde estacionas multiplica o anula la eficacia del mejor candado del mercado. Un antirrobo certificado SRA resiste varios minutos frente a una radial o amoladora portátil a batería, pero ningún acero portátil del mundo es indestructible si un ladrón dispone de quince minutos a solas en un callejón oscuro.",
+        "Busca siempre aparcamientos específicos para motocicletas bien iluminados, con tránsito peatonal continuo o bajo el ángulo de cámaras de comercios, cajeros automáticos o edificios públicos. Si aparcas junto a otros scooters, utiliza la presencia de vehículos alrededor para dificultar el acceso cómodo con discos de corte de gran diámetro, pero sin bloquear salidas ni invadir zonas prohibidas."
+      ],
+      "bullets": [
+        "Orienta la cerradura del disco o la cadena hacia el interior de la llanta para dificultar el ataque frontal con taladro o ganzúa.",
+        "Evita dejar el casco integral bajo el asiento en calles conflictivas durante la noche: los cofres plásticos se fuerzan con destornilladores planos.",
+        "Alterna rutinas y no aparques siempre en el punto exacto si trabajas en turnos nocturnos."
+      ]
+    },
+    {
+      "id": "complementos-electronicos-y-mantenimiento",
+      "heading": "Localizadores GPS, fundas protectoras y mantenimiento de cerraduras",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el scooter supera los 3.000 euros o se estaciona de forma habitual en la calle, añadir una capa electrónica pasiva aporta una segunda oportunidad de recuperación. Una funda impermeable discreta sin logotipos de marca cumple dos funciones: protege los plásticos y cilindros de la lluvia y oculta el modelo exacto del vehículo frente a ladrones que buscan piezas concretas por encargo.",
+        "Por su parte, un localizador GPS oculto conectado a la batería auxiliar o autónomo permite recibir avisos silenciosos en el móvil ante vibraciones sospechosas. En paralelo, cuida las cerraduras de tus antirrobos: la suciedad del asfalto, la grasa de freno y el agua de lluvia atascan los pitones convencionales; aplica lubricante seco de PTFE o grafito específico dos veces al año y evita aceites espesos que atraigan polvo."
+      ],
+      "bullets": [
+        "Comprueba el estado de las pilas CR2 o de botón de la alarma del candado cada 6 meses.",
+        "Lleva siempre el juego de llaves con el código de seguridad anotado fuera de la moto.",
+        "Revisa que la funda textil de la cadena no esté desgarrada para no rayar las llantas de aleación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Combinación ideal según tu rutina diaria con un scooter 125",
+    "paragraphs": [
+      "Si utilizas el scooter 125 para recados cortos de día y lo guardas de noche en garaje cerrado, una pinza de disco con alarma de 120 dB como el Urban Security UR6 junto con el bloqueo de manillar y un cable recordatorio ofrece agilidad real para guardarlo en la guantera en diez segundos.",
+      "Si el scooter duerme en la calle o permanece estacionado más de cuatro horas en la misma esquina, añade sin excusas una cadena cementada de al menos 12 mm con certificación SRA o ART 4 atada a un punto fijo y a una parte cerrada del chasis o llanta trasera. Esa combinación eleva drásticamente el tiempo y el ruido necesarios para robarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Conviene poner el candado de disco en la rueda delantera o en la trasera en un scooter?",
+      "answer": "En la rueda delantera resulta mucho más cómodo y rápido de colocar, además de quedar más visible como elemento disuasorio. En muchos scooters 125 el disco trasero es pequeño o está tapado por el escape, aunque si puedes combinar pinza delante y cadena detrás logras la mejor distribución."
+    },
+    {
+      "question": "¿Qué diámetro de pasador cabe en el disco de un scooter 125?",
+      "answer": "Depende del modelo, pero muchos scooters urbanos llevan perforaciones de refrigeración de 6 a 8 mm y un hueco interior estrecho. Por eso es importante comprobar la medida del disco antes de comprar pinzas grandes de 14 mm que solo entran en motos de mayor cilindrada."
+    },
+    {
+      "question": "¿Sirve el bloqueo de manillar combinado con un seguro básico?",
+      "answer": "No desde el punto de vista físico. El bloqueo de manillar cede de un golpe seco. Además, algunas pólizas con cobertura de robo exigen demostrar mediante factura que el vehículo contaba con un antirrobo homologado adicional."
+    },
+    {
+      "question": "¿La alarma de un candado de disco se dispara con el viento o la lluvia?",
+      "answer": "Los modelos actuales con doble sensor y aviso previo distinguen vibraciones leves de un movimiento continuado. Suelen emitir unos pitidos de advertencia antes de activar los 120 dB completos, evitando falsas alarmas constantes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-disco-moto-con-alarma",
+    "mejores-cadenas-antirrobo-moto-homologadas-sra",
+    "abus-granit-detecto-xplus-8077-analisis",
+    "candados-urban-security-modelos-gamas"
+  ]
+}

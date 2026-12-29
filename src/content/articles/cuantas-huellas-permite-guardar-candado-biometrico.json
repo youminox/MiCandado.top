@@ -1,0 +1,195 @@
+{
+  "id": 268,
+  "slug": "cuantas-huellas-permite-guardar-candado-biometrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-inteligentes-biometricos",
+  "title": "Gestión de Huellas Administrador y Usuarios en Familia",
+  "metaDescription": "Guía práctica sobre cuantas huellas guarda candado biometrico: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "cuantas huellas guarda candado biometrico",
+  "secondaryKeywords": [
+    "cuantas huellas guarda candado biometrico",
+    "guia candados",
+    "seguridad fisica",
+    "elinksmart p12"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre cuantas huellas guarda candado biometrico",
+  "amazonBrandsModels": [
+    "eLinkSmart P12"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "7 - 8 mm acero inoxidable",
+    "materialAlloy": "Cuerpo de aleación de zinc e inoxidable",
+    "securityRating": "Uso doméstico y taquillas (sin norma CEN)",
+    "weatherRating": "IP65 frente a lluvia ligera y polvo",
+    "mechanismType": "Sensor capacitivo biométrico (15–20 huellas) + App Bluetooth"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1629,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un candado biométrico moderno suele guardar entre 10 y 20 huellas en memoria local (hasta 40–100 en modelos avanzados con app Bluetooth). Las primeras 1 o 2 posiciones se reservan al perfil administrador, imprescindible para autorizar nuevos dedos o borrar usuarios sin perder el control en entornos familiares o compartidos.",
+  "comparisonTable": {
+    "caption": "Capacidad habitual de huellas y gestión de permisos según gama de candado biométrico",
+    "headers": [
+      "Categoría de candado biométrico",
+      "Capacidad típica de huellas",
+      "Perfiles de administrador",
+      "Gestión de borrado individual",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Mini biométrico básico sin app",
+        "10 huellas",
+        "1 o 2 iniciales obligatorias",
+        "No (solo borrado total a fábrica)",
+        "Taquilla individual o maleta personal"
+      ],
+      [
+        "Biométrico híbrido con App BLE (ej. eLinkSmart P12)",
+        "15 – 20 huellas locales (+ usuarios app)",
+        "2 administradores principales",
+        "Sí desde la aplicación móvil",
+        "Familias, trasteros compartidos, bicicletas"
+      ],
+      [
+        "Gama intermedia robusta (ej. ABUS Touch 57)",
+        "20 huellas (2 admin + 18 usuarios)",
+        "2 administradores dedicados",
+        "No por usuario; reset total por admin",
+        "Cobertizos, armarios, portones ligeros"
+      ],
+      [
+        "Gama avanzada / acceso comercial",
+        "40 – 100 huellas + PIN / NFC",
+        "Múltiples roles por app o nube",
+        "Sí + historial de aperturas con hora",
+        "Oficinas, alquileres, cuadrillas de trabajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "eLinkSmart P12",
+      "badge": "Referencia Biométrico Familiar + App",
+      "bestFor": "Trasteros familiares, taquillas compartidas, puertas de jardín y bicis en garaje privado",
+      "shackleSpec": "7 – 8 mm Ø de acero inoxidable",
+      "securitySpec": "Sensor capacitivo (15–20 huellas) + Bluetooth App eSmartLock · IP65",
+      "priceRange": "26 € – 38 €",
+      "keySpecs": [
+        "Memoria para hasta 15–20 huellas dactilares con distinción entre administradores y usuarios estándar",
+        "Gestión visual desde la app móvil para renombrar huellas, revisar registros y revocar accesos concretos",
+        "Puerto de carga USB-C protegido con certificación IP65 contra salpicaduras y polvo"
+      ],
+      "pros": [
+        "Permite identificar y eliminar la huella de un familiar o invitado concreto sin obligar a regrabar al resto",
+        "La doble vía (huella + Bluetooth) evita quedarse bloqueado si un usuario tiene las manos mojadas o lesionadas",
+        "Arco de 7–8 mm claramente más sólido que los mini candados biométricos de 4–5 mm"
+      ],
+      "cons": [
+        "No sustituye a un candado mecánico CEN 4 de acero cementado frente a radiales o cizallas pesadas",
+        "Depende de recargar la batería interna cada varios meses y mantener un cable USB-C accesible en caso de descarga"
+      ],
+      "analysis": "El eLinkSmart P12 resuelve uno de los mayores quebraderos de cabeza cuando se pregunta cuantas huellas guarda candado biometrico para uso compartido en casa: no basta con almacenar 15 o 20 plantillas dactilares si luego no sabes de quién es cada una. Frente a los candados biométricos autónomos que solo permiten un reset completo cuando alguien deja de usar el trastero, su integración Bluetooth permite etiquetar cada registro con nombre propio, revocar un permiso individual en segundos y consultar qué usuario abrió el candado y a qué hora. A nivel físico combina cuerpo de aleación de zinc con arco inoxidable de 7–8 mm y sellado IP65, suficiente para trasteros comunitarios tranquilos, casilleros o cancelas interiores, aunque siempre recordando que la electrónica nunca debe reemplazar a la metalurgia de grado CEN en exteriores expuestos a robos violentos.",
+      "queryES": "eLinkSmart P12",
+      "queryUS": "eLinkSmart P12 fingerprint padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-real-huellas-y-dedos-por-persona",
+      "heading": "Por qué 20 huellas no equivalen a 20 personas distintas",
+      "level": 2,
+      "paragraphs": [
+        "Al leer la ficha técnica de un candado inteligente resulta habitual pensar que una capacidad de 15 o 20 huellas da margen para veinte personas. En la práctica cotidiana conviene dividir esa cifra entre dos o tres: por fiabilidad biométrica, cada usuario habitual debería registrar al menos dos dedos distintos —por ejemplo el pulgar y el índice de la mano dominante— para evitar quedarse fuera tras un pequeño corte, una tirita o piel excesivamente reseca en invierno.",
+        "Además, los primeros 1 o 2 espacios de memoria quedan reservados casi siempre al perfil de administrador. En una familia de cuatro o cinco miembros, un candado de 10 huellas llega muy justo si cada persona graba dos dedos, mientras que uno de 20 huellas ofrece holgura suficiente para cubrir a todos los convivientes más algún acceso puntual de confianza."
+      ],
+      "bullets": [
+        "Calcula siempre 2 huellas por usuario frecuente (mano derecha e izquierda o pulgar e índice).",
+        "En un modelo de 10 huellas caben con seguridad entre 3 y 4 personas reales.",
+        "En modelos de 20 huellas (con 2 de administrador) puedes gestionar cómodamente 6 a 8 personas con respaldo."
+      ]
+    },
+    {
+      "id": "rol-del-administrador-y-riesgo-modo-fabrica",
+      "heading": "La importancia crítica de las dos primeras huellas de administrador",
+      "level": 2,
+      "paragraphs": [
+        "El error inicial más peligroso al estrenar un candado biométrico es dejarlo en modo fábrica sin completar el alta de los administradores, o bien grabar en la posición número uno el dedo de un invitado o de un niño pequeño. Mientras la memoria está vacía (0 huellas guardadas), prácticamente cualquier candado biométrico abre con cualquier dedo de cualquier persona como demostración inicial.",
+        "Una vez que se registra la primera huella —y en muchos modelos también la segunda—, ese dedo pasa a ser la llave maestra del hardware. Sin la presencia física de esa huella administradora no es posible añadir nuevos familiares ni resetear el dispositivo desde el propio sensor. Por eso es buena práctica que las dos primeras ranuras pertenezcan a dos adultos distintos del hogar o a dos dedos diferentes de tu propia mano por si sufres una lesión temporal."
+      ],
+      "bullets": [
+        "Graba inmediatamente las dos huellas de administrador al sacar el candado de la caja.",
+        "No uses nunca el dedo de un menor en la posición #1: las crestas papilares cambian al crecer y fallan más a menudo.",
+        "Si el candado incluye aplicación Bluetooth, vincula la cuenta administradora principal antes de repartir permisos."
+      ],
+      "callout": {
+        "label": "Consejo de Supervivencia Biométrica",
+        "text": "Si tu candado biométrico no tiene app móvil ni llave física de emergencia, asigna el administrador #1 a tu pulgar derecho y el administrador #2 al índice de tu pareja o a tu propia mano izquierda. Si uno de los dos dedos queda inutilizado o el sensor falla por una rozadura, seguirás manteniendo el control total para añadir o borrar usuarios."
+      }
+    },
+    {
+      "id": "gestion-de-bajas-con-y-sin-app",
+      "heading": "Cómo borrar un usuario concreto sin reiniciar todo el candado",
+      "level": 2,
+      "paragraphs": [
+        "Existe una diferencia operativa enorme entre un candado biométrico autónomo (solo sensor) y uno híbrido conectado por Bluetooth. En los modelos puramente autónomos, la memoria funciona como una lista ciega: sabes que hay 12 huellas guardadas, pero el candado no muestra nombres ni permite borrar únicamente la huella número 7 cuando un excompañero de piso o un antiguo trabajador deja de tener acceso. La única salida en ese caso es ejecutar un borrado total de fábrica y volver a reunir a toda la familia para regrabar sus dedos.",
+        "Por el contrario, los modelos con aplicación móvil como el eLinkSmart P12 asignan un identificador editable a cada plantilla almacenada. Desde el teléfono puedes nombrar cada entrada ('Pulgar Marta', 'Índice Carlos'), habilitar accesos temporales mediante Bluetooth sin siquiera grabar la huella de una visita y eliminar un perfil concreto en dos segundos sin molestar al resto de usuarios."
+      ],
+      "bullets": [
+        "Sin app: requiere borrado completo de memoria y regrabación presencial de todo el grupo.",
+        "Con app BLE: permite borrado selectivo, códigos o desbloqueo remoto por proximidad y registro de auditoría.",
+        "Vigila la batería antes de realizar cambios masivos en memoria para evitar cortes durante la escritura."
+      ]
+    },
+    {
+      "id": "mejores-practicas-lectura-capacitiva",
+      "heading": "Técnica de registro para que el sensor capacitivo no falle en familia",
+      "level": 2,
+      "paragraphs": [
+        "Muchas quejas sobre candados biométricos lentos o caprichosos no se deben a un defecto del chip sino a un registro pobre durante los primeros cinco toques de configuración. Si apoyas el dedo exactamente en el mismo ángulo plano las cinco veces, el algoritmo solo memoriza el centro de la yema; en cuanto llegas con bolsas en la mano y apoyas el pulgar ligeramente ladeado, el lector rechaza la apertura.",
+        "Durante el alta de cada huella conviene rotar ligeramente el dedo entre captura y captura —centro, borde izquierdo, borde derecho y punta superior— con una presión moderada y la piel limpia y seca. Y ante la duda sobre la alimentación eléctrica, recuerda que todos estos candados pierden la capacidad de abrir si la batería de litio se agota por completo, por lo que conviene recargar en cuanto parpadee el LED rojo o tener localizado su puerto USB-C de emergencia para conectarle una batería portátil."
+      ],
+      "bullets": [
+        "Captura distintos ángulos de la misma yema durante los 5–10 toques de registro.",
+        "Limpia el sensor con un paño seco cada pocas semanas para retirar grasa acumulada.",
+        "Evita instalar candados biométricos en lugares de intemperie extrema sin cubierta si no superan IP65/IP66."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir capacidad y gestión biométrica según tu hogar",
+    "paragraphs": [
+      "Para uso estrictamente individual en una taquilla de gimnasio o maleta basta un modelo compacto de 10 huellas siempre que registres al menos dos dedos propios y mantengas cargada la batería. Sin embargo, para compartir un trastero, un cobertizo de jardín o una puerta auxiliar entre varios miembros de la familia, resulta mucho más práctico dar el salto a un modelo de 15–20 huellas con gestión por aplicación móvil como el eLinkSmart P12.",
+      "Antes de comprar, evalúa también el riesgo físico del lugar: los candados biométricos priorizan comodidad y control de acceso sin llaves, pero frente a ataques con radial o cizalla pesada en puertas exteriores vulnerables siguen por detrás de un buen candado mecánico de acero cementado con grado CEN 4."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se borran las huellas guardadas si el candado biométrico se queda sin batería?",
+      "answer": "No. Las plantillas biométricas se almacenan en memoria flash no volátil dentro del microcontrolador, por lo que se conservan intactas aunque la batería se descargue del todo. Basta conectar un cable USB-C con un powerbank para darle energía y abrir con tu huella."
+    },
+    {
+      "question": "¿Pueden fallar las huellas de niños pequeños o personas mayores?",
+      "answer": "Sí, es más frecuente. Los dedos muy pequeños o con piel muy fina, seca o desgastada generan menor contraste en el sensor capacitivo. En esos casos resulta muy útil contar con un modelo híbrido con app Bluetooth o código secundario de respaldo."
+    },
+    {
+      "question": "¿Es seguro que cualquiera pueda abrir el candado antes de grabar la primera huella?",
+      "answer": "Es el comportamiento estándar de fábrica para poder probar y configurar el primer administrador. Por eso nunca debes cerrar el candado sobre una puerta sin haber registrado antes al menos una huella administradora y verificado que otro dedo no registrado es rechazado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-huella-dactilar-biometricos",
+    "mejores-candados-inteligentes-bluetooth-app",
+    "abus-touch-57-45",
+    "candados-elinksmart-modelos-gamas"
+  ]
+}

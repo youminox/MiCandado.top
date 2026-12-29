@@ -1,0 +1,190 @@
+{
+  "id": 303,
+  "slug": "reclamacion-equipaje-abierto-aduanas-aviso-tsa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-maletas-tsa-viaje",
+  "title": "Qué Hacer si Encuentras la Nota de Inspección TSA en tu Maleta",
+  "metaDescription": "Guía práctica sobre aviso inspeccion tsa maleta que hacer: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "aviso inspeccion tsa maleta que hacer",
+  "secondaryKeywords": [
+    "aviso inspeccion tsa maleta que hacer",
+    "guia candados",
+    "seguridad fisica",
+    "forge tsa arco rígido open alert"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre aviso inspeccion tsa maleta que hacer",
+  "amazonBrandsModels": [
+    "Forge TSA Arco Rígido Open Alert"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "3,5–4 mm (arco rígido de acero)",
+    "materialAlloy": "Aleación de zinc reforzada + acero templado",
+    "securityRating": "Homologación Travel Sentry TSA007",
+    "weatherRating": "Uso interior / bodega de aeronave",
+    "mechanismType": "Combinación 3 dígitos + indicador Open Alert"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1614,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si te preguntas ante un aviso inspeccion tsa maleta que hacer, revisa tu equipaje junto a la cinta antes de abandonar la sala de recogida: comprueba el indicador Open Alert de tu candado, verifica que no falten pertenencias ni haya roturas en cremalleras o carcasa, fotografía el papel blanco oficial dentro de la maleta y abre un Parte de Irregularidad de Equipaje (PIR) en el mostrador de la aerolínea si detectas daños o sustracciones.",
+  "comparisonTable": {
+    "caption": "Escenarios tras detectar inspección o apertura en tu maleta facturada",
+    "headers": [
+      "Situación observada",
+      "Indicio en el candado o maleta",
+      "Responsable principal",
+      "Plazo máximo habitual",
+      "Acción inmediata recomendada"
+    ],
+    "rows": [
+      [
+        "Inspección limpia sin faltas",
+        "Nota oficial dentro + collar rojo Open Alert activo",
+        "Control aduanero o TSA sin daño",
+        "No requiere trámite",
+        "Verificar contenido, rearmar indicador y cerrar combinación"
+      ],
+      [
+        "Objeto perdido o sustraído",
+        "Aviso TSA presente o cremallera forzada sin nota",
+        "Aerolínea (Convenio de Montreal) o TSA si hubo negligencia",
+        "7 días (daños) / inmediato antes de salir de terminal",
+        "Abrir PIR en mostrador y denuncia policial si hubo robo"
+      ],
+      [
+        "Candado TSA cortado o carcasa rota",
+        "Candado inutilizado pese a llevar sello Travel Sentry",
+        "Aerolínea / reclamación SF-95 (EE. UU.)",
+        "7 días ante aerolínea (PIR obligatorio)",
+        "Fotografiar daño, guardar restos del candado y presentar PIR"
+      ],
+      [
+        "Maleta abierta sin nota oficial",
+        "Cremallera corrida o candado abierto sin testigo TSA",
+        "Aerolínea (manipulación en rampa o bodega)",
+        "Inmediato en zona de cintas (máx. 7 días)",
+        "No salir del aeropuerto sin PIR y fotos con hora visible"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Forge TSA Arco Rígido Open Alert",
+      "badge": "Testigo Visual de Apertura",
+      "bestFor": "Viajeros frecuentes a EE. UU., Canadá o rutas internacionales con maletas rígidas o cremalleras dobles",
+      "shackleSpec": "Arco rígido de acero endurecido de ~4 mm apto para ojales estándar",
+      "securitySpec": "Estándar Travel Sentry TSA007 con anillo rojo Open Alert",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Indicador mecánico rojo Open Alert que salta al usarse la llave maestra TSA",
+        "Combinación reprogramable de 3 dígitos sin llaves físicas que perder",
+        "Cuerpo compacto de aleación de zinc resistente a golpes en cintas transportadoras",
+        "Permite revisión oficial sin cortar el candado ni reventar los carros de la cremallera"
+      ],
+      "pros": [
+        "Delata de un vistazo en la cinta de equipajes si el candado fue abierto con llave maestra",
+        "Evita que el personal de control destruya el cierre al detectar algo sospechoso en el escáner",
+        "Arco rígido mucho más resistente a tirones en rodillos que los cables finos baratos"
+      ],
+      "cons": [
+        "No impide un ataque con herramientas pesadas en exterior ni sustituye a una caja fuerte",
+        "Si un agente abre por el carro de cremallera sin tocar el candado, el testigo no salta"
+      ],
+      "analysis": "El Forge TSA Arco Rígido Open Alert aporta una función práctica que muchos viajeros desconocen hasta su primer contratiempo: un anillo indicador rojo en la base del arco que únicamente queda visible cuando alguien desbloquea el mecanismo con la llave maestra homologada TSA007. Si abres el candado con tu propia combinación de tres dígitos, el collar permanece oculto o se restablece al cerrar; por el contrario, al ver ese testigo rojo nada más recoger la maleta de la cinta, sabes al instante que fue inspeccionada y puedes abrirla en la propia sala de llegadas para revisar objetos de valor antes de cruzar las puertas de salida. Su arco rígido de acero encaja en los tiradores de cremallera superpuestos y soporta los impactos en toboganes de equipaje sin doblarse con facilidad.",
+      "queryES": "Forge TSA candado Open Alert arco rigido",
+      "queryUS": "Forge TSA lock Open Alert rigid shackle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-nota-inspeccion-tsa",
+      "heading": "Qué significa realmente la nota de inspección TSA y cuándo aparece",
+      "level": 2,
+      "paragraphs": [
+        "La nota impresa («Notice of Baggage Inspection») que deposita la Transportation Security Administration en Estados Unidos —o los avisos equivalentes en aeropuertos adheridos de Canadá, Japón, Reino Unido o la Unión Europea cuando intervienen controles aduaneros— confirma que tu maleta facturada activó una alerta en el escáner de rayos X o fue seleccionada al azar para revisión física.",
+        "Cuando el equipaje lleva un candado certificado Travel Sentry (reconocible por el rombo rojo y el código grabado TSA002 o TSA007 en el bombín), el agente utiliza su llave maestra para abrirlo sin destruir el cierre, revisa el contenido, introduce la hoja informativa con la fecha o número de estación y vuelve a cerrarlo. Si olvidaste usar un candado homologado, el personal tiene autoridad legal para cortar el arco o los tiradores de la cremallera sin obligación de reponer un candado no autorizado."
+      ],
+      "bullets": [
+        "Es un documento oficial de trazabilidad que certifica que la apertura obedeció a un protocolo de seguridad.",
+        "Suele activarse por baterías portátiles, frascos densos de cosmética, quesos, embutidos o cables agrupados.",
+        "Conserva la nota junto a la tarjeta de embarque y la etiqueta adhesiva de facturación del equipaje."
+      ]
+    },
+    {
+      "id": "como-actuar-antes-de-salir-del-aeropuerto",
+      "heading": "Pasos exactos antes de abandonar la sala de recogida de equipajes",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro en cualquier reclamación aeroportuaria es actuar antes de cruzar la zona de aduanas hacia el vestíbulo público. Si ves el anillo rojo Open Alert desplegado en un candado como el Forge TSA, o detectas cualquier manipulación en los tiradores de la maleta, apártate a un lado junto a la cinta, ábrela y realiza un inventario rápido de cámaras, perfumes, relojes o regalos.",
+        "Si todo está intacto y bien colocado, basta con rearmar el testigo rojo introduciendo el arco tras introducir tu clave y seguir tu camino. En cambio, si falta algún artículo o la cremallera o carcasa muestran daños, acude de inmediato al mostrador de equipajes de tu aerolínea (Lost & Found) antes de salir de la zona restringida para tramitar el Parte de Irregularidad de Equipaje (PIR) y haz fotografías nítidas donde se vean la etiqueta de facturación, el daño y la nota TSA."
+      ],
+      "callout": {
+        "label": "Regla de los plazos",
+        "text": "Bajo el Convenio de Montreal, que rige la mayoría de vuelos internacionales desde España y Latinoamérica, dispones de un máximo de 7 días desde la recepción de la maleta para formalizar por escrito una reclamación por daños o faltantes tras emitir el PIR."
+      }
+    },
+    {
+      "id": "a-quien-reclamar-aerolinea-o-tsa",
+      "heading": "A quién reclamar si falta contenido o destrozaron el candado TSA",
+      "level": 2,
+      "paragraphs": [
+        "Existe una confusión habitual entre responsabilizar a la agencia de seguridad del aeropuerto o a la compañía aérea. Ante objetos sustraídos o roturas durante el transporte, la interlocutora legal directa frente al pasajero es la aerolínea con la que contrataste el billete, pues el equipaje estuvo bajo su custodia desde el mostrador de facturación hasta la entrega en destino.",
+        "En vuelos dentro o desde Estados Unidos, si existe evidencia clara de que un inspector de la TSA causó un daño evitable —por ejemplo, romper un candado TSA007 válido sin intentar abrirlo o fracturar un cierre rígido por mal reempaquetado—, puedes además presentar una reclamación federal mediante el formulario Standard Form 95 (SF-95) en el portal oficial de la TSA adjuntando recibos, fotos, billete y número de PIR. En España y Latinoamérica, tras el PIR con la aerolínea, puedes escalar el expediente ante AESA, PROFECO, SERNAC o la autoridad aeronáutica local si la compañía rechaza indemnizar conforme al tope de Derechos Especiales de Giro (DEG)."
+      ],
+      "bullets": [
+        "Presenta siempre el PIR en el aeropuerto y guarda una copia sellada o el código de referencia.",
+        "Si sospechas robo deliberado, interpone denuncia ante la policía del aeropuerto el mismo día.",
+        "Revisa si la tarjeta de crédito con la que pagaste el vuelo o tu seguro de viaje cubre robos y daños de equipaje."
+      ]
+    },
+    {
+      "id": "como-prevenir-aperturas-y-proteger-maleta",
+      "heading": "Cómo reducir inspecciones y blindar la cremallera sin perder homologación TSA",
+      "level": 2,
+      "paragraphs": [
+        "Muchos registros manuales se producen por desorden en el escáner: cargadores enredados, líquidos en recipientes opacos o recuerdos metálicos colocados sobre baterías externas. Agrupar la electrónica en bolsas transparentes en el equipaje de mano y evitar artículos prohibidos en bodega (como power banks de litio, que deben viajar en cabina) reduce drásticamente las aperturas aleatorias.",
+        "Por otra parte, recuerda que un candado TSA protege los tiradores, pero en maletas blandas de cremallera simple un ladrón puede separar los dientes con un bolígrafo si no usas doble cremallera antirrobo o una cinta perimetral TSA. Combinar una maleta de carcasa rígida con cierre de marcos o doble cremallera y un candado con testigo Open Alert ofrece el mejor equilibrio entre agilidad aduanera y control real sobre tu equipaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en un candado TSA antes de tu próximo vuelo internacional",
+    "paragraphs": [
+      "Fíjate en tres detalles clave antes de comprar: que muestre claramente el logotipo rojo del diamante Travel Sentry y el código TSA007 o TSA002 grabado junto a la cerradura, que el grosor del arco (rígido de 3,5–4 mm o cable trenzado revestido) pase sin holguras ni atascos por los ojales de tu maleta, y que incorpore indicador Open Alert para saber con certeza si alguien lo abrió en tránsito.",
+      "Tras cada viaje, comprueba el giro de las ruedas numéricas y cambia la combinación si prestaste la maleta, evitando claves triviales como 000, 123 o tu año de nacimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué me han dejado una nota TSA si mi candado ya tenía el logo TSA?",
+      "answer": "Precisamente porque tu candado era TSA pudieron abrirlo con su llave maestra sin cortarlo, revisar el interior y volver a cerrarlo dejando la nota obligatoria para informarte de la inspección."
+    },
+    {
+      "question": "¿Puedo reclamar si cortaron mi candado TSA homologado?",
+      "answer": "Sí. Aunque la TSA puede cortar candados no homologados, si cortaron un modelo certificado Travel Sentry por un atasco o descuido, fotografía los restos junto a la nota, abre un PIR con la aerolínea y presenta reclamación con el justificante de compra del candado y la maleta."
+    },
+    {
+      "question": "¿Cómo se reinicia el indicador rojo Open Alert en un candado Forge TSA?",
+      "answer": "En los modelos con indicador en el cuello del arco, basta con introducir tu combinación personal, abrir el arco por completo y volver a presionarlo hacia abajo hasta que el aro rojo quede oculto en su alojamiento."
+    },
+    {
+      "question": "¿Sirven los candados TSA en vuelos dentro de España, Europa y Latinoamérica?",
+      "answer": "Sí. Aunque el estándar nació en Estados Unidos, hoy es reconocido por controles aduaneros y de seguridad de decenas de países europeos, americanos y asiáticos, por lo que funciona como un candado de combinación normal en rutas domésticas y evita cortes en vuelos internacionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-tsa-maletas-viaje",
+    "mejores-candados-mochilas-equipaje-estuches",
+    "candado-tsa-forge-cable-acero",
+    "forge-tsa-arco-rigido-alert-analisis"
+  ]
+}

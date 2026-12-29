@@ -1,0 +1,200 @@
+{
+  "id": 221,
+  "slug": "como-elegir-tamano-arco-u-lock-cuadro-ebike",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-bicicletas-patinetes",
+  "title": "Qué Tamaño de U-Lock Necesita un Cuadro Grueso de E-Bike",
+  "metaDescription": "Guía práctica sobre tamano arco u lock cuadro ancho ebike: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "tamano arco u lock cuadro ancho ebike",
+  "secondaryKeywords": [
+    "tamano arco u lock cuadro ancho ebike",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit xplus 540"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre tamano arco u lock cuadro ancho ebike",
+  "amazonBrandsModels": [
+    "ABUS Granit XPlus 540"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "13–16 mm (arco parabólico)",
+    "materialAlloy": "Acero cementado / Aleación endurecida",
+    "securityRating": "Sold Secure Gold / Diamond / ART 2-3",
+    "weatherRating": "IP54–IP65 (tapa antipolvo en bocallave)",
+    "mechanismType": "Cilindro de discos XPlus con doble bloqueo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1643,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamano arco u lock cuadro ancho ebike ideal requiere entre 105 y 115 mm de anchura interior y de 230 a 300 mm de longitud útil para abrazar tubos con batería integrada. Un arco mini de 80 mm solo sirve en el triángulo trasero, mientras que un formato de 300 mm amarra cuadro, rueda posterior y poste urbano sin holguras peligrosas.",
+  "comparisonTable": {
+    "caption": "Dimensiones útiles de arco en U-Lock según geometría del cuadro de bicicleta eléctrica",
+    "headers": [
+      "Formato de U-Lock",
+      "Luz interior habitual (ancho × alto)",
+      "Compatibilidad con tubo de e-bike",
+      "Riesgo de apalancamiento",
+      "Uso urbano recomendado"
+    ],
+    "rows": [
+      [
+        "Mini / Compacto",
+        "80–85 mm × 140–175 mm",
+        "Solo triángulo trasero o método Sheldon Brown",
+        "Muy bajo (sin espacio para gato o palanca)",
+        "Paradas breves con aparcabicis fino"
+      ],
+      [
+        "Estándar medio",
+        "105–110 mm × 225–230 mm",
+        "Tubo vertical y horquilla trasera; justo en tubo con batería",
+        "Bajo si se rellena el hueco con rueda y poste",
+        "Uso diario en ciudad con bolardos medianos"
+      ],
+      [
+        "Largo / Gran formato",
+        "108–115 mm × 290–300 mm",
+        "Abraza tubo diagonal ancho (65–85 mm) y rueda trasera",
+        "Medio si queda aire libre; óptimo al incluir dos tubos",
+        "E-bikes de batería integrada y farolas gruesas"
+      ],
+      [
+        "Arco ancho especial (Wide)",
+        "125–135 mm × 240–260 mm",
+        "Cuadros cargo, fat e-bikes y baterías externas",
+        "Medio-Alto si no se ajusta al punto de anclaje",
+        "Postes anchos de biciestacionamiento y bicis de carga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit XPlus 540",
+      "badge": "Referencia de 230 / 300 mm",
+      "bestFor": "Bicicletas eléctricas urbanas con tubo diagonal voluminoso",
+      "shackleSpec": "Arco parabólico cuadrado de acero cementado de 13 mm con doble enganche",
+      "securitySpec": "Sold Secure Gold / ART 3 / Nivel ABUS 15",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Disponible en versión de 230 mm y 300 mm de longitud interior",
+        "Ancho útil de 108 mm pensado para abrazar cuadros sobredimensionados",
+        "Cilindro de discos ABUS XPlus resistente a ganzuado y bumping",
+        "Sección cuadrada parabólica que obliga a realizar dos cortes con radial o amoladora"
+      ],
+      "pros": [
+        "La versión de 300 mm permite amarrar cuadro ancho y rueda trasera a postes gruesos",
+        "Sistema Power Cell que absorbe impactos y torsiones sobre el cuerpo de cierre",
+        "Tapa manual en la cerradura que protege los discos frente a lluvia y salpicaduras"
+      ],
+      "cons": [
+        "Peso cercano a 1,65–1,85 kg que se nota en desplazamientos sin alforja",
+        "Su ancho de 108 mm puede quedarse justo en cuadros cargo con batería doble"
+      ],
+      "analysis": "El ABUS Granit XPlus 540 resuelve el problema geométrico clásico de las e-bikes modernas: combina un ancho interior de 108 mm con un largo opcional de 300 mm sin sacrificar rigidez torsional. Su arco parabólico de 13 mm en acero cementado cuenta con doble bloqueo real en ambos extremos, impidiendo que un corte único permita girar la horquilla para liberar la bici, y su cilindro XPlus elimina muelles oxidables en uso diario.",
+      "queryES": "ABUS Granit XPlus 540 300mm candado bicicleta",
+      "queryUS": "ABUS Granit XPlus 540 300mm u lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-cuadro-ebike-vs-bici-convencional",
+      "heading": "Por qué el cuadro de una bicicleta eléctrica rompe las medidas clásicas de U-Lock",
+      "level": 2,
+      "paragraphs": [
+        "En una bicicleta urbana convencional de acero o aluminio, el tubo diagonal ronda los 35 a 45 milímetros de diámetro. Cualquier U-Lock estándar con 85 o 100 mm de anchura interna abraza sin dificultad tanto ese tubo como la barra vertical de un aparcabicis o biciestacionamiento.",
+        "Las bicicletas eléctricas actuales, en cambio, ocultan baterías de 500 a 750 Wh dentro de tubos hidroformados que alcanzan entre 70 y 95 mm de ancho y hasta 115 mm de perfil vertical. Si a esa sección se suma un tubo de mobiliario urbano de 50 o 60 mm, un arco compacto se queda físicamente corto y no llega a cerrar sus dos patas en el travesaño."
+      ],
+      "bullets": [
+        "Tubo diagonal con batería integrada: entre 70 y 95 mm de anchura real incluyendo molduras plásticas.",
+        "Tubo vertical (sillín): suele medir entre 34,9 y 42 mm, aunque en cuadros de doble suspensión queda bloqueado por el amortiguador.",
+        "Vainas traseras reforzadas: más anchas que en una bici mecánica para soportar motores traseros o par elevado de pedalier."
+      ]
+    },
+    {
+      "id": "como-medir-luz-interior-real",
+      "heading": "Cómo calcular el tamaño exacto del arco antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido consiste en guiarse por la longitud exterior que aparece en la caja del fabricante. La cifra determinante es la luz útil interior: el rectángulo real comprendido entre la cara interna de la barra de cierre y la curvatura interna del arco, descontando el revestimiento de goma o silicona que evita rayaduras.",
+        "Para calcular la medida segura en casa, toma un calibrador o una cinta métrica flexible y suma el grosor del punto del cuadro donde piensas atar la bicicleta más el diámetro del poste habitual en tu ciudad (un U invertido estándar mide entre 48 y 60 mm). Añade un margen mínimo de 15 mm para poder maniobrar el arco sin forzar cables hidráulicos ni dañar el puerto de carga de la batería."
+      ],
+      "bullets": [
+        "Anchura mínima útil (eje corto): 105 a 115 mm si vas a rodear el tubo vertical junto al poste o pasar por el triángulo trasero.",
+        "Longitud interior (eje largo): 230 mm para un amarre directo al cuadro; 290 a 300 mm si necesitas cruzar cuadro, llanta trasera y poste ancho.",
+        "Espesor del arco: entre 13 y 16 mm en acero cementado para resistir cizallas manuales de palanca larga y obligar al uso de radial o amoladora."
+      ],
+      "callout": {
+        "label": "Regla de Taller",
+        "text": "Un arco excesivamente grande no aporta más seguridad: si sobra más de un puño de espacio vacío dentro de la U, un ladrón puede insertar un gato hidráulico compacto o una palanca de tubo para reventar el cuerpo de cierre por tracción."
+      }
+    },
+    {
+      "id": "puntos-de-anclaje-y-metodo-sheldon-brown",
+      "heading": "Dónde colocar el U-Lock en un cuadro ancho sin sacrificar la rueda trasera",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un arco de 300 mm, intentar abrazar el tubo diagonal grueso de una e-bike junto a una farola ancha suele resultar imposible o deja la rueda trasera expuesta. En bicicletas eléctricas con motor en el buje trasero o cambios internos de gama alta, perder esa rueda supone un coste cercano al de la propia batería.",
+        "La solución técnica más eficaz es aplicar el método Sheldon Brown adaptado a e-bikes: pasar un U-Lock de formato medio (105 × 230 mm) o largo por el interior del triángulo trasero, rodeando únicamente la llanta y el neumático trasero por dentro de las vainas y tirantes, junto al soporte fijo. Al no poder extraer la rueda a través del triángulo cerrado del cuadro, toda la bicicleta queda inmovilizada con el menor volumen de aire libre dentro del arco."
+      ],
+      "bullets": [
+        "Ventaja del triángulo trasero: evita pelear con tubos diagonales de 90 mm y reduce al mínimo el hueco para ataques con palanca.",
+        "Complemento delantero: combina el U-Lock principal con un segundo arco mini o cable trenzado únicamente para inmovilizar la rueda delantera.",
+        "Precaución en cuadros de carbono o soldaduras finas: coloca el arco cerca de las punteras o del tubo del sillín, nunca apoyando todo el peso sobre una vaina delgada."
+      ]
+    },
+    {
+      "id": "grosor-acero-doble-bloqueo-y-peso",
+      "heading": "Equilibrio entre diámetro del arco, doble bloqueo y transporte diario",
+      "level": 2,
+      "paragraphs": [
+        "Aumentar la longitud del arco a 300 mm tiene dos consecuencias físicas directas: eleva el momento flector si alguien intenta retorcer el candado y añade entre 250 y 400 gramos de acero adicional. Por ese motivo, en arcos largos resulta imprescindible exigir doble bloqueo por bolas o pestillos cementados en ambas patas del arco.",
+        "Los U-Locks económicos de bloqueo simple solo fijan una pata y dejan la otra insertada en un alojamiento liso. Con un corte único de sierra o amoladora en un lateral, el ladrón gira la U y libera la bicicleta eléctrica en segundos. En cambio, un acero cementado de 13 a 16 mm con doble cierre endurecido exige dos cortes completos en ambos brazos del arco, duplicando ruido, chispas y tiempo de exposición."
+      ],
+      "bullets": [
+        "Busca certificaciones independientes como Sold Secure Gold o Diamond, o bien clasificación ART 2 o ART 3.",
+        "Verifica si el soporte de cuadro incluido soporta cuadros gruesos mediante bridas largas o si conviene llevar el U-Lock en portabultos o mochila.",
+        "Evita arcos con diámetro inferior a 12 mm en e-bikes de más de 1.500 €, ya que ceden ante cizallas largas silenciosas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para acertar con el tamaño de tu U-Lock en e-bike",
+    "paragraphs": [
+      "Antes de decidirte entre un formato medio de 230 mm y uno largo de 300 mm, inspecciona los aparcamientos reales que usas a diario en tu ruta. Si sueles amarrar la bicicleta eléctrica a horquillas metálicas finas en garajes comunitarios o estaciones intermodales, un arco de 108 × 230 mm pasado por el triángulo trasero ofrece el mejor balance entre peso, compacidad y resistencia frente a gatos mecánicos.",
+      "Por el contrario, si aparcas en vía pública frente a postes de señalización anchos, vallas gruesas o barandillas cuadradas, da el salto a un arco largo de 300 mm con doble bloqueo y cilindro de discos. Rellena siempre todo el espacio interior abrazando cuadro, rueda trasera y poste para mantener la rigidez estructural del conjunto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un U-Lock mini de 80 mm para una bicicleta eléctrica con batería integrada?",
+      "answer": "No para abrazar el tubo diagonal ni el poste a la vez. Un modelo mini de 80 × 150 mm solo sirve en e-bikes si utilizas el triángulo trasero rodeando únicamente la rueda posterior dentro de las vainas, y siempre sobre aparcabicis de tubo delgado."
+    },
+    {
+      "question": "¿Es menos seguro un U-Lock de 300 mm que uno de 230 mm?",
+      "answer": "Solo si queda espacio vacío dentro del arco. Si la longitud extra de 300 mm se aprovecha para incluir el tubo del cuadro, la rueda trasera y un poste grueso sin dejar huecos amplios, la resistencia frente a palancas o gatos sigue siendo muy alta, siempre que tenga doble bloqueo."
+    },
+    {
+      "question": "¿Qué grosor mínimo de arco necesita una e-bike aparcada en la calle?",
+      "answer": "Para estancias urbanas de más de 30 minutos conviene un mínimo de 13 mm de acero cementado con certificación Sold Secure Gold, subiendo a 14–16 mm (Sold Secure Diamond) en ciudades con alta incidencia de robos con amoladora portátil."
+    },
+    {
+      "question": "¿Cómo transporto un U-Lock largo de casi 2 kg sin dañar el cuadro ancho?",
+      "answer": "En cuadros con batería integrada las abrazaderas plásticas de serie suelen quedarse cortas o vibrar demasiado. La opción más fiable es montarlo en un soporte anclado al portabultos trasero, dentro de una alforja acolchada o sujeto con correas de velcro grueso sobre la parrilla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-bicicleta-antirrobo-seguros",
+    "mejores-candados-plegables-patinete-ebike",
+    "kryptonite-evolution-series-4",
+    "candados-kryptonite-modelos-gamas"
+  ]
+}

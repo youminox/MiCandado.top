@@ -1,0 +1,202 @@
+{
+  "id": 201,
+  "slug": "cuanto-resiste-candado-arco-6mm-8mm-12mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-alta-seguridad-exteriores",
+  "title": "Qué Grosor de Arco Resiste una Cizalla de 60 y 90 cm",
+  "metaDescription": "Guía práctica sobre grosor minimo arco candado cizalla: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "grosor minimo arco candado cizalla",
+  "secondaryKeywords": [
+    "grosor minimo arco candado cizalla",
+    "guia candados",
+    "seguridad fisica",
+    "master lock m5eurdlf"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre grosor minimo arco candado cizalla",
+  "amazonBrandsModels": [
+    "Master Lock M5EURDLF"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6–14 mm",
+    "materialAlloy": "Acero cementado / Carburo de boro",
+    "securityRating": "UNE-EN 12320 CEN 3–6",
+    "weatherRating": "IP65–IP66 (cubrebocallave)",
+    "mechanismType": "Doble bloqueo por bolas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1610,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para resistir una cizalla manual de 60 cm (24 pulgadas), el grosor mínimo recomendado es de 10 mm en acero cementado o carburo de boro; si el ataque emplea una cizalla de 90 cm (36 pulgadas), necesitas al menos 12 a 14 mm reales de acero templado con geometría de arco corto o protegido para impedir el apoyo de las mordazas.",
+  "comparisonTable": {
+    "caption": "Resistencia real según diámetro de arco, aleación y longitud de cizalla",
+    "headers": [
+      "Diámetro de arco",
+      "Material típico",
+      "Cizalla 60 cm (24\")",
+      "Cizalla 90 cm (36\")",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "4 – 6 mm",
+        "Acero dulce / latón / aluminio Titalium",
+        "Corte inmediato (< 2 s)",
+        "Corte instantáneo",
+        "Taquilla / casillero interior, TSA007, OSHA LOTO"
+      ],
+      [
+        "8 mm",
+        "Acero endurecido estándar",
+        "Resiste mordida simple; cede con apoyo al suelo",
+        "Corte en 3 – 8 s",
+        "Trasteros con vigilancia, cancelas secundarias"
+      ],
+      [
+        "10 mm",
+        "Carburo de boro / acero cementado",
+        "Muy alta resistencia (frena mordazas)",
+        "Resiste si es arco corto; vulnerable si cuelga libre",
+        "Cobertizos, verjas, cajas de herramientas (CEN 3–4)"
+      ],
+      [
+        "11 – 12 mm",
+        "Acero aleado cementado (CEN 4–5)",
+        "Prácticamente inmune a mano alzada",
+        "Exige palanca extrema contra el suelo y mella filos",
+        "Portones exteriores, motos, persianas o cortinas metálicas"
+      ],
+      [
+        "14 mm o más",
+        "Acero cementado / cierre oculto",
+        "Imposible por apertura de boca",
+        "Inmune a cizalla manual estándar",
+        "Naves, almacenes, Sold Secure Gold / Diamond, SRA, ART"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock M5EURDLF",
+      "badge": "Carburo de Boro 10 mm",
+      "bestFor": "Cobertizos, portones residenciales, rejas y uso exterior diario",
+      "shackleSpec": "Arco octogonal carburo de boro 10 mm (38 mm alto)",
+      "securitySpec": "Doble bloqueo por bolas / Resistencia corte superior",
+      "priceRange": "22 € – 34 €",
+      "keySpecs": [
+        "Arco octogonal Tough-Cut en aleación de carburo de boro",
+        "Cuerpo de acero laminado de 51 mm con refuerzo zincado",
+        "Doble bloqueo por bolas templadas contra tracción y cuñas",
+        "Funda termoplástica y tapa protectora frente a lluvia"
+      ],
+      "pros": [
+        "El perfil octogonal reduce la superficie de contacto de las mordazas",
+        "Excelente relación entre grosor anticizalla y precio contenido",
+        "Sello climático básico que protege el cilindro del agua"
+      ],
+      "cons": [
+        "Cilindro de 4 pines con protección básica frente a ganzuado avanzado",
+        "Arco largo de 38 mm más expuesto si no se ajusta al herraje"
+      ],
+      "analysis": "El Master Lock M5EURDLF ejemplifica por qué el diámetro no actúa solo: su arco de 10 mm en carburo de boro duplica la dureza superficial frente al acero dulce convencional, obligando a las cuchillas de una cizalla de 60 cm a patinar o mellarse antes de iniciar la muesca. Además, el doble bloqueo por bolas evita que el atacante doble el cuerpo con palanca.",
+      "queryES": "Master Lock M5EURDLF candado carburo de boro",
+      "queryUS": "Master Lock M5EURDLF heavy duty padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-palanca-cizalla-60-vs-90",
+      "heading": "Física del corte: por qué 30 cm extra de mango multiplican la fuerza",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se calcula el grosor minimo arco candado cizalla, conviene entender cómo multiplica la fuerza una herramienta de corte por palanca compuesta. Una cizalla corta de 45 a 60 cm trabaja habitualmente a mano alzada: la fuerza aplicada por los brazos del ladrón rara vez supera los 600 a 800 N en los mangos, generando una presión de corte limitada en las cuchillas de acero al cromo-molibdeno.",
+        "El salto a una cizalla de 90 cm (36 pulgadas) o 105 cm cambia por completo la ecuación mecánica. Además de aumentar el brazo de palanca casi un 60 %, la longitud permite apoyar un mango directamente contra el suelo o contra un muro y cargar todo el peso corporal sobre el brazo superior. Ese gesto triplica la carga puntual en el vértice de las mordazas y logra superar la resistencia al cizallamiento de arcos de 8 y hasta 10 mm si el acero carece de tratamiento térmico profundo."
+      ],
+      "bullets": [
+        "Cizalla de 60 cm: apertura de boca máxima cercana a 10–11 mm; portátil en mochila pero limitada frente a arcos cementados.",
+        "Cizalla de 90 cm: apertura útil de 13 a 16 mm; exige ocultación en vehículo o bolsa deportiva larga y punto de apoyo firme.",
+        "Efecto muesca: las cuchillas no cortan todo el diámetro de golpe, sino que concentran toneladas por milímetro cuadrado hasta fracturar la sección restante."
+      ]
+    },
+    {
+      "id": "que-ocurre-con-6mm-8mm-10mm-12mm",
+      "heading": "Comportamiento real de arcos de 6 mm, 8 mm, 10 mm y 12 mm",
+      "level": 2,
+      "paragraphs": [
+        "Un arco de 6 mm —habitual en candados de taquilla, casillero de gimnasio o modelos ligeros de aluminio Titalium— ofrece una resistencia meramente disuasoria frente a tenazas o cizallas. Incluso unos alicates de corte diagonal grandes o una cizalla compacta de 35 cm lo seccionan en un segundo sin apenas esfuerzo ni ruido.",
+        "Al subir a 8 mm en acero endurecido, las tenazas pequeñas ya no bastan y una cizalla de 60 cm requiere dos manos y buena alineación; sin embargo, una herramienta de 90 cm apoyada en el suelo lo parte limpiamente. A partir de 10 mm en carburo de boro o acero cementado, el corte con 60 cm fracasa en la mayoría de intentos al no poder abrir la boca lo suficiente como para abrazar el centro del arco. El escalón de 12 a 14 mm marca el umbral profesional: aquí las mordazas de 90 cm suelen quedar al límite de su apertura geométrica y la dureza por encima de 60 HRC mella el filo antes de provocar la fractura."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Un arco de acero dulce sin cementar de 12 mm puede ceder antes que un arco de carburo de boro de 10 mm. El diámetro sin dureza superficial (mínimo 58–62 HRC) solo añade peso, no resistencia al corte."
+      }
+    },
+    {
+      "id": "geometria-arco-corto-y-cuerpo-protegido",
+      "heading": "Geometría del arco y sistemas anticizalla: cómo anular la mordaza",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un candado de 12 mm pierde gran parte de su ventaja si cuelga de un arco largo (50 o 60 mm de luz vertical) sobre una argolla holgada. Ese espacio libre permite encajar perpendicularmente las mandíbulas de la cizalla y obtener el ángulo óptimo de compresión.",
+        "Para neutralizar la herramienta sin depender únicamente de un grosor descomunal, los fabricantes recurren a tres soluciones mecánicas: cuerpos con hombros elevados (shrouded) que tapan los laterales del arco, candados de arco cerrado o disco con hueco mínimo, y cierres de bloque blindado para persiana o cortina metálica donde el bulón recto queda envuelto por acero macizo."
+      ],
+      "bullets": [
+        "Arco protegido (hombros altos): impide que las cuchillas de una cizalla de 90 cm abracen la base del grillete.",
+        "Doble bloqueo por bolas: incluso si alguien corta un brazo con radial o amoladora, el arco no gira y obliga a un segundo corte.",
+        "Ajuste exacto al portacandado: elige siempre el menor diámetro de luz vertical posible para que no quepa la cabeza de la tenaza."
+      ]
+    },
+    {
+      "id": "normativas-y-corte-termico-o-abrasivo",
+      "heading": "Normativa UNE-EN 12320 y el límite frente a la radial o amoladora",
+      "level": 2,
+      "paragraphs": [
+        "Las certificaciones europeas UNE-EN 12320 (grados CEN 1 a 6) junto con sellos independientes como Sold Secure Gold y Diamond, SRA o ART miden el tiempo y la fuerza necesarios para vencer un candado. A partir de CEN 4 suelen exigirse arcos mínimos de 10 a 12 mm en acero cementado o aleado, mientras que CEN 5 y CEN 6 exigen secciones de 12 a 16 mm capaces de soportar varias toneladas de corte y tracción.",
+        "Conviene mantener expectativas realistas: ninguna cizalla manual compite contra una radial o amoladora a batería con disco de corte fino de 1 mm, que atraviesa 12 mm de acero en menos de 20 segundos generando chispas y ruido intenso. En entornos exteriores húmedos también importa la corrosión: un arco de acero inoxidable AISI 316 resiste la salinidad con IP66 o IP67, aunque es más blando al cizallamiento que el carburo de boro, por lo que conviene compensar usando un modelo de arco oculto."
+      ],
+      "bullets": [
+        "CEN 1–2: solo uso ligero interior, equipaje Travel Sentry TSA007 o consignas de baja exposición.",
+        "CEN 3–4: cobertizos, furgonetas ligeras y rejas residenciales con arcos de 9 a 11 mm.",
+        "CEN 5–6 / Sold Secure Diamond: persianas comerciales, almacenes y anclajes de motocicleta en vía pública."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué grosor elegir según tu punto de cierre",
+    "paragraphs": [
+      "Si vas a cerrar una taquilla de vestuario o una caja de herramientas interior, un arco de 6 a 8 mm de calidad es cómodo y suficiente. En cambio, para cualquier portón exterior, trastero comunitario o bicicleta en la calle, fija el listón mínimo en 10 mm de carburo de boro o acero cementado con doble bloqueo por bolas y herraje ajustado.",
+      "Para persianas comerciales, locales a pie de calle o motos de alto valor, sube a 12 o 14 mm dentro de un cuerpo con hombros protectores o bloque monobloque. Así descartarás por completo las cizallas de 60 y 90 cm y forzarás al ladrón a delatarse con herramientas eléctricas ruidosas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un candado de 10 mm es suficiente para evitar una cizalla de 60 cm?",
+      "answer": "Sí, siempre que el arco sea de acero cementado o aleación de carburo de boro y esté bien ajustado al pasador. La mayoría de cizallas de 60 cm apenas logran morder 10 mm con ángulo favorable y sus filos sufren mellas graves antes de cortar la sección."
+    },
+    {
+      "question": "¿Por qué algunos candados de 12 mm de acero inoxidable se cortan más fácil?",
+      "answer": "El acero inoxidable austenítico (como el AISI 304 o AISI 316) destaca por su resistencia extrema al óxido marino y lluvia ácida, pero no admite temple térmico tan duro como el acero al carbono cementado. Frente a una cizalla de 90 cm ofrece menos dureza superficial que el carburo de boro."
+    },
+    {
+      "question": "¿Sirve un candado de arco largo si es de 12 mm de grosor?",
+      "answer": "Reduce parte de la ventaja de seguridad, porque la luz vertical adicional permite apoyar con comodidad las cuchillas de una cizalla de 90 cm o introducir una barra de palanca. Usa arco largo solo cuando el herraje lo exija de forma inevitable."
+    },
+    {
+      "question": "¿Qué diferencia hay entre acero endurecido y carburo de boro frente a una cizalla?",
+      "answer": "El acero endurecido genérico suele rondar 45–52 HRC y puede ceder con cizallas largas. El carburo de boro y el acero cementado profundo superan los 60 HRC en la capa externa, creando una corteza cerámica o martensítica muy dura que desliza y mella las mordazas de la herramienta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-alta-seguridad-exterior",
+    "mejores-candados-impermeables-lluvia-antioxido",
+    "abus-granit-37-55",
+    "candados-master-lock-modelos-gamas"
+  ]
+}

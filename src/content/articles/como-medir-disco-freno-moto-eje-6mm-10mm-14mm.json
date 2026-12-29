@@ -1,0 +1,190 @@
+{
+  "id": 78,
+  "slug": "como-medir-disco-freno-moto-eje-6mm-10mm-14mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-motocicletas-antirrobo",
+  "title": "Cómo Medir tu Disco de Freno para Elegir Eje de 6, 10 o 14 mm",
+  "metaDescription": "Guía práctica sobre medir disco freno moto pinza 6mm 10mm 14mm: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "medir disco freno moto pinza 6mm 10mm 14mm",
+  "secondaryKeywords": [
+    "medir disco freno moto pinza 6mm 10mm 14mm",
+    "guia candados",
+    "seguridad fisica",
+    "urban security ur6"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre medir disco freno moto pinza 6mm 10mm 14mm",
+  "amazonBrandsModels": [
+    "Urban Security UR6"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6 mm / 10 mm / 14 mm",
+    "materialAlloy": "Acero inoxidable / acero cementado SRA",
+    "securityRating": "Homologación SRA / ART 4* (según diámetro)",
+    "weatherRating": "IP65 - IP67 (electrónica sellada)",
+    "mechanismType": "Cerradura SEK Disctech / Doble bloqueo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir eje de 6, 10 o 14 mm mide cuatro cotas con calibre: diámetro de los orificios (o ventana interior), espesor del disco (4 a 5,5 mm), distancia desde el borde exterior hasta el hueco y altura libre de la garganta. Un fallo de apenas 0,5 mm impide cerrar el pasador correctamente.",
+  "comparisonTable": {
+    "caption": "Guía de compatibilidad dimensional según diámetro de pasador en disco de freno",
+    "headers": [
+      "Diámetro de eje",
+      "Orificio mínimo requerido",
+      "Espesor máximo de disco",
+      "Profundidad típica de garganta",
+      "Nivel de resistencia",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "6 mm (compacto)",
+        "6,5 - 7 mm",
+        "Hasta 6 mm",
+        "35 - 50 mm",
+        "Disuasión urbana y scooters (paradas cortas)",
+        "35 € - 75 €"
+      ],
+      [
+        "10 mm (estándar moto)",
+        "10,5 - 11 mm (o ranura)",
+        "Hasta 7 mm",
+        "45 - 60 mm",
+        "Alto / Homologación SRA en modelos reforzados",
+        "65 € - 135 €"
+      ],
+      [
+        "14 mm (alta seguridad)",
+        "14,5 - 15 mm (ventanas internas)",
+        "Hasta 7,5 mm",
+        "50 - 70 mm",
+        "Muy alto (SRA / ART 4*, doble cierre macizo)",
+        "95 € - 190 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urban Security UR6",
+      "badge": "Universal de 6 mm con alarma",
+      "bestFor": "Scooters, motos de 125 cc y discos con perforaciones estrechas donde no entra un eje de 10 o 14 mm",
+      "shackleSpec": "Eje pasador de acero endurecido de 6 mm con cierre automático por presión",
+      "securitySpec": "Sirena de 120 dB con sensor de impacto y movimiento / Cerradura SEK Click de alta precisión",
+      "priceRange": "48 € - 65 €",
+      "keySpecs": [
+        "Pasador universal de 6 mm compatible con casi el 100 % de scooters",
+        "Alarma electrónica de 120 dB con función de aviso previo (warning)",
+        "Cuerpo metálico compacto con electrónica resistente al agua",
+        "Incluye batería de litio CR2 y llaves reversibles de seguridad"
+      ],
+      "pros": [
+        "Encaja en orificios de refrigeración de 6,5-7 mm sin forzar la pista de frenado",
+        "Cierre rápido con una sola mano presionando el bombín sin usar la llave",
+        "Excelente equilibrio entre ligereza bajo el asiento y disuasión acústica de 120 dB"
+      ],
+      "cons": [
+        "Un eje de 6 mm no alcanza la certificación SRA ni resiste igual una cizalla hidráulica que un 14 mm",
+        "Requiere recordar retirar el candado (se recomienda cable recordatorio fluorescente)"
+      ],
+      "analysis": "El Urban Security UR6 resuelve el problema más frecuente al comprar un antirrobo de disco para scooter o motocicleta urbana: descubrir que un pasador grueso de 10 o 14 mm no atraviesa los pequeños agujeros de refrigeración del disco. Con su eje de 6 mm, atraviesa prácticamente cualquier disco comercial de moto o patinete pesado sin rozar las paredes del orificio ni obligar a engancharlo en el borde exterior. Incorpora un sistema de cierre automático presionando la cerradura SEK Click, acompañado de una sirena de 120 dB activada por sensor de movimiento y golpes que avisa con pitidos previos antes de dispararse por completo. Fabricado con electrónica protegida frente a la lluvia y una pila CR2 de larga duración, es la puerta de entrada ideal para paradas rápidas o como complemento acústico junto a una cadena principal.",
+      "queryES": "Urban Security UR6 candado disco alarma 6mm",
+      "queryUS": "Urban Security UR6 disc lock alarm 6mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "las-cuatro-cotas-clave-del-disco",
+      "heading": "Las cuatro medidas exactas que debes tomar antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos motoristas eligen su antirrobo de disco guiándose solo por la cilindrada de la moto o por el nivel de homologación SRA, y al recibirlo comprueban que el pasador tropieza con el aro del disco o con la llanta. Cada fabricante diseña pistas de frenado con patrones de taladro distintos: algunos discos de scooters y naked llevan perforaciones de apenas 6,5 a 8 mm, mientras los discos semiflotantes de motos de gran cilindrada combinan microagujeros en la pista con ventanas anchas en la araña interior.",
+        "Antes de pedir un modelo con eje de 6, 10 o 14 mm, necesitas un calibre o pie de rey (en su defecto, una regla metálica milimetrada o brocas calibradas de 6, 10 y 14 mm para comprobar holgura) y anotar cuatro cotas reales: diámetro útil del hueco, grosor de la pista, distancia desde el canto exterior hasta el hueco elegido y altura libre entre el canto y el núcleo de la llanta."
+      ],
+      "bullets": [
+        "Cota A (diámetro del orificio): requiere al menos +0,5 mm de margen respecto al pasador (6,5 mm para eje de 6; 10,5 mm para eje de 10; 14,5 mm para eje de 14).",
+        "Cota B (profundidad o alcance): distancia desde el borde exterior del disco hasta el centro del orificio o ventana donde cerrará el eje.",
+        "Cota C (espesor del disco): suele oscilar entre 3,5 mm en scooters y 5,5 mm en deportivas; debe ser menor que la apertura de la garganta del candado.",
+        "Cota D (espacio libre interior): verifica que el cuerpo inferior del candado no choque contra los radios de la llanta ni contra la pinza o el sensor ABS."
+      ],
+      "callout": {
+        "label": "Truco de taller con brocas",
+        "text": "Si no dispones de calibre digital, prueba suavemente con el vástago liso de una broca de metal de 6 mm, 10 mm o 14 mm sobre los agujeros del disco. Si entra sin rozar, el pasador correspondiente librará con seguridad."
+      }
+    },
+    {
+      "id": "diferencias-practicas-6mm-10mm-14mm",
+      "heading": "Cuándo encaja un eje de 6 mm, 10 mm o 14 mm",
+      "level": 2,
+      "paragraphs": [
+        "El eje de 6 mm es el estándar universal para scooters urbanos, motos de 125 cc y discos macizos con perforaciones pequeñas. Permite anclarse en el interior de la pista de frenado incluso en discos de diámetro reducido (190-220 mm), evitando tener que rodear todo el canto si la garganta es corta. En contrapartida, su menor masa metálica lo orienta a paradas de corta o media duración con alarma acústica.",
+        "El pasador de 10 mm y especialmente el de 14 mm entran en la liga de la homologación SRA y ART 4*. En muchos discos modernos, un eje de 14 mm no cabe en los agujeros de refrigeración exteriores y debe introducirse en las ranuras o ventanas amplias situadas entre la pista de acero inoxidable y la araña portadisco. Por ello, en ejes de 14 mm es determinante revisar la profundidad de la garganta del candado (normalmente entre 50 y 68 mm) para que llegue hasta esas aberturas internas."
+      ],
+      "bullets": [
+        "Eje de 6 mm: máxima compatibilidad en discos perforados pequeños; peso reducido y fácil almacenamiento.",
+        "Eje de 10 mm: equilibrio muy popular cuando existen ventanas alargadas o perforaciones de 11 mm.",
+        "Eje de 14 mm: sección requerida en la mayoría de candados SRA con doble bloqueo; suele anclarse en la araña interior del disco."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-danan-el-disco-o-el-abs",
+      "heading": "Errores habituales que doblan el disco o dañan el sensor ABS",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso al instalar un candado de disco incompatible no es que no cierre, sino forzarlo en una posición impropia. Enganchar una pinza demasiado estrecha por el borde exterior dejando el eje sin atravesar un hueco sólido permite deslizar el candado o partir la orejeta en un tirón, además de golpear contra la horquilla si alguien mueve la moto.",
+        "Igualmente crítico es ignorar el aro fónico del ABS (la corona dentada interior) y su cable captador. En algunas motos trail y naked, el espacio entre el disco y los radios de la llanta es tan justo que un bloque macizo de 14 mm con alarma voluminosa roza la corona del ABS o queda a milímetros de la botella de la horquilla. Si el candado queda en contacto con el sensor o hace tope contra una pinza radial al girar el manillar, una simple maniobra en parado puede fracturar el captador."
+      ],
+      "bullets": [
+        "Coloca el candado lo más cerca posible de la horquilla o de la pinza de freno para minimizar el recorrido si intentan rodar la moto.",
+        "Evita orientarlo en la parte baja del disco donde acumula charcos, barro o suciedad proyectada en el cilindro.",
+        "Utiliza siempre un cable recordatorio hasta el puño del gas para evitar arrancar con el antirrobo puesto y alabeo del disco."
+      ]
+    },
+    {
+      "id": "homologaciones-sra-y-mantenimiento-del-bombin",
+      "heading": "Qué aportan las certificaciones SRA y cómo cuidar la cerradura",
+      "level": 2,
+      "paragraphs": [
+        "En el ámbito de la motocicleta en Europa, la certificación francesa Classe SRA y el sello neerlandés ART 4* marcan el listón exigido por muchas aseguradoras para cubrir el robo. Para superar sus pruebas destructivas contra sierra, cizalla, taladro, maza y torsión, los candados de disco suelen emplear pasadores de 10 a 14 mm con doble enganche en el cuerpo y cilindros de discos protegidos por placas giratorias antitaladro.",
+        "Independientemente de si eliges un 6 mm urbano o un 14 mm SRA, la exposición directa a polvo de pastillas de freno, grasa de cadena y lluvia acaba agarrotando los pasadores internos si nunca reciben mantenimiento. Mantener cerrada la tapa guardapolvo y lubricar dos veces al año con PTFE seco o grafito específico para cerraduras evita que las llaves se queden bloqueadas en invierno."
+      ],
+      "bullets": [
+        "Nunca apliques aceites multiusos espesos ni grasas densas dentro de cilindros de discos: atrapan el ferodo de freno y bloquean las levas.",
+        "Si el modelo lleva alarma, verifica el estado de la junta tórica del compartimento de pila cada cambio de batería CR2."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un candado de disco de 14 mm si mis agujeros miden 8 mm?",
+      "answer": "Solo si el disco tiene ventanas o ranuras más anchas en la zona intermedia (entre la pista de frenado y la araña) y la garganta del candado alcanza esa profundidad sin chocar con la llanta."
+    },
+    {
+      "question": "¿Es mejor colocar el candado en el disco delantero o en el trasero?",
+      "answer": "Por norma general resulta más cómodo y visible en el disco delantero, aunque en motos con dos discos delanteros grandes un candado de 14 mm trasero ofrece menos palanca y dificulta que levanten la rueda delantera en un carrito si se combina con bloqueo de dirección."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Urban Security UR6 y los modelos de 10 o 14 mm?",
+      "answer": "El UR6 prioriza compatibilidad universal con eje de 6 mm y alerta de 120 dB para scooters y motos con discos pequeños; los modelos de 10 y 14 mm incrementan la masa de acero endurecido para resistir herramientas pesadas y acceder a homologación SRA."
+    },
+    {
+      "question": "¿El candado de disco solo protege suficientemente la moto en la calle?",
+      "answer": "Impide rodar la moto, pero no evita que dos personas la suban a una furgoneta. Para estacionamientos nocturnos en vía pública conviene acompañarlo de una cadena cementada o U-lock amarrada a un punto fijo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-disco-moto-con-alarma",
+    "mejores-cadenas-antirrobo-moto-homologadas-sra",
+    "abus-granit-detecto-xplus-8077-analisis",
+    "candados-urban-security-modelos-gamas"
+  ]
+}

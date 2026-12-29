@@ -1,0 +1,195 @@
+{
+  "id": 233,
+  "slug": "arco-abierto-vs-arco-protegido-hombros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-alta-seguridad-exteriores",
+  "title": "Candado de Arco Abierto vs Arco Protegido con Hombros",
+  "metaDescription": "Guía práctica sobre arco abierto vs arco protegido candados: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "arco abierto vs arco protegido candados",
+  "secondaryKeywords": [
+    "arco abierto vs arco protegido candados",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit 37/55"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre arco abierto vs arco protegido candados",
+  "amazonBrandsModels": [
+    "ABUS Granit 37/55"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "10 – 14 mm (según geometría)",
+    "materialAlloy": "Acero aleado cementado / carburo de boro",
+    "securityRating": "UNE-EN 12320 CEN 4–6 / Sold Secure Gold",
+    "weatherRating": "Recubrimiento Black Granit / acero tratado",
+    "mechanismType": "Doble bloqueo por bolas + cilindro de discos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1596,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al comparar arco abierto vs arco protegido candados, el diseño con hombros elevados bloquea físicamente el acceso lateral de cizallas de brazo largo, gatos separadores y discos de amoladora. Sin embargo, el arco abierto ofrece mayor versatilidad en cadenas gruesas y portacandados estrechos. La elección correcta depende del tipo de herraje, el espacio disponible y la exposición al ataque.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre candados de arco abierto, arco protegido con hombros y arco oculto",
+    "headers": [
+      "Geometría del cuerpo",
+      "Exposición del arco",
+      "Resistencia a cizalla 90 cm",
+      "Compatibilidad con herrajes",
+      "Uso más recomendable"
+    ],
+    "rows": [
+      [
+        "Arco abierto estándar",
+        "Alta (luz libre en 3 caras)",
+        "Media-Alta si supera 11 mm cementado",
+        "Universal (cadenas, anillas, rejas)",
+        "Cadenas de moto, verjas y puertas con poco hueco"
+      ],
+      [
+        "Arco largo abierto (HB)",
+        "Muy alta (mayor brazo de palanca)",
+        "Baja-Media frente a corte o torsión",
+        "Tuberías, verjas separadas, armarios",
+        "Solo donde un arco estándar no alcanza"
+      ],
+      [
+        "Arco protegido con hombros (CS/RK)",
+        "Mínima (solo hueco central útil)",
+        "Muy alta (impide asentar las mandíbulas)",
+        "Requiere hembrillas planas o eslabones exactos",
+        "Trasteros, furgonetas, contenedores y portones"
+      ],
+      [
+        "Arco recto / Monoblock cerrado",
+        "Casi nula (pasador horizontal)",
+        "Muy alta en pletinas ajustadas",
+        "Orejetas alineadas de persianas",
+        "Cortinas metálicas y cierres comerciales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit 37/55",
+      "badge": "Referencia en Arco Abierto CEN 4",
+      "bestFor": "Cadenas cementadas, verjas exteriores y portacandados donde no cabe un cuerpo con hombros",
+      "shackleSpec": "11 mm Ø acero aleado cementado · luz útil 26 × 27 mm",
+      "securitySpec": "UNE-EN 12320 CEN Grado 4 · Cilindro ABUS-Plus de discos · doble bola",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Arco extraíble de 11 mm y cuerpo macizo en acero cementado (~565 g)",
+        "Cilindro de discos ABUS-Plus protegido por placa giratoria antitaladro",
+        "Acabado Black Granit anticorrosión severa con tarjeta de código para copias"
+      ],
+      "pros": [
+        "Certificación CEN Grado 4 real con más de 6 toneladas de resistencia a tracción",
+        "Entra sin problemas en cadenas de eslabón de 10–12 mm donde unos hombros altos estorban",
+        "Recubrimiento pasivado que soporta lluvia continua sin gomas que retengan agua"
+      ],
+      "cons": [
+        "Al tener el arco abierto, una radial con disco fino puede atacar ambos lados si hay ángulo",
+        "Exige anillas o eslabones con paso interior mínimo de 12 mm de diámetro"
+      ],
+      "analysis": "El ABUS Granit 37/55 demuestra por qué un candado de arco abierto bien diseñado sigue siendo insustituible en decenas de aplicaciones reales. Aunque su grillete de 11 mm queda parcialmente visible, combina acero aleado cementado con doble bloqueo por bolas de acero y el cilindro de discos ABUS-Plus, inmune al bumping convencional. Su mayor ventaja frente a las variantes con hombros elevados (como la serie RK o los modelos CS tipo Squire Stronghold) es la facilidad de acoplamiento: permite enlazar dos eslabones de una cadena cementada o atravesar hembrillas desplazadas sin que los flancos del cuerpo choquen contra el metal. Si lo instalas en tensión —sin dejar margen para apoyar una barra o el suelo como yunque—, un cizallador manual de 90 cm tendrá enormes dificultades para morder sus 11 mm tratados térmicamente.",
+      "queryES": "ABUS Granit 37/55 candado",
+      "queryUS": "ABUS Granit 37/55 padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-mecanica-hombros",
+      "heading": "Qué cambia exactamente entre un arco abierto y uno protegido con hombros",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia visual entre ambos diseños salta a la vista, pero su impacto mecánico va mucho más allá de la estética. En un candado de arco abierto tradicional, las dos patas del grillete sobresalen completamente por encima de la cara superior del cuerpo. Esto deja despejados los laterales para orientar el candado en cualquier ángulo, pero también expone dos tramos rectos de acero donde apoyar herramientas de corte.",
+        "En un candado de arco protegido con hombros —denominado habitualmente shrouded, closed shackle (CS) o hooded en catálogos internacionales—, el propio cuerpo de acero cementado o blindado se prolonga hacia arriba formando dos muros laterales que abrazan casi toda la altura del arco. Solo queda libre un estrecho puente superior o frontal de unos pocos milímetros donde entra la hembrilla del portacandados."
+      ],
+      "bullets": [
+        "Reducción de luz expuesta: pasa de 25–35 mm verticales libres a apenas 10–15 mm cubiertos por acero lateral.",
+        "Bloqueo geométrico: impide colocar las mandíbulas abiertas de una cizalla grande perpendicularmente al arco.",
+        "Protección frente a torsión: el hombro absorbe parte del esfuerzo lateral si alguien intenta retorcer el cuerpo con una llave grifa."
+      ]
+    },
+    {
+      "id": "defensa-cizalla-radial-palanca",
+      "heading": "Cómo responde cada diseño ante cizalla, radial y palanca hidráulica",
+      "level": 2,
+      "paragraphs": [
+        "Para valorar arco abierto vs arco protegido candados hay que analizar qué herramienta emplea el atacante. Frente a una cizalla manual de 75 a 90 cm, las cuchillas necesitan abrirse entre 35 y 50 mm para abrazar un arco de 11 o 12 mm y ejercer palanca cerca del eje. Los hombros elevados destruyen esa geometría: los bordes del cuerpo chocan contra las mordazas antes de que el filo toque el arco.",
+        "Ante una amoladora o radial portátil de batería con disco de corte de 1 mm, los hombros reducen los ángulos de entrada y obligan al ladrón a realizar cortes incómodos desde el frente o a desgastar primero los flancos de acero cementado del propio cuerpo. Asimismo, impiden introducir gatos separadores hidráulicos dentro del lazo del grillete, una técnica silenciosa capaz de reventar arcos largos de baja gama."
+      ],
+      "bullets": [
+        "Cizalla manual: prácticamente neutralizada por hombros cerrados si el portacandados ajusta bien.",
+        "Amoladora (radial): ralentizada de forma notable porque el disco de 115 o 125 mm no entra limpio por el lateral.",
+        "Sierra de arco y palanca: el espacio mínimo entre cuerpo y herraje impide la carrera completa de la hoja."
+      ],
+      "callout": {
+        "label": "Matiz Técnico Decisivo",
+        "text": "Un arco protegido con hombros pierde gran parte de su ventaja si se monta sobre un portacandados fino o abierto de chapa plegada: el atacante ignorará el candado y cortará la anilla en diez segundos."
+      }
+    },
+    {
+      "id": "cuando-el-arco-protegido-no-encaja",
+      "heading": "El problema oculto del arco protegido: compatibilidad con cadenas y aldabas",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar un candado acorazado de gama alta con hombros cerrados consiste en recibirlo y descubrir que no cierra sobre la instalación existente. Debido a que las paredes laterales envuelven el grillete, los dos eslabones de una cadena de 12 mm o una aldaba gruesa de trastero a menudo no caben simultáneamente dentro de la estrecha ranura central.",
+        "En cambio, un candado de arco abierto con buena certificación —como los grados CEN 4 o 5 de la norma UNE-EN 12320— permite girar el grillete con libertad, cruzar eslabones en ángulo de 90 grados y trabajar con argollas de pared o anclajes empotrados cuyo grosor supera los 14 mm. En esos escenarios, el arco abierto de acero al boro o acero cementado es la única solución viable sin cambiar toda la cerrajería."
+      ],
+      "bullets": [
+        "Mide siempre la anchura libre entre hombros y la altura útil restante antes de pedir un modelo CS.",
+        "En cadenas antirrobo, el arco abierto de paso corto (20–27 mm) evita que el cuerpo toque el suelo y sirve mejor que un hombro ancho que no cierra.",
+        "En puertas planas con aldaba oculta de acero, el candado con hombros forma un bloque compacto casi inexpugnable."
+      ]
+    },
+    {
+      "id": "criterio-eleccion-segun-escenario",
+      "heading": "Criterio práctico para elegir entre arco abierto y arco con hombros",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidirte, inspecciona la geometría del punto de cierre y el nivel de amenaza real. Si proteges la puerta de un trastero, un contenedor marítimo, un furgón comercial o una verja con pletinas planas alineadas de al menos 8 mm de espesor, invierte sin dudarlo en un candado con hombros protectores o incluso en un monoblock de pasador recto. Estarás eliminando el acceso lateral de herramientas sin sacrificar comodidad.",
+        "Si por el contrario vas a unir dos extremos de una cadena de moto o bicicleta, cerrar una cancela de barrotes redondos o asegurar un portacandados de esquina estrecha, prioriza un candado de arco abierto de 11 a 14 mm en acero cementado o carburo de boro, con doble bloqueo por bolas y cilindro de discos. Procura que la longitud del arco sea la mínima imprescindible para cerrar sin holguras."
+      ],
+      "bullets": [
+        "Exige doble retención por bolas de acero en ambos casos: evita que un corte único permita girar y abrir el arco.",
+        "Prioriza arcos de 10 a 14 mm con certificación UNE-EN 12320 CEN 4–6 o Sold Secure Gold/Diamond.",
+        "Combina siempre el nivel del candado con el del herraje: un cuerpo CEN 5 sobre un cerrojo de ferretería ligero es dinero perdido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla rápida antes de pasar por caja",
+    "paragraphs": [
+      "Toma un metro y anota tres medidas de tu instalación antes de elegir geometría: el diámetro del agujero de la hembrilla, el espesor total de las pletinas juntas cuando están cerradas y la distancia libre alrededor del punto de cierre. Si hay pared o perfil cerca que impida entrar al cuerpo ancho de un candado con hombros, el arco abierto compacto es tu mejor aliado.",
+      "Siempre que el herraje lo permita y el entorno sea solitario —naves, trasteros de sótano o garajes comunitarios—, los hombros protectores añaden una barrera física gratuita frente a cizallas y palancas sin encarecer apenas el cilindro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un candado de arco abierto CEN 4 es menos seguro que uno con hombros CEN 4?",
+      "answer": "En ensayos de laboratorio estandarizados (norma UNE-EN 12320), ambos superan exactamente los mismos umbrales de tracción, torsión, impacto y corte para obtener el Grado 4. La diferencia práctica está en la accesibilidad: en campo abierto, el modelo con hombros dificulta mucho más apoyar cizallas grandes o introducir una palanca."
+    },
+    {
+      "question": "¿Sirve un candado con hombros para cerrar una cadena de moto de 12 mm?",
+      "answer": "Solo en casos concretos. Muchas cadenas de 12 mm tienen eslabones exteriores de casi 40 mm de ancho que no caben entre los dos hombros del candado. Para cadenas gruesas suelen funcionar mejor candados de arco abierto corto de 11–14 mm o cierres tipo U-lock compacto diseñados específicamente para eslabones."
+    },
+    {
+      "question": "¿Qué diferencia hay entre arco protegido con hombros y arco oculto (tipo puck/monoblock)?",
+      "answer": "El candado con hombros protege el arco por los laterales dejando una ranura superior para la hembrilla. El candado de arco oculto (tipo puck redondo para furgonetas o diskus/monoblock) encierra el pasador completamente detrás del cuerpo metálico, exigiendo un portacandados compatible pero ofreciendo protección casi total frente a cizallas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-alta-seguridad-exterior",
+    "mejores-candados-impermeables-lluvia-antioxido",
+    "abus-granit-37-55",
+    "candados-master-lock-modelos-gamas"
+  ]
+}

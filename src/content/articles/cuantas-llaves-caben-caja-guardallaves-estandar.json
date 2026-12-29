@@ -1,0 +1,202 @@
+{
+  "id": 235,
+  "slug": "cuantas-llaves-caben-caja-guardallaves-estandar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Cuántas Llaves y Tarjetas Caben en una Caja Guardallaves",
+  "metaDescription": "Guía práctica sobre cuantas llaves caben caja guardallaves: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "cuantas llaves caben caja guardallaves",
+  "secondaryKeywords": [
+    "cuantas llaves caben caja guardallaves",
+    "guia candados",
+    "seguridad fisica",
+    "yale y500 key box"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre cuantas llaves caben caja guardallaves",
+  "amazonBrandsModels": [
+    "Yale Y500 Key Box"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "Fijación mural 4 tornillos / tacos 6–8 mm",
+    "materialAlloy": "Zamak fundido a presión / chapa de acero",
+    "securityRating": "Uso residencial y alquiler turístico",
+    "weatherRating": "Cubierta de goma o persiana deslizante",
+    "mechanismType": "4 diales mecánicos (10.000 combinaciones)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1628,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al calcular cuantas llaves caben caja guardallaves estándar, la cifra comercial de «hasta 5 llaves» se refiere únicamente a llaves planas de serreta sin cabezal plástico ni llavero. Con llaves modernas de puntos de alta seguridad, el límite real baja a 2 o 3 unidades; para tarjetas RFID, mandos de garaje o llaves de gorjas largas se necesita una cavidad profunda superior a 35 mm.",
+  "comparisonTable": {
+    "caption": "Capacidad real estimada según el tipo de llave o credencial y el tamaño interno de la caja guardallaves",
+    "headers": [
+      "Tipo de llave / credencial",
+      "Dimensiones típicas",
+      "Caja compacta (ej. Yale Y500 / 5401)",
+      "Caja gran formato (ej. ABUS 787)",
+      "Observación práctica"
+    ],
+    "rows": [
+      [
+        "Llave plana de serreta",
+        "55 × 24 × 2 mm",
+        "4 – 5 unidades sueltas",
+        "15 – 20 unidades",
+        "Sin anillas gruesas ni etiquetas rígidas"
+      ],
+      [
+        "Llave de puntos (cabezal plástico)",
+        "70 × 30 × 8 mm",
+        "2 – 3 unidades",
+        "8 – 12 unidades",
+        "El cabezal grueso roza con el pestillo interno"
+      ],
+      [
+        "Llave de gorjas / borjas (blindada)",
+        "85 – 105 mm longitud",
+        "0 – 1 (en diagonal si cabe)",
+        "4 – 6 unidades",
+        "Comprobar altura interna libre > 95 mm"
+      ],
+      [
+        "Tarjeta acceso / RFID (CR80)",
+        "85,6 × 54 × 0,8 mm",
+        "0 – 1 (suele chocar con leva)",
+        "10 – 14 tarjetas",
+        "Exige hueco plano sin nervios internos"
+      ],
+      [
+        "Mando de garaje o llave de coche",
+        "65 × 38 × 16 mm",
+        "No cabe o bloquea la tapa",
+        "1 mando + 2 llaves",
+        "Llaves keyless deben guardarse en funda Faraday"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yale Y500 Key Box",
+      "badge": "Compacta con Sellado Climático",
+      "bestFor": "Viviendas unifamiliares, segundas residencias y juegos básicos de 2–4 llaves",
+      "shackleSpec": "Montaje mural oculto en 4 puntos · medidas externas 133 × 85 × 48 mm",
+      "securitySpec": "Cuerpo fundido a presión en aleación de zinc con tornillería interior",
+      "priceRange": "25 € – 38 €",
+      "keySpecs": [
+        "Funda protectora de goma integral frente a lluvia, salpicaduras y polvo",
+        "Combinación reajustable de 4 diales numéricos mediante palanca interna",
+        "Alojamiento compacto ideal para 3–5 llaves estándar sin cabezales voluminosos"
+      ],
+      "pros": [
+        "Protección climática excelente gracias a la cubierta envolvente de caucho",
+        "Tornillos de fijación totalmente inaccesibles mientras la puerta está cerrada",
+        "Tamaño discreto que llama menos la atención en fachadas o porches"
+      ],
+      "cons": [
+        "Cavidad justa si se mezclan llaves de puntos gruesas con mandos de garaje",
+        "Las llaves largas de doble pala (gorjas) no entran en posición vertical"
+      ],
+      "analysis": "La Yale Y500 Key Box ilustra con precisión qué ofrece una caja guardallaves compacta bien construida. Su carcasa de zinc fundido a presión mide 133 × 85 × 48 mm por fuera, pero el grosor de las paredes metálicas y el mecanismo interno de los cuatro diales dejan un compartimento pensado para el día a día real de una vivienda: entre dos y tres llaves de seguridad de puntos o hasta cuatro o cinco llaves planas tradicionales de portal y buzón. Su punto fuerte frente a modelos de chapa fina es la funda exterior de goma negra que sella las ruedas numéricas frente a la humedad y evita que los diales se atasquen en porches expuestos a la lluvia. Si únicamente entregas un juego sencillo al familiar, al servicio de limpieza o a un huésped sin tarjetas rígidas ni mandos anchos, cumple con solvencia; si gestionas varios juegos completos con mando, conviene saltar a una caja profunda de gran formato.",
+      "queryES": "Yale Y500 Key Box caja guardallaves",
+      "queryUS": "Yale Y500 Key Box weatherproof"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-capacidad-fabricante",
+      "heading": "Por qué «hasta 5 llaves» casi nunca significa 5 llaves de tu casa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando las fichas comerciales prometen capacidad para cinco o seis llaves en una caja de tamaño estándar, la cifra se calcula usando llaves planas de latón tipo serreta —las clásicas de 55 mm de largo y 2 mm de grosor, idénticas a las de un buzón o puerta interior— colocadas sueltas y apiladas en plano. En la práctica, casi ninguna vivienda actual en España o Latinoamérica utiliza únicamente ese formato.",
+        "Una puerta acorazada o un bombín antibumping moderno emplea llaves de puntos con cuello largo para atravesar escudos acorazados y cabezales ergonómicos de plástico que miden entre 7 y 10 mm de espesor. Dos de esas llaves unidas en una anilla metálica ocupan tanto volumen como cinco llaves planas, y si se les añade un llavero rígido de apartamento turístico o una etiqueta de plástico, la puerta abatible deja de cerrar sin hacer presión."
+      ],
+      "bullets": [
+        "Espesor del cabezal: una llave de puntos con funda plástica cuadruplica el grosor de una llave plana.",
+        "Longitud total: los cuellos largos de 75–85 mm obligan a colocar la llave en diagonal dentro de cajas de 80 mm.",
+        "Anillas rígidas: una anilla gruesa de 30 mm impide que las llaves queden paralelas y abulta en el centro."
+      ]
+    },
+    {
+      "id": "espacio-robado-por-mecanismo",
+      "heading": "El volumen oculto que roba el mecanismo interno y la leva de cierre",
+      "level": 2,
+      "paragraphs": [
+        "Al evaluar cuantas llaves caben caja guardallaves, mirar solo las dimensiones exteriores del producto lleva a engaño. Una caja que mide 48 mm de fondo exterior pierde entre 8 y 12 mm en el espesor de las paredes de zamak y otros 15 a 20 mm en la carcasa interior donde giran las cuatro ruedas de combinación y la palanca de reset.",
+        "Además, en la mayoría de cajas abatibles existe una pestaña o leva metálica en la zona superior de la tapa que encaja en el marco al cerrar. Si una llave queda mal apoyada o una tarjeta de proximidad sobresale hacia arriba, el borde de la tarjeta choca contra esa leva y traba el pestillo desde dentro. El resultado es un bloqueo muy molesto: la combinación es correcta, pero la tapa no libera."
+      ],
+      "bullets": [
+        "Fondo útil real: suele quedar entre 18 y 26 mm en modelos compactos, y entre 32 y 42 mm en cajas profundas.",
+        "Zona de barrido de la leva: mantén libres los 10 mm superiores para que el pestillo cierre sin rozar.",
+        "Ganchos interiores: sujetan las llaves arriba y evitan que caigan todas abajo formando un bloque grueso al fondo."
+      ],
+      "callout": {
+        "label": "Aviso Crítico en Alquiler Turístico",
+        "text": "Nunca fuerces la puerta de una caja guardallaves empujándola con la palma de la mano para que cierre sobre un manojo abultado. La presión lateral deforma los dientes de los diales internos y puede dejar la caja bloqueada para el siguiente huésped."
+      }
+    },
+    {
+      "id": "tarjetas-rfid-mandos-y-gorjas",
+      "heading": "Tarjetas CR80, mandos de garaje y llaves de gorjas: cuándo necesitas gran formato",
+      "level": 2,
+      "paragraphs": [
+        "Las tarjetas de acceso hoteleras, las tarjetas magnéticas de portal o las llaves electrónicas de ascensor siguen el estándar ISO/IEC 7810 ID-1 (85,6 × 54 mm). Aunque son finísimas, su anchura de 54 mm y su rigidez impiden doblarlas: muchas cajas compactas tienen un hueco libre de solo 48 o 50 mm entre los nervios estructurales laterales, por lo que la tarjeta no entra plana o se queda atascada en ángulo.",
+        "Lo mismo ocurre con las llaves largas de gorjas o borjas (frecuentes en puertas blindadas antiguas de 85 a 105 mm de largo) y con los mandos a distancia de garaje. Si tu juego incluye cualquiera de estos tres elementos, descarta los modelos compactos y busca una caja de gran capacidad con ancho interior útil superior a 60 mm, altura mayor de 100 mm y fondo despejado de al menos 35 mm."
+      ],
+      "bullets": [
+        "Tarjetas RFID: verifica que el alojamiento plano interior supere los 58 mm de ancho limpio.",
+        "Mandos de garaje: necesitan cajas de perfil profundo (tipo ABUS 787 KeyGarage o cajas electrónicas anchas).",
+        "Llaves de coche keyless: además de volumen extra, requieren funda bloqueadora de señal RFID para evitar ataques de relé."
+      ]
+    },
+    {
+      "id": "organizacion-llavero-y-seguridad",
+      "heading": "Trucos prácticos para ganar espacio real sin forzar la caja",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una caja enorme que llame la atención en la fachada, muchas veces basta con optimizar el propio juego de llaves. Sustituir las anillas gruesas rígidas por un aro fino de cable de acero flexible o por una cinta fina de nailon permite que dos o tres llaves queden totalmente planas unas junto a otras, aprovechando las esquinas de la cavidad.",
+        "Si necesitas guardar llaves de puntos con cabezales plásticos voluminosos, consulta si puedes duplicar la copia destinada a la caja guardallaves en formato metálico plano (sin capuchón plástico), siempre respetando la patente o tarjeta de propiedad. Ganarás hasta 5 mm de espesor por llave y evitarás que el plástico se fracture en invierno."
+      ],
+      "bullets": [
+        "Elimina etiquetas de metacrilato grandes y sustitúyelas por anillas finas de color o marcaje grabado en el metal.",
+        "Cuelga las llaves en los ganchos interiores si el modelo los incluye para que no se amontonen abajo.",
+        "Anota siempre las medidas internas reales (no las externas del embalaje) antes de elegir caja para un piso Airbnb."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Prueba de cartón de 60 segundos antes de comprar",
+    "paragraphs": [
+      "Reúne exactamente el manojo que irá dentro de la caja —llave de portal, llave de vivienda, copia de seguridad o tarjeta de proximidad—, colócalo sobre una mesa en su posición más plana y mide el rectángulo resultante con una regla: largo, ancho y grosor máximo en el punto donde coincide la anilla.",
+      "Suma al menos 8 mm de margen a cada eje para compensar la leva de cierre y los nervios de fundición. Si el espesor del manojo supera los 22 mm o incluye tarjeta CR80, pasa directamente a una caja guardallaves de gran formato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe una tarjeta de acceso de hotel o comunidad en cualquier caja guardallaves?",
+      "answer": "No. Las tarjetas estándar miden 85,6 × 54 mm y no se pueden doblar. Muchas cajas compactas tienen un hueco interior de apenas 48 a 52 mm de ancho útil o nervios del mecanismo que bloquean la tarjeta. Comprueba siempre que el fabricante especifique compatibilidad con tarjetas."
+    },
+    {
+      "question": "¿Qué pasa si meto las llaves a presión y luego no abre la tapa?",
+      "answer": "La presión del manojo contra la tapa impide que el pestillo se retraiga libremente al introducir la combinación correcta. Para abrirla sin dañar los diales, presiona firmemente la puerta hacia dentro con una mano mientras giras o accionas la palanca de apertura con la otra para descargar la fricción del pestillo."
+    },
+    {
+      "question": "¿Cuántas llaves de puntos de seguridad caben en una caja estándar como la Yale Y500?",
+      "answer": "En cajas compactas tipo Yale Y500 o Master Lock 5401 caben cómodamente entre 2 y 3 llaves de puntos con cabezal plástico estándar, siempre que no lleven llaveros voluminosos ni mandos de garaje acoplados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

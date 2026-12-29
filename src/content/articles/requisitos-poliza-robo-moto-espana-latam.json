@@ -1,0 +1,195 @@
+{
+  "id": 286,
+  "slug": "requisitos-poliza-robo-moto-espana-latam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-motocicletas-antirrobo",
+  "title": "Cláusulas de Antirrobo Homologado en Seguros de Moto",
+  "metaDescription": "Guía práctica sobre requisitos candado poliza seguro robo moto: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "requisitos candado poliza seguro robo moto",
+  "secondaryKeywords": [
+    "requisitos candado poliza seguro robo moto",
+    "guia candados",
+    "seguridad fisica",
+    "urban security ur14s"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre requisitos candado poliza seguro robo moto",
+  "amazonBrandsModels": [
+    "Urban Security UR14S"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "14 mm (eje de cierre endurecido)",
+    "materialAlloy": "Acero especial endurecido + cuerpo inoxidable",
+    "securityRating": "Homologación Classe SRA (Francia) · IP67",
+    "weatherRating": "Sellado hermético contra lluvia y humedad",
+    "mechanismType": "Cilindro de discos SEK Plus Disctech + alarma 120 dB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1677,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pólizas de robo de moto en España y Latinoamérica suelen exigir el uso efectivo de un antirrobo mecánico independiente —con frecuencia con homologación SRA, Sold Secure o ART 4*— y, en estacionamientos prolongados, la fijación a un punto fijo. Usar candados sin certificar o no aportar facturas y llaves originales tras un siniestro puede reducir o anular la indemnización.",
+  "comparisonTable": {
+    "caption": "Homologaciones y requisitos técnicos habituales en cláusulas de seguro de robo para motocicleta",
+    "headers": [
+      "Certificación / Norma",
+      "Organismo evaluador",
+      "Qué exige en pruebas reales",
+      "Aceptación típica en aseguradoras",
+      "Formato de antirrobo habitual"
+    ],
+    "rows": [
+      [
+        "Classe SRA",
+        "Sécurité et Réparation Automobiles (Francia)",
+        "Resistencia a sierra, cizalla, taladro, tracción y ganzuado cronometrado",
+        "Estándar más citado en Europa y pólizas especializadas",
+        "Pinza de disco 14 mm+, U y cadenas ≥12 mm"
+      ],
+      [
+        "ART 4* / ART 5*",
+        "Stichting ART (Países Bajos)",
+        "Ataques con herramientas pesadas de taller y resistencia ambiental",
+        "Muy aceptada en seguros de scooter y motos de alta cilindrada",
+        "Cadenas gruesas, U y anclajes de suelo"
+      ],
+      [
+        "Sold Secure Powered Cycle Gold/Diamond",
+        "Master Locksmiths Association (Reino Unido)",
+        "Pruebas destructivas de hasta 5 minutos con herramientas eléctricas",
+        "Referencia en motos premium y garajes comunitarios",
+        "Candados en U, cadenas de 14–16 mm y disco"
+      ],
+      [
+        "Cláusula genérica de bloqueo secundario",
+        "Condicionado particular de póliza",
+        "Candado metálico independiente distinto al bloqueo de dirección",
+        "Común en pólizas estándar en España y Latam",
+        "Pinza de disco con alarma o cadena cementada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urban Security UR14S",
+      "badge": "Homologado SRA con Alarma 120 dB",
+      "bestFor": "Cumplir requisitos de seguro en vía pública y disuadir manipulaciones en disco de freno",
+      "shackleSpec": "Eje de cierre pasante de 14 mm en acero especial endurecido",
+      "securitySpec": "Certificación oficial Classe SRA · Cilindro SEK Plus Disctech",
+      "priceRange": "65 € – 90 €",
+      "keySpecs": [
+        "Homologación Classe SRA verificable en factura y grabado para cobertura de póliza",
+        "Doble sistema de cierre con eje de 14 mm y bombín de discos antitaladro",
+        "Alarma integrada de 120 dB con función Warning y módulo electrónico sellado IP67"
+      ],
+      "pros": [
+        "Cumple las exigencias técnicas de la mayoría de aseguradoras que piden candado SRA",
+        "Permite elegir activación con o sin alarma según si aparcas en calle o garaje tranquilo",
+        "Cuerpo compacto en acero inoxidable resistente a lluvia intensa y lavados a presión"
+      ],
+      "cons": [
+        "El eje de 14 mm exige comprobar previamente el tamaño de los orificios del disco de freno",
+        "Por sí solo no fija la moto a un poste; en estancias largas conviene sumarle cadena"
+      ],
+      "analysis": "El Urban Security UR14S encarna lo que un departamento de peritación busca cuando la póliza menciona expresamente un antirrobo homologado SRA. Fabricado en acero inoxidable con un perno pasante de 14 mm de acero especial endurecido, supera las pruebas destructivas cronometradas de corte, apalancamiento y ataque al cilindro del sello francés SRA. Su cerradura SEK Plus Disctech recurre a discos rotativos protegidos por una placa frontal antitaladro de acero templado, evitando el ataque rápido con taladro de batería o ganzúas de rastrillado. Además, su electrónica estanca con pila de litio CR2 incorpora aviso previo antes de disparar los 120 dB de sirena, lo que protege el candado frente a olvidos del propio motorista y alerta ante intentos de levantamiento.",
+      "queryES": "Urban Security UR14S",
+      "queryUS": "Urban Security UR14S"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-exigen-condicionados-generales-robo-moto",
+      "heading": "Qué dicen realmente las cláusulas de antirrobo en los condicionados de moto",
+      "level": 2,
+      "paragraphs": [
+        "Al contratar una cobertura de robo para motocicleta o scooter en España, México, Colombia, Chile o Argentina, la mayoría de usuarios solo revisa la franquicia y el valor venal. Sin embargo, los requisitos candado poliza seguro robo moto aparecen escondidos en el condicionado particular o en las exclusiones generales de la póliza bajo epígrafes como 'medidas de prevención exigibles' o 'obligaciones del asegurado en caso de estacionamiento'.",
+        "La distinción crítica radica en que el bloqueo mecánico de dirección integrado en el clausor de la moto casi nunca basta por sí solo para cumplir estas cláusulas. Las aseguradoras distinguen claramente entre el inmovilizador electrónico de fábrica (llave codificada) y un dispositivo antirrobo mecánico externo instalado en la rueda, disco de freno o chasis, especialmente cuando la moto duerme en la vía pública o en un garaje colectivo."
+      ],
+      "bullets": [
+        "Uso obligatorio de candado de disco, U o cadena independiente cada vez que la moto quede estacionada.",
+        "Exigencia frecuente de certificación SRA, ART 4* o Sold Secure en motos de media y alta cilindrada.",
+        "Distinción horaria habitual: algunas pólizas endurecen requisitos entre las 22:00 y las 07:00 horas."
+      ]
+    },
+    {
+      "id": "diferencia-entre-homologado-sra-y-candado-generico",
+      "heading": "Por qué las aseguradoras exigen SRA, ART o Sold Secure y no un candado barato",
+      "level": 2,
+      "paragraphs": [
+        "Un candado de disco económico de fundición de zinc o acero sin cementar se fractura de un solo golpe seco o cede en segundos ante una cizalla pequeña. Para evitar pagar siniestros evitables, las aseguradoras europeas y muchas corredurías especializadas en Latinoamérica adoptan estándares de ensayo independientes como Classe SRA, ART (de 4 o 5 estrellas) o Sold Secure Gold/Diamond.",
+        "Para obtener el sello Classe SRA, modelos como el Urban Security UR14S o los Artago y ABUS de gama alta superan pruebas cronometradas de laboratorio frente a sierra, cizalla manual, tracción hidráulica, impacto en frío, taladro sobre el rotor del bombín y ganzuado. Cuando la póliza exige 'antirrobo homologado', aportar la factura de compra de un candado con referencia oficial SRA protege al motorista frente a interpretaciones restrictivas del perito."
+      ],
+      "bullets": [
+        "Acero cementado de 12–16 mm en ejes o eslabones: núcleo tenaz con piel superficial ultradura.",
+        "Cilindros de discos o multipunto con disco libre antitaladro en la bocallave.",
+        "Cuerpo macizo o blindado capaz de resistir ataques de apalancamiento sobre la pinza."
+      ],
+      "callout": {
+        "label": "Precaución Pericial",
+        "text": "Si tu póliza exige un antirrobo homologado SRA, guarda siempre en casa o en la nube la factura nominal donde figure el modelo exacto y conserva todas las llaves originales entregadas con el candado. Tras un robo total, la aseguradora suele exigir la entrega de los juegos completos de llaves (tanto de la moto como del candado) para verificar que no hubo negligencia."
+      }
+    },
+    {
+      "id": "reglas-garaje-calle-y-fijacion-punto-fijo",
+      "heading": "Estacionamiento nocturno, garajes comunitarios y exigencia de punto fijo",
+      "level": 2,
+      "paragraphs": [
+        "En motos deportivas, trail y scooters de alta demanda en ciudades como Madrid, Barcelona, Ciudad de México o Bogotá, el robo más frecuente ya no consiste en puentear el arranque, sino en levantar la moto entre dos o tres personas y cargarla en una furgoneta en menos de treinta segundos. Un candado de disco por sí solo impide que la moto ruede, pero no impide que la levanten en peso.",
+        "Por este motivo, determinadas pólizas incluyen una cláusula de agravación o condición de estacionamiento en garaje comunitario o calle nocturna que pide sujetar el chasis o la rueda trasera a un elemento fijo (anclaje de suelo en hormigón, farola autorizada o bolardo) mediante cadena cementada o arco en U. Comprueba si tu contrato especifica 'punto fijo' antes de confiar exclusivamente en una pinza de disco."
+      ],
+      "bullets": [
+        "En vía pública diurna de paradas cortas: candado de disco SRA de 14 mm con alarma de 120 dB.",
+        "En noche en garaje comunitario: anclaje fijo al hormigón + cadena SRA de 14 mm + pinza de disco.",
+        "Nunca dejes el candado apoyado en el suelo cuando uses cadena: mantenlo tenso en el aire para dificultar golpes con maza."
+      ]
+    },
+    {
+      "id": "diferencias-espana-latam-y-errores-al-declarar",
+      "heading": "Diferencias prácticas entre España y Latinoamérica y errores que invalidan la cobertura",
+      "level": 2,
+      "paragraphs": [
+        "En España, la referencia explícita a certificados europeos como SRA, ART o la norma UNE-EN 12320 aparece con frecuencia en seguros específicos de moto y pólizas a todo riesgo con robo. En países de Latinoamérica, muchas pólizas comerciales utilizan redacciones más amplias —como 'dispositivo de seguridad adicional activado' o 'candado mecánico en rueda'—, aunque las aseguradoras de motos de alta cilindrada y flotas empiezan a incorporar listados de marcas homologadas o descuentos por sistemas con alarma y rastreo.",
+        "El error más grave al sufrir un robo es declarar de forma imprecisa en la denuncia policial qué sistemas estaban puestos o olvidar mencionar la activación del candado homologado. Si la denuncia ante la policía indica únicamente que la moto tenía 'el trabavolante puesto', la compañía puede acogerse a incumplimiento de medidas de seguridad pactadas y aplicar una reducción proporcional de la indemnización o directamente rechazar el siniestro."
+      ],
+      "bullets": [
+        "Error 1: comprar candados etiquetados como 'tipo SRA' sin certificación oficial real del organismo.",
+        "Error 2: dejar la segunda llave del candado dentro del baúl o bajo el asiento de la propia moto.",
+        "Error 3: no actualizar al corredor si cambiaste de garaje cerrado a aparcamiento habitual en la calle."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo blindar tu moto y tu cobertura de seguro paso a paso",
+    "paragraphs": [
+      "Antes de renovar o contratar tu seguro de robo, solicita por escrito el anexo de medidas de seguridad obligatorias. Si la póliza exige homologación SRA o ART, elige un candado certificado de primer nivel con eje mínimo de 14 mm y cilindro de discos antitaladro, como el Urban Security UR14S para uso diario en disco de freno. Verifica el diámetro de los agujeros de ventilación de tu disco antes de pedirlo.",
+      "Si estacionas la moto durante la noche en un garaje comunitario o en la calle, no dependas de un único dispositivo: combina la pinza de disco con alarma junto a una cadena de acero cementado de al menos 12–14 mm anclada a un punto fijo del suelo o pared. Guarda copias digitales de las facturas de compra tanto de la moto como de los antirrobos homologados y fotografía periódicamente la moto candada en su plaza habitual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La aseguradora me pide enseñar las llaves del candado si me roban la moto?",
+      "answer": "Sí, es habitual en siniestros de robo total cuando la póliza exige el uso de antirrobo homologado. El tramitador solicita los juegos originales de llaves de la motocicleta y puede pedir también las llaves y la factura de compra del candado certificado para acreditar que existía y no estaba comprometido."
+    },
+    {
+      "question": "¿Basta con un candado de disco con alarma sin homologación SRA?",
+      "answer": "Depende literalmente de la redacción de tu póliza. Si el contrato indica simplemente 'candado metálico adicional', puede servir, pero si exige 'antirrobo homologado SRA, ART o Sold Secure', un modelo sin certificado oficial permite a la aseguradora rechazar o recortar la indemnización."
+    },
+    {
+      "question": "¿Qué ocurre si me roban la moto usando una furgoneta mientras llevaba puesto solo el candado de disco?",
+      "answer": "Si la póliza solo exigía el uso de un antirrobo homologado de disco o U sin requerir anclaje a punto fijo, la cobertura suele mantenerse siempre que quede acreditado en la denuncia. En cambio, si el condicionado obligaba expresamente a sujetarla a un punto fijo en estacionamiento nocturno, la compañía podría objetar incumplimiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-disco-moto-con-alarma",
+    "mejores-cadenas-antirrobo-moto-homologadas-sra",
+    "abus-granit-detecto-xplus-8077-analisis",
+    "candados-urban-security-modelos-gamas"
+  ]
+}

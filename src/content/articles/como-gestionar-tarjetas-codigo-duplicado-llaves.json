@@ -1,0 +1,196 @@
+{
+  "id": 218,
+  "slug": "como-gestionar-tarjetas-codigo-duplicado-llaves",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-anticizalla-negocios-persianas",
+  "title": "Cómo Funciona la Tarjeta de Código para Duplicar Llaves",
+  "metaDescription": "Guía práctica sobre tarjeta codigo propiedad duplicado llaves candado: explicación técnica clara, tabla de referencia, errores habituales.",
+  "primaryKeyword": "tarjeta codigo propiedad duplicado llaves candado",
+  "secondaryKeywords": [
+    "tarjeta codigo propiedad duplicado llaves candado",
+    "guia candados",
+    "seguridad fisica",
+    "abus diskus 20/70"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre tarjeta codigo propiedad duplicado llaves candado",
+  "amazonBrandsModels": [
+    "ABUS Diskus 20/70"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "10 mm (acero inox endurecido)",
+    "materialAlloy": "Acero inoxidable soldado 360°",
+    "securityRating": "Nivel ABUS 9/10 / Cilindro ABUS-Plus",
+    "weatherRating": "Anticorrosión total exterior",
+    "mechanismType": "Cilindro de discos con tarjeta de código"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1627,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tarjeta de código o propiedad que acompaña a los candados de alta seguridad contiene la secuencia cifrada de tallado y perfil del cilindro. Permite encargar duplicados exactos de fábrica o nuevos candados con la misma llave sin copiar físicamente una llave gastada, y bloquea copias no autorizadas cuando el perfil de llave en bruto está patentado.",
+  "comparisonTable": {
+    "caption": "Diferencias operativas entre copia convencional, tarjeta de código libre y tarjeta patentada",
+    "headers": [
+      "Tipo de control de llave",
+      "Dónde se duplica",
+      "¿Requiere tarjeta física?",
+      "Riesgo de copia ilícita",
+      "Uso habitual"
+    ],
+    "rows": [
+      [
+        "Llave de serreta sin tarjeta",
+        "Cualquier ferretería o zapatero",
+        "No",
+        "Alto (basta prestar la llave 1 minuto)",
+        "Taquillas y candados básicos"
+      ],
+      [
+        "Tarjeta de código directo (no patentada)",
+        "Cerrajería técnica con máquina electrónica",
+        "Recomendable (o foto de la llave)",
+        "Medio (el bruto puede circular libremente)",
+        "Candados de gama media con código"
+      ],
+      [
+        "Tarjeta de propiedad + perfil patentado",
+        "Solo centros autorizados o fábrica",
+        "Sí, obligatoria por protocolo",
+        "Muy bajo (brutos restringidos)",
+        "Persianas de locales, flotas y almacenes"
+      ],
+      [
+        "Llave de discos ABUS-Plus / XPlus con Code Card",
+        "Centros certificados ABUS o distribuidor oficial",
+        "Sí, código alfanumérico indispensable",
+        "Mínimo (fresado de precisión sin bruto libre)",
+        "Negocios, furgonetas y alta seguridad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Diskus 20/70",
+      "badge": "Estándar con Tarjeta Plus",
+      "bestFor": "Persianas y cortinas metálicas comerciales, furgonetas de reparto, contenedores y portones de almacén",
+      "shackleSpec": "Arco de acero inoxidable templado de 10 mm con apertura oculta casi total",
+      "securitySpec": "Nivel ABUS 9/10 / Cilindro de discos ABUS-Plus (250.000 permutaciones) / Code Card",
+      "priceRange": "58 € – 85 €",
+      "keySpecs": [
+        "Cuerpo redondo Diskus de 70 mm en acero inoxidable interior y exterior con soldadura manual 360°",
+        "Cilindro ABUS-Plus resistente a ganzuado, tracción y taladro con tapa guardapolvo",
+        "Incluye Tarjeta de Código ABUS Plus para duplicados oficiales y pedidos bajo igualamiento",
+        "Sistema de retención de llave: solo libera la llave cuando el arco queda completamente bloqueado"
+      ],
+      "pros": [
+        "Geometría circular anticizalla que apenas deja margen para atacar el arco de 10 mm",
+        "La tarjeta permite pedir en el futuro nuevos Diskus o candados Granit con la misma llave",
+        "Cero desgaste por copia mecánica defectuosa al fresar el duplicado por código numérico"
+      ],
+      "cons": [
+        "Si pierdes todas las llaves y la tarjeta simultáneamente, es imposible pedir duplicado oficial",
+        "La retención de llave requiere acostumbrarse a cerrar siempre el arco antes de retirarla"
+      ],
+      "analysis": "El ABUS Diskus 20/70 ejemplifica por qué una tarjeta codigo propiedad duplicado llaves candado marca la diferencia en entornos comerciales. Frente a los discos económicos de pines tradicionales, la serie 20/70 integra el cilindro de discos rotativos ABUS-Plus, acompañado de dos llaves de perfil especial y una tarjeta de código individual. Para el dueño de una tienda con cortina metálica o una pequeña flota de furgonetas, esa tarjeta garantiza que ningún empleado pueda sacar una copia rápida en la ferretería de la esquina y permite ampliar la flota con candados hermanados.",
+      "queryES": "ABUS Diskus 20/70 tarjeta codigo",
+      "queryUS": "ABUS Diskus 20/70 padlock Plus cylinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-y-como-funciona-la-tarjeta",
+      "heading": "Qué codifica exactamente la tarjeta de propiedad y por qué supera a la copia física",
+      "level": 2,
+      "paragraphs": [
+        "Cuando entregas una llave normal en una duplicadora mecánica tradicional, la máquina palpa los dientes o hoyuelos de tu llave original y los transfiere por contacto a un espadín virgen. Si tu llave llevaba años de uso y tenía desgaste en los cantos o una ligera torsión, el duplicado hereda ese error y acaba atascándose en los discos o contrapines del candado.",
+        "Al usar una tarjeta codigo propiedad duplicado llaves candado, el cerrajero autorizado introduce la secuencia alfanumérica impresa en la tarjeta dentro de una fresadora electrónica CNC o la remite directamente a la línea de producción del fabricante. La máquina talla el espadín desde cero aplicando las profundidades nominales exactas de fábrica en micras, logrando una llave nueva idéntica a la primera que salió de la caja."
+      ],
+      "bullets": [
+        "Código de tallado indirecto: no muestra en claro los milímetros de cada corte, sino un identificador cifrado que solo interpretan las tablas oficiales de la marca.",
+        "Trazabilidad del perfil: indica la sección exacta del canal de llave para seleccionar el bruto correcto entre decenas de variantes.",
+        "Validez perpetua mientras no cambies la combinación interna del cilindro ni pierdas el candado."
+      ]
+    },
+    {
+      "id": "duplicado-autorizado-vs-patente",
+      "heading": "Control real de copias: diferencia entre tarjeta informativa y llave patentada",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar un malentendido muy frecuente en negocios y comunidades: no todas las tarjetas garantizan que nadie pueda copiar tu llave sin permiso. Una tarjeta sirve como barrera legal y técnica real únicamente cuando la patente del perfil de llave sigue vigente o cuando el fabricante restringe la venta de llaves en bruto a su red de cerrajeros acreditados.",
+        "En cilindros de alta gama como ABUS-Plus, XPlus o sistemas europeos de puntos con patente activa, el fabricante no distribuye los espadines vírgenes al mercado general. Si un empleado acude a un comercio no autorizado con tu llave para duplicarla antes de dejar la empresa, el establecimiento carecerá de la materia prima y de los parámetros de fresado angular necesarios. Por el contrario, en candados antiguos cuya patente ya expiró, existen brutos compatibles en el mercado y la tarjeta pasa a cumplir una función meramente cómoda para pedir copias por código."
+      ],
+      "bullets": [
+        "Comprueba antes de comprar si la marca declara perfil protegido o patente activa (por ejemplo, sistema Plus, Kaba o Mul-T-Lock).",
+        "Los centros oficiales registran el número de tarjeta junto al documento del solicitante o sello de empresa.",
+        "Si un trabajador abandona el negocio sin devolver la llave, la tarjeta te protege frente a copias futuras, pero deberás sustituir o amaestrar de nuevo el cilindro si no recuperas el original físico."
+      ],
+      "callout": {
+        "label": "Seguridad Operativa en Negocios",
+        "text": "Nunca lleves la tarjeta de propiedad en la misma anilla ni dentro de la cartera donde guardas las llaves del local. Custódiala en la caja fuerte de la oficina o en un archivador doméstico junto a la factura de compra."
+      }
+    },
+    {
+      "id": "amaestramiento-y-llaves-iguales",
+      "heading": "El segundo superpoder de la tarjeta: llaves iguales y ampliación de cierres",
+      "level": 2,
+      "paragraphs": [
+        "Quien gestiona una persiana metálica con dos anclajes al suelo, un almacén trasero y dos furgonetas de reparto sabe lo incómodo que resulta cargar con seis llaves distintas. Gracias a la tarjeta de código, puedes solicitar al distribuidor nuevos candados —incluso de formatos diferentes dentro de la misma familia de cilindro, como un Diskus 20/70 para la cortina y un candado en U o de arco blindado para el portón— configurados de fábrica para abrir con tu llave actual (Keyed Alike o KA).",
+        "En flotas medianas o franquicias también permite construir planes de amaestramiento (Master Key o MK): cada jefe de turno abre únicamente su local o vehículo con su llave individual, mientras gerencia conserva una llave maestra vinculada a una tarjeta matriz independiente que abre todas las unidades del inventario."
+      ],
+      "bullets": [
+        "Ahorra tiempo al sustituir un candado dañado por intento de robo: pides el repuesto con el mismo código y sigues usando todas las copias de tus empleados.",
+        "Evita tener que repartir juegos nuevos de llaves a diez personas cada vez que añades una furgoneta o una reja nueva.",
+        "Los pedidos bajo código personalizado suelen tardar entre 5 y 15 días laborables según stock de fábrica o centro montador."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-custodia-y-perdida",
+      "heading": "Errores habituales al gestionar tarjetas de código y qué hacer si la pierdes",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en talleres y comercios consiste en entregar la caja original del candado con la tarjeta dentro al encargado de turno o dejar la tarjeta plastificada en la guantera de la furgoneta. Cualquier persona que fotografíe ese código alfanumérico con el teléfono podría encargar duplicados por internet en distribuidores que solo soliciten imagen de la tarjeta.",
+        "El segundo error ocurre cuando se pierden la tarjeta y la última llave operativa al mismo tiempo. En sistemas de discos como el ABUS-Plus o en cilindros sellados no recodificables, ningún cerrajero podrá leer el código desde el exterior sin destruir el candado. Si conservas al menos una llave pero extraviaste la tarjeta, un centro técnico de la marca puede descodificar mecánicamente o mediante lectura óptica la llave física en muchos casos, aunque suele requerir verificación de propiedad y tiene un coste superior al duplicado ordinario."
+      ],
+      "bullets": [
+        "Anota en un gestor de contraseñas cifrado qué código de tarjeta corresponde a cada puerta o matrícula de vehículo.",
+        "Cuando recibas una tarjeta nueva, realiza inmediatamente una prueba rápida comprobando que las dos llaves originales abren sin roces antes de archivarla.",
+        "Si entregas una copia a un contratista externo, marca la llave con funda de color y registra por escrito la fecha de devolución."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena exigir candado con tarjeta de código",
+    "paragraphs": [
+      "Exige tarjeta de propiedad en cualquier candado que proteja activos de negocio: persianas de comercios, naves industriales, cuartos de contadores comunitarios o puertas traseras de furgonetas. La diferencia de precio frente a un candado básico sin control de copias se amortiza el primer día que rotas personal o necesitas añadir un segundo punto de cierre con la misma llave.",
+      "Si el candado es exclusivamente para tu uso personal en un trastero o garaje privado, la tarjeta sigue siendo muy útil para obtener duplicados exactos a distancia sin quedarte sin llave mientras tanto, siempre que la guardes en un lugar seguro distinto al llavero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo duplicar una llave de tarjeta de código por internet solo enviando la foto?",
+      "answer": "Depende del nivel de restricción del fabricante. En sistemas patentados de alta seguridad, los distribuidores serios exigen validar la tarjeta física, factura o autorización firmada; en códigos sin patente vigente suelen aceptar fotografía nítida de la tarjeta y envío certificado a la dirección del titular."
+    },
+    {
+      "question": "¿Cuánto cuesta pedir una copia de llave con tarjeta frente a una copia normal?",
+      "answer": "Mientras una llave convencional de 5 pines cuesta entre 3 € y 6 € en cualquier ferretería, una llave tallada bajo código en fresadora electrónica o de fábrica suele costar entre 14 € y 28 €, dependiendo de si es perfil de discos (como ABUS-Plus) o puntos de seguridad."
+    },
+    {
+      "question": "¿Sirve la tarjeta de un candado para pedir también un bombillo de puerta de casa igualado?",
+      "answer": "Sí, siempre que ambos productos compartan exactamente la misma plataforma de cilindro y fabricante (por ejemplo, cilindros de perfil europeo compatibles con la misma serie de llaves o gamas ABUS-Plus compatibles entre sí). Conviene consultarlo antes con un centro oficial de la marca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-anticizalla-persianas-comerciales",
+    "mejores-candados-furgonetas-reparto-arco-oculto",
+    "abus-diskus-24ib-70-analisis",
+    "candados-ifam-modelos-gamas"
+  ]
+}

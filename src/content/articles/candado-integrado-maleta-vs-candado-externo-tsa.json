@@ -1,0 +1,200 @@
+{
+  "id": 143,
+  "slug": "candado-integrado-maleta-vs-candado-externo-tsa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-maletas-tsa-viaje",
+  "title": "Cerradura TSA Integrada en Maleta vs Candado TSA Externo",
+  "metaDescription": "Guía práctica sobre candado integrado maleta vs candado externo: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "candado integrado maleta vs candado externo",
+  "secondaryKeywords": [
+    "candado integrado maleta vs candado externo",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 4697eurd"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre candado integrado maleta vs candado externo",
+  "amazonBrandsModels": [
+    "Master Lock 4697EURD"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "3 mm – 4 mm (arco acero / cable trenzado)",
+    "materialAlloy": "Aleación de zinc fundido + acero templado / cable recubierto",
+    "securityRating": "Certificación Travel Sentry Approved (TSA002–TSA008)",
+    "weatherRating": "Interior / bodega de avión (resistente a golpes)",
+    "mechanismType": "Combinación 3 o 4 diales + cilindro maestro aduanero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1694,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al evaluar candado integrado maleta vs candado externo, la cerradura TSA integrada ofrece mayor comodidad diaria y protección contra enganches en cintas de equipaje, pero un candado TSA externo de cable de acero o cuerpo metálico resulta mucho más versátil y reparable: si un golpe en bodega rompe el mecanismo o se atasca la rueda de combinación, reemplazas el candado por 15 € en lugar de inutilizar la maleta entera.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: cerradura TSA integrada en maleta vs. candado TSA externo",
+    "headers": [
+      "Criterio de viaje y seguridad",
+      "Cerradura TSA integrada en carcasa",
+      "Candado TSA externo (arco o cable)"
+    ],
+    "rows": [
+      [
+        "Resistencia a golpes en cinta transportadora",
+        "Alta (queda enrasada en la carcasa)",
+        "Media; los de cable flexible absorben impactos mejor que los de arco rígido"
+      ],
+      [
+        "Facilidad de sustitución ante avería",
+        "Muy baja (exige servicio técnico o remaches)",
+        "Inmediata y económica (se cambia en segundos)"
+      ],
+      [
+        "Compatibilidad multiuso",
+        "Limitada exclusivamente a esa maleta",
+        "Sirve para mochilas, taquillas/casilleros, bolsos y maletas blandas"
+      ],
+      [
+        "Protección frente a apertura de cremallera",
+        "Igual que el externo (el punto débil es el carro)",
+        "Igual que el integrado (evita apertura accidental y hurto rápido)"
+      ],
+      [
+        "Riesgo de olvido o extravío",
+        "Nulo (siempre va montada en el equipaje)",
+        "Moderado si se quita en el hotel sin guardarlo"
+      ],
+      [
+        "Combinación disponible",
+        "Casi siempre de 3 dígitos (1,000 combinaciones)",
+        "Modelos de 3 o 4 dígitos (hasta 10,000 combinaciones)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 4697EURD",
+      "badge": "Candado TSA de cable flexible",
+      "bestFor": "Viajeros que usan maletas blandas, mochilas o desean reforzar los cursores de cremallera sin rigidez",
+      "shackleSpec": "Cable de acero trenzado recubierto de vinilo de 3 mm",
+      "securitySpec": "Homologación oficial Travel Sentry Approved (TSA) — 3 diales reprogramables",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Cuerpo metálico resistente de 30 mm con diseño compacto ligero",
+        "Cable de acero flexible que se adapta a ojales estrechos o desalineados de cremallera",
+        "Mecanismo TSA reconocido por aduanas internacionales (EE. UU., Canadá, Japón, UE)",
+        "Combinación numérica de 3 diales personalizable sin necesidad de llevar llaves"
+      ],
+      "pros": [
+        "El cable flexible absorbe impactos laterales en las cintas de equipaje sin arrancar los tiradores",
+        "Se transfiere al instante entre maleta facturada, mochila de cabina o taquilla de hostal",
+        "Si falla tras años de viajes o se rompe por fuerza mayor, su reemplazo cuesta menos de 20 €"
+      ],
+      "cons": [
+        "Un cable de 3 mm es fácil de cortar con alicates pequeños fuera del aeropuerto",
+        "Tres diales ofrecen solo 1,000 combinaciones posibles frente a modelos de cuatro ruedas"
+      ],
+      "analysis": "El Master Lock 4697EURD representa la ventaja práctica central en la comparativa candado integrado maleta vs candado externo. Al sustituir el arco rígido tradicional por un cable de acero trenzado recubierto de vinilo, logra pasar con facilidad por tiradores metálicos de distinto grosor —e incluso unir simultáneamente los dos cursores principales con un bolsillo secundario— sin someter los ojales a palancas forzadas cuando los operarios apilan el equipaje en bodega. Además, su homologación oficial TSA permite a los agentes de seguridad aeroportuaria abrir e inspeccionar la maleta con su llave maestra sin tener que reventar los cierres.",
+      "queryES": "Master Lock 4697EURD candado TSA cable",
+      "queryUS": "Master Lock 4697EURD TSA cable lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-mecanica-integrado-vs-externo",
+      "heading": "Arquitectura del cierre: qué protege realmente un sistema TSA",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decantarse en el dilema candado integrado maleta vs candado externo, conviene tener clara la naturaleza exacta de la normativa TSA (Travel Sentry Approved). Un candado TSA —llevando el logotipo del diamante rojo— no está diseñado para resistir herramientas de cerrajería pesada ni ataques con cizalla como un candado de seguridad CEN grado 4, sino para evitar hurtos oportunistas, aperturas accidentales en tránsito y destrucciones por inspección aduanera.",
+        "Todas las cerraduras certificadas TSA001 a TSA008 incorporan una vía de acceso maestra que permite al personal de control de fronteras (TSA en Estados Unidos, CATSA en Canadá y cuerpos equivalentes internacionales) abrir la cerradura mediante llaves maestras estandarizadas. En las maletas rígidas con cierre integrado, los dos tiradores de la cremallera encajan dentro de un alojamiento embutido en el policarbonato o polipropileno; en un candado externo, el propio arco o cable atraviesa directamente los ojales de ambos cursores."
+      ],
+      "bullets": [
+        "Las cerraduras integradas enrasadas reducen el riesgo de que un gancho metálico de la cinta transportadora arranque de cuajo el tirador de la cremallera.",
+        "En maletas sin cremallera (sistema de marco rígido con pestillos y cierre multipunto), el bloqueo TSA integrado es prácticamente insustituible y aporta mucha mayor resistencia contra aperturas furtivas.",
+        "Las llaves maestras TSA son conocidas públicamente en internet, por lo que ningún candado TSA sustituye a una caja fuerte para objetos de valor extremo."
+      ]
+    },
+    {
+      "id": "punto-debil-cremalleras-y-reparabilidad",
+      "heading": "El punto débil de la cremallera y la ventaja de poder reemplazar el candado",
+      "level": 2,
+      "paragraphs": [
+        "En el 90 % de las maletas modernas de tela o carcasa con cremallera, la debilidad estructural no reside en el candado sino en los dientes de nailon de la propia cremallera. Cualquier ladrón con un bolígrafo común puede separar los dientes presionando entre las dos hileras, abrir la maleta, registrar el interior y volver a cerrarla pasando los cursores bloqueados por encima para no dejar rastro.",
+        "Frente a ese escenario, un candado externo de cable largo aporta además una ventaja operativa clara: si una cerradura TSA integrada falla tras un golpe seco en la bodega o un empleado olvida devolver el pestillo a su posición neutra, reparar la placa remachada obliga a desmontar el forro interior de la maleta y buscar repuesto exacto del fabricante. Con un candado externo, basta cortar o retirar el dispositivo averiado y colocar otro en diez segundos."
+      ],
+      "bullets": [
+        "Si eliges maleta con cremallera y cierre integrado, busca siempre cremalleras dobles antirrobo (doble hilera de dientes superpuestos) que resisten la intrusión con bolígrafo.",
+        "Los candados externos de cable trenzado permiten enlazar simultáneamente los cursores con una anilla fija del asa, evitando que la cremallera se desplace libremente por todo el perímetro.",
+        "Muchos candados externos incluyen indicador de alerta rojo (Alert): un anillo visual que cambia de color si la cerradura fue abierta con llave maestra TSA en aduanas."
+      ],
+      "callout": {
+        "label": "Consejo de Equipaje",
+        "text": "Si tu maleta ya trae cerradura TSA integrada para los cursores principales, lleva igualmente un candado TSA externo de cable en el bolsillo exterior: te servirá para asegurar bolsillos secundarios, mochilas de día o taquillas/casilleros en hoteles y gimnasios durante el viaje."
+      }
+    },
+    {
+      "id": "cable-flexible-vs-arco-rigido-en-vuelos",
+      "heading": "Candado externo de cable flexible vs arco rígido: cuál sufre menos en bodega",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se opta por un modelo externo, la elección entre cable trenzado de acero y arco rígido marca la vida útil tanto del candado como de la cremallera. Los candados TSA de arco rígido de 3 a 4 mm ofrecen un aspecto más sólido, pero si el ojal del cursor es estrecho o queda girado, cualquier presión lateral de otras maletas hace palanca contra la pestaña de zamak del tirador y termina partiéndola.",
+        "Por el contrario, un cable trenzado recubierto de vinilo se flexiona libremente en cualquier dirección sin transmitir tensión mecánica rígida a los cursores. Además, permite pasar fácilmente por cremalleras muy juntas o asas de mochilas gruesas donde un arco corto de 15 mm ni siquiera llega a cerrarse."
+      ],
+      "bullets": [
+        "Comprueba el grosor real del ojal de tu cremallera antes de comprar un candado de arco de 4 mm; la mayoría de las mochilas de cabina solo admiten arcos o cables de hasta 3 mm.",
+        "Evita los candados con llave física muy pequeña en viajes largos: perder la llave en otro país te obligará a romper tu propio equipaje; la combinación de 3 o 4 diales es más práctica.",
+        "Algunos modelos externos combinan cable con sistema de 4 dígitos, multiplicando por diez el tiempo necesario para probar combinaciones al azar."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-configurar-cerraduras-tsa",
+      "heading": "Errores habituales al usar cerraduras TSA integradas y externas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente en aeropuertos ocurre al reprogramar la combinación por primera vez sin presionar a fondo el botón de reseteo o girando los diales en el sentido incorrecto. Si un dígito queda mal alineado durante el cambio, la cerradura se bloquea con un código desconocido y el equipaje queda cerrado en pleno viaje.",
+        "Otro error clásico consiste en viajar con maletas cerradas con candados convencionales no-TSA en vuelos hacia Estados Unidos, Canadá o escalas internacionales estrictas. Si el escáner detecta un objeto sospechoso y el candado no acepta llave TSA007 o similar, el protocolo autoriza a los agentes a cortar el arco con cizalla o reventar el cuerpo plástico integrado sin compensación por daños."
+      ],
+      "bullets": [
+        "Prueba siempre tu nueva combinación al menos tres veces con la maleta abierta antes de introducir los tiradores.",
+        "Al cerrar el candado, desordena siempre los tres o cuatro diales por completo; dejar un solo dígito movido permite abrirlo en segundos.",
+        "Nunca factures objetos electrónicos de gran valor, efectivo o documentación crítica confiando únicamente en una cerradura TSA."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué combinación elegir según tu estilo de viaje",
+    "paragraphs": [
+      "Si facturas equipaje con frecuencia en vuelos internacionales con escalas, la mejor opción estructural es una maleta rígida de marco con cierre de pestillos TSA integrado sin cremallera, o una maleta con doble cremallera antirrobo y cerradura enrasada. Reduce enganches mecánicos en las cintas automáticas y agiliza el cierre.",
+      "Para mochilas de mano, bolsas de deporte, maletas blandas y viajes versátiles donde también uses taquillas o albergues, un candado TSA externo de cable flexible (tipo Master Lock 4697EURD) sigue siendo imbatible. Es barato, ligero, adaptable a casi cualquier ojal y fácil de reemplazar si sufre algún impacto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es más seguro un candado TSA integrado que uno externo?",
+      "answer": "En términos de resistencia frente a un robo premeditado son muy similares, salvo que la maleta carezca de cremallera (cierre de marco rígido). La gran ventaja del integrado es evitar que la cinta transportadora arranque el candado por impacto; la del externo es su versatilidad y fácil reposición."
+    },
+    {
+      "question": "¿Puedo usar un candado externo además de la cerradura TSA integrada?",
+      "answer": "Normalmente no en los mismos tiradores si estos quedan bloqueados dentro de la carcasa integrada, pero sí puedes usar un candado TSA de cable externo para asegurar un bolsillo secundario o unir las asas entre sí en esperas en estaciones."
+    },
+    {
+      "question": "¿Qué significa el código TSA002 o TSA007 grabado junto a la cerradura?",
+      "answer": "Indica el perfil específico de llave maestra homologada por Travel Sentry que necesita el agente de aduanas para abrir ese cilindro concreto sin forzarlo. Todos son igual de válidos para viajar internacionalmente."
+    },
+    {
+      "question": "¿Qué hago si un agente de aduanas rompe mi candado TSA al abrir la maleta?",
+      "answer": "Si el candado era TSA oficial y aun así fue cortado, conserva los restos y el aviso de inspección que dejan dentro de la maleta para presentar una reclamación ante la aerolínea o el organismo aeroportuario, aunque con candados externos el reemplazo es inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-tsa-maletas-viaje",
+    "mejores-candados-mochilas-equipaje-estuches",
+    "candado-tsa-forge-cable-acero",
+    "forge-tsa-arco-rigido-alert-analisis"
+  ]
+}

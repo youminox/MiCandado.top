@@ -1,0 +1,192 @@
+{
+  "id": 111,
+  "slug": "cable-flexible-vs-arco-rigido-candado-tsa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-maletas-tsa-viaje",
+  "title": "Candado TSA de Cable Flexible vs Arco Rígido para Equipaje",
+  "metaDescription": "Guía práctica sobre candado tsa cable flexible vs arco rigido: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "candado tsa cable flexible vs arco rigido",
+  "secondaryKeywords": [
+    "candado tsa cable flexible vs arco rigido",
+    "guia candados",
+    "seguridad fisica",
+    "forge candado tsa cable de acero"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre candado tsa cable flexible vs arco rigido",
+  "amazonBrandsModels": [
+    "Forge Candado TSA Cable de Acero"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "2 - 3,5 mm (cable trenzado) / 3 - 4 mm (arco)",
+    "materialAlloy": "Aleación de zinc / latón / acero trenzado con vinilo",
+    "securityRating": "Travel Sentry TSA007 (equipaje y aduanas)",
+    "weatherRating": "Tránsito aeroportuario e interior de terminales",
+    "mechanismType": "Combinación de 3 o 4 diales + cerradura maestra TSA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1611,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para maletas de tela, policarbonato con cremallera y mochilas facturadas, el candado TSA de cable flexible supera al de arco rígido porque absorbe los golpes en cintas de equipaje sin hacer palanca ni partir los tiradores metálicos. El arco rígido solo conviene en estuches rígidos con orejetas alineadas fijas o taquillas de hostal.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de uso real: candado TSA de cable flexible frente a TSA de arco rígido",
+    "headers": [
+      "Factor en viaje",
+      "Candado TSA de Cable Flexible",
+      "Candado TSA de Arco Rígido"
+    ],
+    "rows": [
+      [
+        "Diámetro típico del cierre",
+        "2 a 3,5 mm (acero trenzado con funda)",
+        "3 a 4 mm (acero cromado o endurecido)"
+      ],
+      [
+        "Comportamiento en cintas de equipaje",
+        "Excelente: se pliega sin arrancar carros de cremallera",
+        "Riesgo medio-alto de palanca y rotura del ojal"
+      ],
+      [
+        "Compatibilidad con cremalleras finas",
+        "Muy alta (entra en mochilas, bolsas y estuches)",
+        "Limitada por ancho y separación de los dos ojales"
+      ],
+      [
+        "Resistencia a torsión o corte rápido",
+        "Cede rápido con alicate de corte diagonal pequeño",
+        "Resiste algo más la torsión lateral; cede con tenaza"
+      ],
+      [
+        "Uso en taquilla / casillero metálico",
+        "Aceptable solo en estancias cortas de bajo riesgo",
+        "Preferible en armarios rígidos y maletas Pelican"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Forge Candado TSA Cable de Acero",
+      "badge": "Referencia en Cable Flexible TSA",
+      "bestFor": "Maletas facturadas con cremallera, mochilas de cabina, bolsas de equipo y estuches rígidos",
+      "shackleSpec": "Cable de acero trenzado ~3,2 mm Ø recubierto · bucle útil ~38 mm",
+      "securitySpec": "Certificación Travel Sentry TSA · cuerpo en aleación de zinc",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Cuerpo compacto y robusto en aleación de zinc (86 × 30 × 18 mm) resistente a golpes",
+        "Cable flexible de acero trenzado de ~3,2 mm con revestimiento protector para cremalleras",
+        "Combinación reiniciable de 3 dígitos (1.000 códigos) + bombín maestro TSA007",
+        "Fácil enhebrado en tiradores estrechos o para unir múltiples cremalleras de mochilas"
+      ],
+      "pros": [
+        "Evita que los impactos de bodega arranquen los tiradores metálicos de la maleta",
+        "Carcasa metálica mucho más sólida frente a golpes que los candados TSA de plástico ligero",
+        "Se adapta tanto a carros de cremallera pequeños como a asas o estuches técnicos"
+      ],
+      "cons": [
+        "Combinación de 3 diales decodificable manualmente si queda desatendido mucho tiempo",
+        "Peso superior (~130 g) frente a modelos de plástico de 35 g si viajas muy ajustado de kilos"
+      ],
+      "analysis": "El Forge Candado TSA Cable de Acero demuestra en la práctica por qué la inmensa mayoría de viajeros frecuentes ha abandonado los candados rígidos clásicos en el equipaje facturado. Su cable de acero trenzado de unos 3,2 mm revestido de vinilo pasa sin holguras por casi cualquier tirador de cremallera y permite incluso enlazar tres carros o fijar una mochila al asiento de una sala de espera. Al no ofrecer rigidez fija, cualquier choque lateral contra las guías de las cintas transportadoras o el roce con otras maletas en bodega se disipa doblando el cable en lugar de doblar o arrancar la orejeta de la cremallera. El cuerpo en aleación de zinc de 86 × 30 × 18 mm aporta un extra de durabilidad frente a carcasas de plástico hueco, combinando dial reiniciable de 3 cifras con el cilindro maestro Travel Sentry TSA para inspecciones aduaneras sin cortes forzados.",
+      "queryES": "Forge candado TSA cable acero",
+      "queryUS": "Forge TSA cable luggage lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dinamica-impactos-en-bodega-y-cremalleras",
+      "heading": "El efecto palanca en cintas aeroportuarias: por qué el arco rígido rompe cremalleras",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar un candado tsa cable flexible vs arco rigido, el factor decisivo rara vez es la fuerza bruta de un ladrón, sino el maltrato mecánico habitual durante la manipulación de equipajes. Cuando una maleta cae por una rampa automática o queda atrapada entre dos bultos pesados, un candado de arco sólido queda sobresaliendo en ángulo recto sobre los carros de la cremallera.",
+        "Ese cuerpo metálico rígido actúa como brazo de palanca directa sobre dos ojales de aleación ligera de apenas dos milímetros de espesor. El resultado clásico al recoger la maleta no es un candado cortado, sino los dos tiradores arrancados de cuajo dejando la cremallera inutilizable. Un cable de acero trenzado flexible de 3 mm se aplasta y se pliega al ras de la tela o el policarbonato, absorbiendo el golpe sin transmitir par de torsión a los carros."
+      ],
+      "bullets": [
+        "El arco rígido exige que los dos tiradores queden perfectamente paralelos y a distancia exacta.",
+        "El cable trenzado permite juntar cremalleras de distintos compartimentos en mochilas de viaje.",
+        "El recubrimiento vinílico o plástico del cable evita que el acero raye maletas rígidas lacadas."
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-el-arco-rigido-tsa",
+      "heading": "Cuándo sigue ganando el arco rígido: estuches rígidos y casilleros",
+      "level": 2,
+      "paragraphs": [
+        "Que el cable flexible domine en maletas convencionales no significa que el arco rígido carezca de sentido. En maletines técnicos impermeables (tipo Pelican, Peli o cajas rígidas de equipo fotográfico y audiovisual) los cierres laterales disponen de ojales estructurales gruesos integrados en la propia carcasa de polímero. En ese punto fijo y alineado, un arco rígido de acero endurecido de 4 mm ofrece menos juego físico y mejor ajuste sin colgantes sueltos.",
+        "También ocurre en taquillas o casilleros de albergues y hostales internacionales: aunque muchos viajeros utilizan su candado TSA de viaje en el armario de la habitación compartida, un cable fino de 2 o 3 mm puede cortarse silenciosamente con unos alicates de bolsillo muy pequeños, mientras que un arco rígido sólido de 4 o 5 mm resiste mejor una torsión improvisada con un destornillador."
+      ],
+      "bullets": [
+        "Estuches rígidos con orejetas moldeadas: encaja mejor un arco rígido de cuerpo compacto.",
+        "Taquillas de gimnasio o hostal: evita cables finos y pasa a un candado no TSA de arco de 6–8 mm.",
+        "Equipaje con marco de aluminio sin cremallera: comprueba antes si ya trae cierres TSA integrados."
+      ],
+      "callout": {
+        "label": "Advertencia sobre taquillas y seguridad real",
+        "text": "Cualquier candado homologado TSA007 incorpora un bombín maestro cuya llave puede obtenerse con facilidad fuera del entorno aeroportuario. Úsalos para tránsito aéreo y maletas, nunca para proteger objetos de alto valor en taquillas públicas."
+      }
+    },
+    {
+      "id": "limites-de-seguridad-tsa-y-boligrafo",
+      "heading": "Qué protege realmente un candado TSA (y el límite de las cremalleras)",
+      "level": 2,
+      "paragraphs": [
+        "Ningún candado de equipaje convierte una maleta blanda en una caja fuerte. En cremalleras de espiral simples, basta clavar la punta de un bolígrafo entre los dientes para abrir la maleta en tres segundos y volver a cerrar los carros sin tocar el candado. Por eso las maletas modernas de calidad añaden cremalleras dobles antiperforación o cierres rígidos de pestillo.",
+        "La función real de un candado TSA de cable o arco es frenar hurtos rápidos de oportunidad durante traslados, impedir que la cremallera se abra accidentalmente con el traqueteo y evidenciar si alguien manipuló el equipaje. Para mejorar ese control, resultan muy útiles dos detalles técnicos: elegir combinaciones de 4 dígitos (10.000 códigos frente a 1.000 en 3 dígitos) y contar con testigo rojo emergente que avisa cuando aduanas ha utilizado la llave maestra."
+      ],
+      "bullets": [
+        "Asegura los tiradores unidos en una esquina superior de la maleta, lejos de las ruedas inferiores.",
+        "Si eliges 3 dígitos, evita códigos previsibles como 000, 123 o fechas fáciles.",
+        "Las versiones con testigo visual rojo confirman al instante si la TSA abrió la maleta en bodega."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-con-candados-tsa",
+      "heading": "Cuatro errores frecuentes al usar candados TSA de cable o arco",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno ocurre antes incluso de salir de casa: cambiar la combinación de fábrica sin alinear con precisión el dial o sin comprobar dos o tres veces la apertura con el candado abierto. Si un tambor queda ligeramente desplazado al pulsar el botón de reinicio, el código definitivo quedará corrido un número y te obligará a probar decenas de combinaciones o cortar el cable en el hotel.",
+        "El segundo fallo habitual es montar un candado sin sello Travel Sentry (diamante rojo) en vuelos hacia Estados Unidos, Canadá o escalas con control aduanero estricto. Si el escáner exige inspección manual y no existe acceso maestro TSA007 o TSA002, el personal de seguridad está autorizado a cortar el arco con cizalla o forzar los carros de la maleta, dejando el bulto abierto hasta destino."
+      ],
+      "bullets": [
+        "Error 1: usar candados sin certificado TSA en equipaje facturado en rutas internacionales.",
+        "Error 2: comprar cables ultrafinos de 1,5 mm para maletas grandes donde quedan demasiado sueltos.",
+        "Error 3: olvidar probar el nuevo código tres veces antes de cerrar las cremalleras.",
+        "Error 4: colgar el candado en un solo tirador en lugar de enlazar ambos carros o un punto fijo del asa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el candado TSA adecuado según tu equipaje",
+    "paragraphs": [
+      "Si viajas con maletas de tela, trolleys rígidos con cremallera o mochilas blandas que van a pasar por cintas de facturación, apuesta sin dudarlo por un candado TSA de cable flexible de acero trenzado de entre 2,5 y 3,5 mm de diámetro con cuerpo metálico en aleación de zinc como el Forge Candado TSA Cable de Acero. Te ahorras averías en los tiradores y encaja en cualquier tipo de ojal sin importar la alineación.",
+      "Reserva el formato de arco rígido únicamente para estuches técnicos con orejetas fijas y gruesas donde el candado queda embutido o protegido de golpes laterales, y si viajas con mucha frecuencia en hostales o consignas de estación, prioriza modelos de 4 diales con testigo de apertura aduanera o añade un candado de latón o acero endurecido independiente (no TSA) exclusivamente para el casillero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El cable flexible de un candado TSA se corta mucho más fácil que el arco rígido?",
+      "answer": "Frente a un alicate de corte diagonal sí, porque los hilos trenzados pueden cortarse progresivamente con poca fuerza, mientras que un arco macizo de acero de 4 mm exige más palanca. Sin embargo, ninguno de los dos resiste una tenaza mediana; en equipaje prima evitar roturas de cremallera."
+    },
+    {
+      "question": "¿Para qué sirve el orificio TSA007 si no viene ninguna llave en la caja?",
+      "answer": "Esa cerradura inferior es exclusiva para los inspectores de aduanas y seguridad aeroportuaria acreditados (TSA en EE. UU. y organismos adheridos a Travel Sentry). Tú abres el candado siempre mediante tu combinación numérica."
+    },
+    {
+      "question": "¿Qué grosor de cable cabe en las cremalleras de una mochila normal?",
+      "answer": "La mayoría de cremalleras de equipaje y mochilas de viaje aceptan cables de 3 a 3,2 mm sin problema. Solo en mochilas urbanas muy ligeras o estuches pequeños con microcremalleras conviene bajar a cables de 2 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-tsa-maletas-viaje",
+    "mejores-candados-mochilas-equipaje-estuches",
+    "candado-tsa-forge-cable-acero",
+    "forge-tsa-arco-rigido-alert-analisis"
+  ]
+}

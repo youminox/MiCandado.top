@@ -1,0 +1,195 @@
+{
+  "id": 301,
+  "slug": "que-es-arco-parabolico-cuadrado-abus",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-bicicletas-patinetes",
+  "title": "Qué Aporta el Arco Parabólico Cuadrado en Candados ABUS",
+  "metaDescription": "Guía práctica sobre que es arco parabolico cuadrado abus: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "que es arco parabolico cuadrado abus",
+  "secondaryKeywords": [
+    "que es arco parabolico cuadrado abus",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit xplus 540"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre que es arco parabolico cuadrado abus",
+  "amazonBrandsModels": [
+    "ABUS Granit XPlus 540"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "13 mm (sección cuadrada)",
+    "materialAlloy": "Acero especial cementado multicapa",
+    "securityRating": "ABUS Nivel 15 / Sold Secure Diamond / ART",
+    "weatherRating": "IP54+ (tapa antipolvo manual en cilindro)",
+    "mechanismType": "Cilindro de discos ABUS XPlus + doble bloqueo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1581,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entender que es arco parabolico cuadrado abus exige analizar sus dos geometrías patentadas: la curvatura parabólica reparte la tensión hacia el vértice para frenar ataques con gato hidráulico o palanca, mientras que la sección cuadrada impide el agarre limpio de la cizalla y bloquea la torsión dentro del cuerpo. Unido al doble bloqueo, obliga a realizar dos cortes completos con radial o amoladora.",
+  "comparisonTable": {
+    "caption": "Comparativa mecánica entre perfiles de arco en candados en U (horquillas)",
+    "headers": [
+      "Geometría del arco",
+      "Resistencia a cizalla manual",
+      "Resistencia a torsión y gato",
+      "Cortes necesarios con amoladora",
+      "Aplicación habitual"
+    ],
+    "rows": [
+      [
+        "Cilíndrico estándar (10–12 mm)",
+        "Media (apoyo puntual de mordazas)",
+        "Media (tiende a girar si cede un cierre)",
+        "1 o 2 cortes según enganche",
+        "Bicicletas urbanas en zonas de riesgo bajo"
+      ],
+      [
+        "Cilíndrico grueso (14–16 mm)",
+        "Muy alta (supera apertura de cizalla de 750 mm)",
+        "Alta en tracción, moderada en torsión pura",
+        "2 cortes si tiene doble bloqueo",
+        "E-bikes y motos ligeras en calle"
+      ],
+      [
+        "Parabólico cuadrado ABUS (13 mm)",
+        "Muy alta (las aristas desestabilizan la mordaza)",
+        "Sobresaliente (la sección cuadrada encaja sin giro)",
+        "2 cortes obligatorios por doble bola",
+        "Bicicletas de gama alta y e-bikes urbanas"
+      ],
+      [
+        "Parabólico cuadrado + núcleo compuesto",
+        "Extrema frente a corte frío y abrasión",
+        "Sobresaliente con refuerzo Power Cell",
+        "2 cortes de disco lento (desgaste rápido)",
+        "Entornos de alto riesgo y estacionamiento nocturno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit XPlus 540",
+      "badge": "Referencia en Arco Parabólico",
+      "bestFor": "Bicicletas eléctricas, carretera y gravel aparcadas en entornos urbanos exigentes",
+      "shackleSpec": "13 mm de acero especial cementado con perfil parabólico cuadrado",
+      "securitySpec": "Nivel ABUS 15/15 · Sold Secure Diamond · Homologación ART",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Arco parabólico cuadrado patentado de 13 mm con doble enganche",
+        "Tecnología ABUS Power Cell contra impactos y tracción directa",
+        "Cilindro de discos ABUS XPlus resistente a ganzúas y taladro",
+        "Disponible en largos de 230 mm y 300 mm con soporte EaZy KF o USH"
+      ],
+      "pros": [
+        "Relación resistencia-peso difícil de igualar frente a horquillas de 16 mm",
+        "Imposibilidad práctica de girar el arco tras un único corte parcial",
+        "Incluye llave con LED y tarjeta con código XPlus para duplicados exactos"
+      ],
+      "cons": [
+        "Precio superior a candados en U de acero estándar con arco redondo",
+        "Las longitudes de 230 mm exigen buscar aparcabicis finos si abrazas cuadro y rueda"
+      ],
+      "analysis": "El ABUS Granit XPlus 540 es el modelo que mejor materializa las ventajas del arco parabólico cuadrado frente a un candado en U convencional. Su barra de 13 mm no busca impresionar por grosor bruto, sino por eficiencia estructural: pesa alrededor de 1,5 kg en su versión de 230 mm, pero soporta ataques con palanca y gato hidráulico propios de horquillas mucho más pesadas. El secreto reside en cómo cada pata cuadrada entra en la carcasa reforzada con tecnología Power Cell, eliminando cualquier holgura rotacional. Si un ladrón intenta usar un gato de botella dentro del arco, la curva parabólica redistribuye la carga hacia el cabezal en lugar de concentrarla en un punto débil. Además, el cilindro de discos XPlus carece de muelles convencionales susceptibles al bumping y se protege tras una tapa manual contra lluvia y suciedad urbana.",
+      "queryES": "ABUS Granit XPlus 540 candado",
+      "queryUS": "ABUS Granit XPlus 540 U lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-perfil-cuadrado-frente-redondo",
+      "heading": "Física del perfil cuadrado frente a una barra cilíndrica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una cizalla manual de brazo largo presiona un arco redondo, las cuchillas encuentran una superficie curva uniforme que tiende a autocentrar el acero conforme aumenta la presión. Con un perfil cuadrado de 13 mm cementado a alta dureza superficial (habitualmente por encima de 60 HRC en la capa exterior), las aristas obligan a la herramienta a abarcar la diagonal del cuadrado, que supera los 18 mm efectivos según el ángulo de ataque.",
+        "Más allá del corte directo, la geometría cuadrada aporta una ventaja decisiva contra ataques por torsión con barra de uña o tubo alargador. Una sección cilíndrica puede girar sobre su propio eje dentro del alojamiento si el mecanismo de cierre sufre deformación; en cambio, una pata cuadrada alojada en un cajeado rectangular del cuerpo bloquea mecánicamente cualquier rotación, obligando a fracturar todo el acero del cabezal para liberar el arco."
+      ],
+      "bullets": [
+        "Mayor momento resistente frente a flexión en los planos principales de carga.",
+        "Las esquinas biseladas del acero cementado inducen muescas en cuchillas de cizalla no templadas.",
+        "Impide el giro libre del arco incluso tras deformar parcialmente la cerradura."
+      ]
+    },
+    {
+      "id": "por-que-curva-parabolica-frena-palanca",
+      "heading": "Por qué la curva parabólica frena gatos hidráulicos y palancas",
+      "level": 2,
+      "paragraphs": [
+        "En candados en U de diseño clásico con hombro recto o semicírculo simple, los ángulos superiores donde termina la parte recta y empieza la curva actúan como concentradores de tensión. Al introducir un gato hidráulico compacto o hacer palanca lateral contra un aparcabicis, el esfuerzo flector tiende a abrir esos codos o a arrancar los pasadores del travesaño.",
+        "La curva parabólica de ABUS modifica la trayectoria del arco para que trabaje de forma similar a un puente en arco invertido. Las fuerzas de separación se canalizan de manera progresiva a lo largo de toda la parábola hasta la base del cuerpo, reduciendo los picos de esfuerzo en las zonas de transición. Sumado a un cierre con espacio interior ajustado al cuadro de la bicicleta o al mástil del patinete eléctrico, apenas deja hueco físico para alojar herramientas de expansión."
+      ],
+      "callout": {
+        "label": "Dato técnico de montaje",
+        "text": "Cuanto menos espacio vacío dejes dentro de la horquilla al amarrar la bicicleta al mobiliario urbano, menor será la ventaja de la curva parabólica combinada con palancas: rellena siempre el hueco abrazando el tubo diagonal del cuadro y la rueda trasera."
+      }
+    },
+    {
+      "id": "doble-bloqueo-bolas-y-power-cell",
+      "heading": "Doble bloqueo por bolas y tecnología Power Cell en el cuerpo",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al evaluar candados en U es fijarse solo en el arco e ignorar el mecanismo que lo retiene. Los diseños económicos emplean un pasador único en un extremo y un simple doblez en pie de pato en el otro; si el ladrón corta una sola pata con sierra o radial, gira el arco 90 grados y extrae la bicicleta en segundos.",
+        "En los modelos con arco parabólico cuadrado de gama alta, ABUS combina un sistema de doble bloqueo —dos extremos macizos atrapados por bolas de acero o pestillos independientes— con la arquitectura Power Cell. Esta pieza de acero envolvente une directamente los puntos de anclaje del arco con el blindaje del cuerpo, de modo que un golpe con maza o un tirón violento se disipan en todo el bloque en vez de recaer sobre la carcasa de plástico o los remaches internos del cilindro."
+      ],
+      "bullets": [
+        "El doble enganche exige dos cortes completos con amoladora angular o radial.",
+        "Reduce a la mitad el margen de batería y discos de corte disponibles para el atacante.",
+        "Evita la apertura mediante giro del arco tras un corte incompleto en una de las patas."
+      ]
+    },
+    {
+      "id": "limitaciones-reales-y-cuando-combinarlo",
+      "heading": "Limitaciones reales frente a radial y cuándo conviene reforzarlo",
+      "level": 2,
+      "paragraphs": [
+        "Ningún acero cementado convencional de 13 mm es inmune indefinidamente a una amoladora portátil con disco fino de corte para metal. El arco parabólico cuadrado ralentiza cizallas, palancas, sierras manuales y torsiones, además de duplicar el tiempo de ataque frente a cierres de un solo punto, pero una radial con buena batería acabará atravesándolo en menos de dos minutos si nadie interviene.",
+        "Por ello, en bicicletas eléctricas costosas o pernoctas prolongadas en zonas de alta incidencia, conviene aplicar la regla de seguridad asimétrica: combinar el arco parabólico cuadrado en el cuadro trasero con una cadena cementada de al menos 10 mm o un segundo antirrobo de distinta tecnología (como un candado plegable de pletinas o un U de aleación anti-radial con carburo de tungsteno) en la rueda delantera."
+      ],
+      "bullets": [
+        "Asegura el marco principal a un anclaje fijo empotrado en hormigón o acero grueso.",
+        "Evita dejar el candado apoyado en el suelo, donde un ladrón puede golpearlo con maza contra el pavimento.",
+        "Lubrica el cilindro de discos ABUS XPlus una o dos veces al año con aceite específico sin resinas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la medida correcta de arco parabólico para tu bicicleta o patinete",
+    "paragraphs": [
+      "Antes de comprar un candado con arco parabólico cuadrado, mide el ancho útil de los aparcabicis habituales de tu ciudad y el diámetro del tubo de tu cuadro. La versión de 230 mm ofrece mejor portabilidad en el triángulo del cuadro y deja menos hueco para palancas, mientras que la de 300 mm facilita amarrar bicicletas eléctricas de tubos gruesos a farolas anchas o vallas robustas.",
+      "Comprueba también el soporte de transporte incluido: en cuadros con poco espacio interior o patinetes eléctricos de mástil estrecho, las abrazaderas de tornillo universales o una bolsa de manillar bien sujeta evitan vibraciones molestas al rodar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El arco parabólico cuadrado resiste más que uno redondo del mismo grosor?",
+      "answer": "Sí. A igualdad de diámetro nominal (por ejemplo 13 mm), el perfil cuadrado presenta mayor sección transversal útil, desestabiliza las cuchillas de las cizallas manuales y bloquea el giro dentro del cuerpo de la cerradura frente a ataques por torsión."
+    },
+    {
+      "question": "¿Se puede cortar un arco parabólico cuadrado ABUS con cizalla de obra?",
+      "answer": "Una cizalla manual estándar de hasta 750 mm o 900 mm no logra morder con firmeza la diagonal de un arco parabólico cuadrado de 13 mm cementado por encima de 60 HRC, y el brazo humano difícilmente genera la fuerza necesaria sin que patine o fracture la mordaza."
+    },
+    {
+      "question": "¿Todos los candados en U de ABUS tienen arco parabólico cuadrado?",
+      "answer": "No. Las gamas de acceso como Facilo o ciertos modelos de la serie Ultra usan arcos cilíndricos de 12 mm. El arco parabólico cuadrado patentado está presente en modelos superiores como Granit Plus 470, Granit Plus 640 y Granit XPlus 540."
+    },
+    {
+      "question": "¿Sirve este tipo de arco para asegurar un patinete eléctrico?",
+      "answer": "Sí, siempre que abraces un punto cerrado del chasis o la base del mástil por donde no pueda deslizarse el manillar tras soltar tornillos. En patinetes, los modelos de 230 mm o 150 mm compactos reducen el riesgo de que alguien retire el vehículo por el extremo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-bicicleta-antirrobo-seguros",
+    "mejores-candados-plegables-patinete-ebike",
+    "kryptonite-evolution-series-4",
+    "candados-kryptonite-modelos-gamas"
+  ]
+}

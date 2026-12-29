@@ -1,0 +1,225 @@
+{
+  "id": 294,
+  "slug": "urban-security-ur6-vs-ur10-scooter",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "candados-motocicletas-antirrobo",
+  "title": "Urban Security UR6 vs UR10: Eje 6 mm vs 10 mm SRA",
+  "metaDescription": "Comparamos Urban Security UR6 frente a Urban Security UR10 punto por punto: grosor de arco, certificaciones, resistencia al corte y cuál conviene.",
+  "primaryKeyword": "urban security ur6 vs urban security ur10",
+  "secondaryKeywords": [
+    "urban security ur6",
+    "urban security ur10",
+    "comparativa candados",
+    "cual comprar"
+  ],
+  "searchIntentSummary": "Comparativa cara a cara entre Urban Security UR6 y Urban Security UR10 en seguridad, medidas y precio en Amazon",
+  "amazonBrandsModels": [
+    "Urban Security UR6",
+    "Urban Security UR10"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6 mm (UR6) vs 10 mm doble cierre (UR10)",
+    "materialAlloy": "Acero endurecido / cuerpo metálico compacto vs cuerpo blindado",
+    "securityRating": "Alarma 120 dB (UR6) vs Homologación CLASSE SRA (UR10)",
+    "weatherRating": "Módulo electrónico estanco resistente al agua + pila CR2",
+    "mechanismType": "Pasador SEK Click / cilindro de discos antitaladro SEK Disctech"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 2002,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Urban Security UR10 gana con claridad en seguridad física y disuasión seria: su pasador de 10 mm con doble bloqueo, cilindro SEK Disctech antitaladro y homologación oficial SRA resisten sierra, cizalla y ganzuado mucho mejor que el UR6. El Urban Security UR6 solo conviene en scooters de baja cilindrada cuyos orificios de freno no admitan ejes de 10 mm o como segundo antirrobo ligero con alarma de 120 dB.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Urban Security UR6 vs Urban Security UR10",
+    "headers": [
+      "Especificación",
+      "Urban Security UR6",
+      "Urban Security UR10"
+    ],
+    "rows": [
+      [
+        "Diámetro del pasador / eje",
+        "6 mm acero endurecido",
+        "10 mm acero endurecido (doble bloqueo)"
+      ],
+      [
+        "Certificación de seguridad",
+        "Sin homologación SRA (uso urbano ligero)",
+        "Homologación oficial CLASSE SRA"
+      ],
+      [
+        "Sistema de alarma",
+        "120 dB + función Warning + modo con/sin alarma",
+        "120 dB + preaviso Warning + sensor A+ antivibración"
+      ],
+      [
+        "Bombín y cerradura",
+        "Cilindro SEK Click (cierre rápido con un dedo)",
+        "Cilindro SEK Disctech con disco antitaladro"
+      ],
+      [
+        "Compatibilidad con disco",
+        "Universal (entra en casi cualquier scooter y 125 cc)",
+        "Requiere ranuras o agujeros ≥ 10,5 mm"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "45 € – 60 €",
+        "70 € – 92 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urban Security UR6",
+      "badge": "Ganador en Compatibilidad con Scooters Pequeños",
+      "bestFor": "Scooters de 50 a 125 cc, discos perforados estrechos y paradas cortas de recados",
+      "shackleSpec": "Eje de 6 mm en acero endurecido · diseño compacto para hueco bajo asiento",
+      "securitySpec": "Alarma 120 dB con función Warning · Cerradura rápida SEK Click",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Pasador fino de 6 mm compatible con discos de freno de orificios pequeños en scooters",
+        "Sirena integrada de 120 dB con preaviso de 6 pitidos para evitar disparos accidentales",
+        "Posibilidad de uso con alarma activada o en modo puramente mecánico silencioso",
+        "Módulo electrónico reemplazable y estanco alimentado por pila de litio CR2 de larga duración"
+      ],
+      "pros": [
+        "Entra sin problemas en discos traseros o delanteros con perforaciones reducidas",
+        "Tamaño muy manejable para guardarlo en la guantera o debajo del asiento",
+        "Alarma de 120 dB que alerta de inmediato si alguien mueve o golpea la moto"
+      ],
+      "cons": [
+        "Un eje de 6 mm sin doble bloqueo cede antes frente a sierras y tenazas que uno de 10 mm",
+        "Carece de homologación SRA exigida por algunas aseguradoras de robo"
+      ],
+      "analysis": "El Urban Security UR6 ocupa un lugar muy concreto dentro del catálogo español de Urban Security: ofrecer una pinza de disco con alarma potente de 120 dB que quepa físicamente en scooters urbanos cuyos discos de freno tienen orificios pequeños o poco margen hasta el centro de la llanta. Su pasador de 6 mm permite introducir el cierre en perforaciones donde los ejes gruesos de 10 o 14 mm simplemente no entran, evitando la frustración de comprar un candado y descubrir en el garaje que choca contra los radios o no pasa por el rotor. Integra la electrónica estanca de la marca con sensor de vibración de sensibilidad A+, avisos previos acústicos cuando detecta un roce leve y una cerradura SEK Click que permite bloquear con una sola pulsación sin girar la llave. Eso sí, desde un criterio puramente metalúrgico, un eje de 6 mm con cierre simple no ofrece la resistencia al corte, al taladro ni a la palanca de un bloque homologado SRA, por lo que conviene limitarlo a vehículos ligeros o usarlo como complemento acústico combinado con una cadena anclada.",
+      "queryES": "Urban Security UR6 candado disco",
+      "queryUS": "Urban Security UR6 disc lock alarm"
+    },
+    {
+      "name": "Urban Security UR10",
+      "badge": "Ganador en Seguridad Real y Homologación SRA",
+      "bestFor": "Motos de media y alta cilindrada, maxi scooters y estacionamiento urbano frecuente",
+      "shackleSpec": "Eje de 10 mm en acero endurecido con doble bloqueo (punta y base)",
+      "securitySpec": "Certificación CLASSE SRA · Cilindro SEK Disctech antitaladro · Alarma 120 dB",
+      "priceRange": "70 € – 92 €",
+      "keySpecs": [
+        "Homologación oficial francesa CLASSE SRA frente a sierra, cizalla, taladro y tracción",
+        "Eje de 10 mm que bloquea simultáneamente por ambos extremos para impedir apalancamiento",
+        "Cerradura SEK Disctech de alta seguridad con placa giratoria antitaladro y llaves reversibles",
+        "Módulo electrónico independiente IP waterproof con pila CR2 y prealarma inteligente"
+      ],
+      "pros": [
+        "Salto sustancial de grosor y tenacidad en acero cementado respecto al UR6",
+        "Certificación SRA válida como prueba de nivel antirrobo ante compañías de seguros",
+        "Doble cierre del eje que evita abrir el candado cortando un solo lado o haciendo palanca"
+      ],
+      "cons": [
+        "Más pesado y voluminoso en el bolsillo que el UR6",
+        "No entra en discos de scooter con agujeros menores de 10,5 mm"
+      ],
+      "analysis": "El Urban Security UR10 marca la frontera entre un simple avisador disuasorio y un antirrobo serio certificado bajo ensayo destructivo. Para obtener el exigente sello francés CLASSE SRA, su cuerpo metálico y su eje de acero endurecido de 10 mm deben superar pruebas cronometradas contra cizalla, sierra, ganzuado, taladro y martillo en laboratorio independiente. Frente al eje de 6 mm del UR6, el pasador del UR10 no solo gana casi un triple de sección resistente, sino que utiliza un sistema de doble bloqueo que ancla la punta dentro de la mordaza opuesta, impidiendo doblar la pinza con una barra o liberar la rueda con un único corte. Completa el conjunto el bombín de discos SEK Disctech con disco de acero endurecido frente a brocas y el módulo de alarma de 120 dB con tecnología de doble detección por movimiento y choque. Por apenas veinticinco euros de diferencia en Amazon, es la compra indiscutible siempre que el disco de tu moto o scooter deje pasar un pasador de 10 mm.",
+      "queryES": "Urban Security UR10 SRA",
+      "queryUS": "Urban Security UR10 SRA disc lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-estructural-6mm-vs-10mm-sra",
+      "heading": "Eje de 6 mm vs 10 mm SRA: qué cambia realmente bajo ataque",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, cuatro milímetros de diferencia entre el Urban Security UR6 y el Urban Security UR10 pueden parecer un detalle menor. En metalurgia aplicada al corte y la tracción, pasar de 6 mm a 10 mm de diámetro multiplica el área de la sección transversal del acero casi por tres (de unos 28 mm² a 78,5 mm²).",
+        "A ese salto geométrico se suman el tratamiento térmico más profundo y la arquitectura de doble bloqueo del UR10. Un pasador de 6 mm con enganche sencillo puede ceder con una tenaza de mano larga o mediante torsión si queda holgura en la ranura del disco; el UR10 traba ambos extremos del eje dentro de un cuerpo macizo homologado SRA."
+      ],
+      "bullets": [
+        "Sección de corte: ~28 mm² en el UR6 frente a ~78,5 mm² en el UR10.",
+        "Cilindro: bombín básico rápido SEK Click en UR6 frente a SEK Disctech antitaladro en UR10.",
+        "Garantía de ensayo: solo el UR10 acredita resistencia verificada CLASSE SRA."
+      ],
+      "callout": {
+        "label": "Comprueba el disco antes de pedir",
+        "text": "Mide los agujeros de ventilación o la ranura interior de tu disco de freno con un calibre o una broca de 10 mm: si no pasa limpia, el UR10 no entrará y tendrás que elegir el UR6 o buscar un punto en la ranura central del rotor."
+      }
+    },
+    {
+      "id": "como-funciona-alarma-120db-warning",
+      "heading": "Electrónica compartida: alarma de 120 dB, preaviso Warning y pila CR2",
+      "level": 2,
+      "paragraphs": [
+        "En el apartado electrónico, ambos modelos se benefician de la misma plataforma modular de Urban Security. Incorporan una sirena de 120 dB pensada para escucharse a decenas de metros en calles ruidosas o garajes subterráneos, además de una función inteligente de preaviso mediante seis pitidos iniciales cuando el sensor detecta un movimiento leve.",
+        "Ese modo Warning cumple una doble función práctica: avisa al curioso que apoya la mano o roza la moto antes de desatar el escándalo completo de la alarma, y te da unos segundos de margen si olvidaste quitar el candado al subirte a la moto. Los dos permiten también bloquear la pinza sin activar la electrónica cuando estacionas en zonas con vibraciones constantes, como ferris o garajes junto a vías de tren."
+      ],
+      "bullets": [
+        "Alimentación mediante pila de litio CR2 resistente al frío invernal.",
+        "Electrónica sellada independiente reemplazable sin tirar el candado si sufriera avería tras años.",
+        "Conviene añadir siempre un cable recordatorio fluorescente al manillar para no arrancar con la pinza puesta."
+      ]
+    },
+    {
+      "id": "compatibilidad-scooter-vs-moto-cilindrada",
+      "heading": "Compatibilidad real en scooters urbanos vs motos de media y gran cilindrada",
+      "level": 2,
+      "paragraphs": [
+        "Muchos scooters urbanos de 50 y 125 cc montan discos de freno delanteros pequeños con orificios de refrigeración de 6 a 8 mm y una distancia muy corta entre la pista de frenado y el buje de la rueda. En esos modelos concretos, intentar encajar una pinza SRA de 10 o 14 mm suele resultar imposible salvo que el disco tenga ventanas amplias cerca de la araña interior.",
+        "Por el contrario, en motos naked, trail, deportivas o maxi scooters como Yamaha TMAX, Honda Forza o X-ADV, los discos delanteros cuentan con pistas flotantes o ventanas interiores holgadas donde el eje de 10 mm del Urban Security UR10 entra con comodidad. Si aparcas uno de estos vehículos en la calle, llevar un eje de 6 mm deja una desproporción evidente frente al valor de la moto."
+      ],
+      "bullets": [
+        "Scooters compactos (Piaggio Liberty, Vespa pequeña, Honda Vision): verifica huecos; el UR6 suele ser el único que entra sin rozar.",
+        "Motos de marchas y maxi scooters: casi todas admiten sin problema los 10 mm del UR10."
+      ]
+    },
+    {
+      "id": "uso-en-lluvia-y-mantenimiento-bombines",
+      "heading": "Uso bajo lluvia, suciedad de pastillas y mantenimiento del bombín",
+      "level": 2,
+      "paragraphs": [
+        "Al viajar tan cerca del suelo y de la pinza de freno, cualquier candado de disco acaba cubierto de polvo ferodo de las pastillas, agua de lluvia y sal de carretera. Si esa suciedad entra en la cerradura y se mezcla con aceites pegajosos como el WD-40 tradicional, los discos internos o los pines acaban atascándose cuando vas con prisa.",
+        "Tanto el UR6 como el UR10 cuentan con módulos electrónicos estancos pensados para soportar lavado a distancia y chaparrones diarios, aunque conviene colocar siempre el candado con la bocallave mirando hacia abajo o hacia atrás para que no acumule agua directa. Dos veces al año aplica una ráfaga breve de lubricante seco de PTFE en la cerradura y limpia la junta de la tapa de la pila CR2."
+      ],
+      "callout": {
+        "label": "Error típico al colocar la pinza",
+        "text": "Coloca siempre la pinza pegada a la barra de la horquilla o a la pinza de freno en dirección opuesta al giro inicial de la rueda: si olvidas quitarla al arrancar, hará tope inmediato antes de coger velocidad y evitarás romper el guardabarros."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: Urban Security UR6 o Urban Security UR10 según tu moto",
+    "paragraphs": [
+      "La elección entre el Urban Security UR6 y el Urban Security UR10 no debería basarse únicamente en ahorrar veinte o veinticinco euros, sino en la combinación exacta entre el tamaño de los orificios de tu disco de freno y el riesgo real al que expones la moto. Si el rotor de tu moto o maxi scooter permite introducir un pasador de 10 mm —algo que ocurre en la enorme mayoría de motocicletas de marchas y scooters medianos o grandes—, compra directamente el Urban Security UR10. Obtienes una certificación oficial CLASSE SRA validada contra herramientas de ataque reales, doble bloqueo del eje, cerradura de discos antitaladro SEK Disctech y la misma alarma inteligente de 120 dB.",
+      "Reserva el Urban Security UR6 exclusivamente para dos escenarios concretos: primero, si conduces un scooter compacto cuyos discos de freno solo tienen agujeros de 6 a 8 mm y no admiten ejes más gruesos; segundo, si buscas un segundo antirrobo ligero para la rueda delantera mientras la trasera ya duerme amarrada a una farola o anclaje de suelo con una cadena SRA de 14 mm. En cualquier moto que duerma con frecuencia en la vía pública sin cadena fija, acompaña siempre la pinza de disco con una cubierta protectora o una U homologada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Urban Security UR6 tiene homologación SRA para el seguro?",
+      "answer": "No. Solo el Urban Security UR10 (y gamas superiores de 14 mm como el UR14S) cuentan con homologación oficial CLASSE SRA. Si tu póliza de seguro exige antirrobo certificado SRA, elige el UR10."
+    },
+    {
+      "question": "¿Cómo sé si el Urban Security UR10 cabe en el disco de mi moto?",
+      "answer": "Mide el diámetro de los agujeros de ventilación de la pista de freno o la anchura de los huecos interiores entre el disco y la araña central. Necesitas al menos 10,5 mm de paso libre y comprobar la profundidad de la garganta hasta el borde exterior del disco."
+    },
+    {
+      "question": "¿La alarma de 120 dB se dispara sola con el viento o cuando pasa un coche?",
+      "answer": "Ambos modelos incorporan sensor de sensibilidad calibrada y función Warning: ante un toque leve o ráfaga suave emiten seis pitidos de advertencia antes de lanzar los 120 dB continuos, y puedes cerrarlos en modo silencioso si hay viento extremo."
+    },
+    {
+      "question": "¿Qué pila llevan el UR6 y el UR10 y cuánto dura?",
+      "answer": "Los dos funcionan con una pila de litio CR2 estándar de 3 V. Con uso diario normal suele durar entre uno y dos años, avisando mediante pitidos específicos cuando la carga empieza a bajar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-disco-moto-con-alarma",
+    "mejores-cadenas-antirrobo-moto-homologadas-sra",
+    "como-colocar-pinza-disco-moto-rueda-delantera-trasera",
+    "homologacion-sra-y-art-4-5-estrellas-moto"
+  ]
+}

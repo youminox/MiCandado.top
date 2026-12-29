@@ -1,0 +1,199 @@
+{
+  "id": 252,
+  "slug": "pilas-cr2-reemplazables-vs-bateria-litio-candados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-inteligentes-biometricos",
+  "title": "Pilas CR2 Reemplazables vs Batería Litio USB en Candados",
+  "metaDescription": "Guía práctica sobre pilas cr2 vs bateria litio recargable candado: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "pilas cr2 vs bateria litio recargable candado",
+  "secondaryKeywords": [
+    "pilas cr2 vs bateria litio recargable candado",
+    "guia candados",
+    "seguridad fisica",
+    "abus touch 57/45"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre pilas cr2 vs bateria litio recargable candado",
+  "amazonBrandsModels": [
+    "ABUS Touch 57/45"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6,5 - 9 mm (según modelo biométrico)",
+    "materialAlloy": "Zamak fundido sellado / arco endurecido Nano Protect o inox",
+    "securityRating": "Uso medio-alto (ABUS Nivel 6 - 8)",
+    "weatherRating": "IP65 / IP66 / IP68 (según sellado de puerto o tapa)",
+    "mechanismType": "Sensor capacitivo 360° o Bluetooth + pila CR2 / Li-Po USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1679,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas CR2 reemplazables ganan claramente en candados exteriores, heladas invernales y durabilidad a largo plazo: aguantan hasta 10.000 aperturas, mantienen voltaje estable bajo cero y se sustituyen en segundos sin depender de cables. Las baterías de litio recargables por USB-C resultan cómodas en taquillas interiores y uso diario frecuente, pero degradan su química tras pocos años y sufren con frío extremo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de alimentación en candados inteligentes: pila CR2 reemplazable vs. batería interna USB",
+    "headers": [
+      "Factor técnico",
+      "Pila de Litio CR2 (3V reemplazable)",
+      "Batería Interna Li-Ion / Li-Po (USB-C / Micro-USB)"
+    ],
+    "rows": [
+      [
+        "Autonomía típica por carga/pila",
+        "12 – 24 meses (hasta 10.000 ciclos según modelo)",
+        "4 – 12 meses (según Bluetooth y uso diario)"
+      ],
+      [
+        "Rendimiento bajo cero (-10 °C a 0 °C)",
+        "Muy estable (química Li-MnO2 diseñada para frío)",
+        "Caída brusca de tensión; riesgo de apagado invernal"
+      ],
+      [
+        "Estanqueidad real (IP66 / IP68)",
+        "Superior (tapa roscada con junta tórica de goma)",
+        "Punto débil en tapón de goma del puerto USB"
+      ],
+      [
+        "Vida útil total del candado",
+        "Ilimitada en energía (cambias pila en 2 min)",
+        "Limitada a 3–5 años cuando muere la celda sellada"
+      ],
+      [
+        "Rescate de emergencia sin energía",
+        "Cambio directo de pila desde tapa externa (o pines 9V según modelo)",
+        "Conexión directa a powerbank portátil por cable USB"
+      ],
+      [
+        "Coste recurrente",
+        "3 € – 6 € por pila cada 1–2 años",
+        "Prácticamente nulo (carga eléctrica estándar)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Touch 57/45",
+      "badge": "Referencia CR2 Estanca IP68",
+      "bestFor": "Taquillas o casilleros de gimnasio, cobertizos húmedos, portones domésticos y bicicletas",
+      "shackleSpec": "6,5 mm Ø en acero endurecido Nano Protect (doble bola de cierre)",
+      "securitySpec": "Nivel ABUS 6 · Doble bloqueo por bolas · Sensor capacitivo 360°",
+      "priceRange": "40 € – 60 €",
+      "keySpecs": [
+        "Alimentación mediante pila CR2 de 3V alojada en cámara sellada con capacidad para hasta 10.000 aperturas",
+        "Doble certificación IP66 e IP68 contra polvo, lluvia intensa e inmersión accidental",
+        "Memoria para 20 huellas dactilares (2 administradores + 18 usuarios) sin depender de app ni nube"
+      ],
+      "pros": [
+        "Sellado estanco real sin puertos USB expuestos a corrosión o tapones de goma deteriorados",
+        "Autonomía enorme en espera y comportamiento fiable en trasteros fríos o exteriores",
+        "Cuerpo de zinc fundido de 45 mm con doble enganche mecánico en ambos lados del arco"
+      ],
+      "cons": [
+        "Exige comprar pilas CR2 específicas (menos comunes en cajones domésticos que las AA/AAA)",
+        "Su arco de 6,5 mm está pensado para uso medio; para mayor grosor hay que subir al 57/50 (8 mm)"
+      ],
+      "analysis": "El ABUS Touch 57/45 demuestra por qué los fabricantes alemanes de alta fiabilidad siguen prefiriendo la pila CR2 frente a las baterías recargables por USB en candados expuestos al exterior. Al prescindir de conectores de carga externos, toda la electrónica queda encapsulada y la única abertura hacia el compartimento de la pila utiliza una junta tórica comprimida mediante tornillo seguro (accesible solo tras verificar huella, o con acceso protegido según diseño). Una única CR2 de 3 voltios alimenta el sensor capacitivo hasta unas diez mil aperturas antes de emitir avisos luminosos de batería baja, y gracias a la química primaria de litio-dióxido de manganeso no sufre la caída drástica de capacidad que padecen las celdas recargables durante heladas invernales. Además, cuando pasen cinco u ocho años, el candado seguirá funcionando exactamente como el primer día con solo estrenar una pila nueva.",
+      "queryES": "ABUS Touch 57/45",
+      "queryUS": "ABUS Touch 57/45"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-quimica-cr2-vs-lipo",
+      "heading": "Química de energía: por qué una CR2 primaria aguanta años en espera",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar pilas cr2 vs bateria litio recargable candado, la primera diferencia crucial reside en la autodescarga. Las baterías recargables de ion-litio o polímero de litio (Li-Po) que equipan muchos candados USB-C económicos pierden energía poco a poco incluso sin pulsar el sensor, acelerando su deterioro si pasan semanas a temperaturas altas dentro de un coche o bajo el sol de verano.",
+        "Las pilas cilíndricas CR2 utilizan química primaria de litio-dióxido de manganeso (Li-MnO2) con una tasa de autodescarga inferior al 1 % o 2 % anual y una vida en estantería de hasta diez años. En dispositivos de consumo ultrabajo como un candado biométrico sin Bluetooth permanente, una pila CR2 puede mantenerse operativa de dieciocho a veinticuatro meses sin mostrar signos de fatiga."
+      ],
+      "bullets": [
+        "Voltaje nominal CR2: 3,0 V constantes durante casi toda su curva de descarga.",
+        "Las celdas Li-Po integradas de 150–300 mAh en candados baratos pierden capacidad tras 300–500 ciclos o 3 años.",
+        "Sustituir una batería sellada y soldada en placa suele ser imposible sin romper la carcasa del candado."
+      ]
+    },
+    {
+      "id": "frio-extremo-y-estanqueidad-ip",
+      "heading": "Comportamiento en invierno bajo cero y sellado frente al agua (IP66/IP68)",
+      "level": 2,
+      "paragraphs": [
+        "Quien usa un candado biométrico o Bluetooth en una cancela exterior, un garaje sin calefacción o una furgoneta de reparto descubre pronto el talón de Aquiles del litio recargable barato: el frío intenso. Por debajo de 0 °C, la resistencia interna de las celdas Li-Po pequeñas se dispara y el pico de corriente que exige el micromotor para liberar el pestillo provoca que el candado parpadee en rojo y no abra aunque marcase media carga.",
+        "Además, los puertos USB-C o Micro-USB obligan a practicar una ventana en el chasis protegida únicamente por un pequeño tapón de silicona. Con el paso de los meses, el sol reseca esa goma, entra condensación salina o polvo fino y los pines metálicos del conector se sulfatan, impidiendo tanto la carga rutinaria como una recarga de emergencia con batería externa."
+      ],
+      "bullets": [
+        "La química CR2 mantiene operatividad en rangos de -20 °C a +60 °C en marcas de calidad (Panasonic, Duracell, Energizer).",
+        "Los candados con CR2 sellados por tapa atornillada logran certificaciones reales IP66 e IP68 sin puntos débiles de silicona.",
+        "Si compras un modelo USB para exterior, exige puerto USB-C sellado internamente (waterproof socket) y nunca lo dejes sin tapón."
+      ],
+      "callout": {
+        "label": "Regla de Supervivencia Invernal",
+        "text": "Si el candado va a dormir a la intemperie en zonas con heladas o alta humedad, evita los modelos económicos de batería USB integrada. Una pila CR2 de marca reconocida evita quedarte bloqueado frente al trastero o portón en plena ola de frío."
+      }
+    },
+    {
+      "id": "que-pasa-cuando-se-agota-la-energia",
+      "heading": "Qué ocurre cuando se agota la pila o batería con el candado cerrado",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los miedos más frecuentes al dar el salto a candados electrónicos es quedar atrapado fuera sin posibilidad de abrir. En ambos sistemas existen protocolos previos de aviso: cuando la tensión cae por debajo del umbral seguro, el LED parpadea en rojo o ámbar tras cada lectura válida durante decenas de aperturas antes del corte total.",
+        "Si ignoras los avisos hasta agotar por completo la energía, la solución cambia según la arquitectura. En candados recargables USB, basta conectar un powerbank portátil durante diez segundos para recuperar la lectura de huella y abrir el arco. En candados con pila CR2 bien diseñados (como el ABUS Touch 57 o Master Lock 4901EURDLH), el compartimento de pila es accesible desde el exterior tras retirar un tornillo de seguridad o dispone de contactos externos de emergencia para aplicar una pila cuadrada de 9V."
+      ],
+      "bullets": [
+        "No compres jamás un candado con pila CR2 cuya tapa de batería quede atrapada dentro del mecanismo cerrado sin contactos de rescate.",
+        "En modelos con llave mecánica de emergencia, guarda una copia fuera del recinto protegido, nunca dentro de la taquilla.",
+        "Anota un recordatorio anual en el calendario para revisar la pila si el candado protege un acceso crítico poco frecuente."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-comprar-candados-inteligentes",
+      "heading": "Errores habituales al elegir alimentación en candados biométricos y Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "El primer error de compra es dejarse llevar por la comodidad de recargar con el cable del móvil sin calcular la vida útil del propio candado. Un buen candado mecánico o híbrido de zinc y acero endurecido debería durar fácilmente diez años; ligarlo a una batería china soldada que muere al tercer año convierte una compra de seguridad en residuo electrónico prematuro.",
+        "Por otro lado, elegir un candado CR2 tampoco tiene sentido si pretendes usarlo en una taquilla o casillero escolar con veinte aperturas diarias junto a una app Bluetooth activa todo el día, salvo que lleves siempre una pila de repuesto. Para ese uso intensivo en interiores climatizados, un modelo recargable USB-C con buena gestión de reposo resulta práctico y económico."
+      ],
+      "bullets": [
+        "Error 1: usar pilas CR2 recargables (RCR2 de 3,6V o 3,7V) en candados diseñados solo para 3,0V nominales sin verificar compatibilidad.",
+        "Error 2: cargar un candado USB con cargadores rápidos de teléfono de alto voltaje si el circuito interno carece de regulación adecuada.",
+        "Error 3: ignorar la suma de consumos Bluetooth frente a huella pura (el Bluetooth en espera consume bastante más batería)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre CR2 y USB-C recargable según dónde instales el candado",
+    "paragraphs": [
+      "Apuesta sin dudar por pilas CR2 reemplazables si el candado va a trabajar en exteriores, trasteros fríos, verjas, cobertizos o puertas secundarias donde prima la fiabilidad térmica, la estanqueidad IP66/IP68 y una vida útil de muchos años. Modelos como el ABUS Touch 57/45 o su versión de arco de 8 mm (57/50) resuelven esa necesidad con gran solvencia.",
+      "Elige batería recargable por USB-C únicamente para entornos interiores secos y templados —taquillas de gimnasio, mochilas, armarios de oficina o cuartos técnicos— donde aprecias conectar un cargador cada pocos meses y aceptas que la celda interna envejecerá antes que el acero del arco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila recargable CR2 en un candado que trae CR2 estándar?",
+      "answer": "Ten mucha precaución: la mayoría de CR2 recargables de ion-litio entregan 3,6 V a 4,2 V recién cargadas frente a los 3,0 V de una CR2 primaria, lo que puede dañar la electrónica o falsear el medidor de batería. Usa solo pilas primarias de 3V salvo que el fabricante autorice expresamente baterías recargables."
+    },
+    {
+      "question": "¿Cuánto dura realmente la pila CR2 de un candado ABUS Touch 57/45?",
+      "answer": "En condiciones normales de temperatura y sin humedad interna, el fabricante cifra hasta 10.000 aperturas, lo que equivale en uso doméstico habitual a entre 1 y 2 años antes de necesitar reemplazo."
+    },
+    {
+      "question": "¿Qué pasa si se moja el puerto USB de un candado biométrico recargable?",
+      "answer": "Si entra agua por un tapón mal cerrado, el conector puede sulfatarse o provocar un cortocircuito en la placa de carga, inutilizando la recarga. Por eso en exteriores conviene secar bien la zona antes de enchufar el cable o elegir modelos CR2 sin puerto externo."
+    },
+    {
+      "question": "¿Es más seguro un candado con CR2 que uno recargable por USB?",
+      "answer": "La seguridad física depende del grosor y aleación del arco, el cuerpo y el sistema de bloqueo por bolas, no de la pila. No obstante, los modelos con pila CR2 suelen pertenecer a marcas consolidadas (ABUS, Master Lock) con mejor mecánica y sellado climático que muchos modelos USB genéricos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-huella-dactilar-biometricos",
+    "mejores-candados-inteligentes-bluetooth-app",
+    "abus-touch-57-45",
+    "candados-elinksmart-modelos-gamas"
+  ]
+}

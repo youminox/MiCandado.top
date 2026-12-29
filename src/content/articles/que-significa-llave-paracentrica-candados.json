@@ -1,0 +1,196 @@
+{
+  "id": 169,
+  "slug": "que-significa-llave-paracentrica-candados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-alta-seguridad-exteriores",
+  "title": "Qué Es el Perfil de Llave Paracéntrico en Candados",
+  "metaDescription": "Guía práctica sobre que significa llave paracentrica candados: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "que significa llave paracentrica candados",
+  "secondaryKeywords": [
+    "que significa llave paracentrica candados",
+    "guia candados",
+    "seguridad fisica",
+    "abus titalium 64ti/50"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre que significa llave paracentrica candados",
+  "amazonBrandsModels": [
+    "ABUS Titalium 64TI/50"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "8–10 mm",
+    "materialAlloy": "Titalium / Latón macizo",
+    "securityRating": "UNE-EN 12320 CEN 2–3",
+    "weatherRating": "Exterior ligero / Nano Protect",
+    "mechanismType": "Cilindro de pines con perfil paracéntrico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El perfil de llave paracéntrico en un candado es una geometría de bocallave en zigzag cuyas guardas metálicas laterales invaden y superan el eje central vertical del cilindro. Al eliminar cualquier canal recto desde la entrada hasta los pines, impide introducir ganzúas rígidas en línea recta y obliga a trabajar con herramientas ultrafinas en ángulo.",
+  "comparisonTable": {
+    "caption": "Comparativa de geometrías de bocallave y cilindros en candados",
+    "headers": [
+      "Tipo de perfil",
+      "Paso hacia los pines",
+      "Resistencia al ganzuado",
+      "Sensibilidad a suciedad",
+      "Nivel habitual"
+    ],
+    "rows": [
+      [
+        "Bocallave abierto / lineal",
+        "Canal vertical recto y ancho",
+        "Baja (permite rastrillado fácil)",
+        "Muy baja",
+        "CEN 1 – Económico"
+      ],
+      [
+        "Perfil paracéntrico estándar",
+        "Nervaduras cruzan el eje central",
+        "Media-alta (frena ganzúas > 0,5 mm)",
+        "Baja-media",
+        "CEN 2 – CEN 3"
+      ],
+      [
+        "Paracéntrico + pines de seguridad",
+        "Sin línea recta + spool/serrated",
+        "Alta frente a mano y rastrillado",
+        "Media",
+        "CEN 3 – CEN 4"
+      ],
+      [
+        "Cilindro de discos (XPlus / ABUS-Plus)",
+        "Discos rotativos sin muelles",
+        "Muy alta (requiere útil específico)",
+        "Muy baja (sin pines)",
+        "CEN 4 – CEN 6"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Titalium 64TI/50",
+      "badge": "Perfil Paracéntrico Ligero",
+      "bestFor": "Trasteros interiores, verjas secundarias, taquillas reforzadas y cajas de herramientas",
+      "shackleSpec": "Arco de acero cementado Nano Protect de 8 mm",
+      "securitySpec": "Nivel ABUS 6/10 / Cilindro de 5 pines paracéntrico",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Cuerpo de aleación Titalium (aluminio especial ligero)",
+        "Bocallave de perfil paracéntrico antiganzúa",
+        "Doble enganche en ambas patas del arco",
+        "Recubrimiento anticorrosión Nano Protect en el arco"
+      ],
+      "pros": [
+        "Muy ligero (~165 g) sin renunciar a arco de 8 mm",
+        "Bocallave estrecho que dificulta el rastrillado rápido",
+        "Excelente relación coste-protección para uso medio"
+      ],
+      "cons": [
+        "Sin sellado IP ni tapa guardapolvo en la bocallave",
+        "Vulnerable a radial o cizalla grande frente a gamas CEN 5"
+      ],
+      "analysis": "El ABUS Titalium 64TI/50 ilustra perfectamente cómo un perfil paracéntrico bien mecanizado eleva la seguridad de un candado ligero sin disparar el precio. Su bocallave de 5 pines estrecha el paso útil por debajo de 0,6 mm en el plano vertical, frustrando ganzúas genéricas y rastrillos gruesos. Aunque su aleación Titalium no compite con el acero cementado frente a amoladoras, ofrece una defensa sólida contra manipulación limpia en trasteros, casilleros industriales y portones de riesgo medio.",
+      "queryES": "ABUS Titalium 64TI/50 candado",
+      "queryUS": "ABUS Titalium 64TI/50 padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-eje-central-bocallave",
+      "heading": "Qué significa exactamente paracéntrico en cerrajería técnica",
+      "level": 2,
+      "paragraphs": [
+        "Para comprender que significa llave paracentrica candados conviene descomponer el término etimológico: «para» (más allá de) y «céntrico» (relativo al centro). Si trazas una línea recta imaginaria de arriba abajo por el centro geométrico de la bocallave, en un candado convencional esa línea atraviesa un hueco vacío continuo desde la base hasta la punta de los contrapines.",
+        "En un perfil paracéntrico, las paredes interiores del rotor —llamadas guardas o nervaduras— proyectan salientes alternados desde la izquierda y la derecha que cruzan esa línea central. La hoja de la llave presenta fresados profundos complementarios que encajan milimétricamente con ese laberinto metálico, mientras cualquier herramienta plana y recta choca contra las guardas antes de tocar el último pin."
+      ],
+      "bullets": [
+        "Cruce del eje vertical: ninguna varilla recta puede apoyar simultáneamente en la base de la bocallave y empujar la punta de los pines.",
+        "Espesor de palas limitado: la mayoría de bocallaves paracéntricos europeos exigen láminas de entre 0,38 mm y 0,50 mm para sortear las curvas.",
+        "Guía lateral de la llave: al rodear varios rebajes, la propia estructura del rotor absorbe parte del par de giro y reduce el desgaste prematuro del diente."
+      ]
+    },
+    {
+      "id": "efecto-real-contra-ganzuas-y-rastrillado",
+      "heading": "Por qué frena el ganzuado y dónde están sus límites reales",
+      "level": 2,
+      "paragraphs": [
+        "Un atacante oportunista suele recurrir al rastrillado (raking) o a pistolas vibratorias con palas estándar de 0,60 mm a 0,70 mm de grosor. Al intentar introducir esas herramientas en un candado paracéntrico, la pala se atasca en el primer recodo o transmite la fuerza contra la guarda de latón en lugar de levantar los pines hacia la línea de corte (shear line).",
+        "Cuando el fabricante combina este perfil estrecho con contrapines de seguridad —como pines tipo carrete (spool) o dentados (serrated)—, el margen de maniobra del cerrajero se reduce drásticamente. Incluso usando ganchos finos de 0,40 mm, la guarda obliga a aplicar palanca en diagonal, restando sensibilidad táctil para detectar qué perno ha quedado trabado y aumentando el riesgo de doblar la herramienta."
+      ],
+      "bullets": [
+        "Bloqueo de herramientas gruesas: invalida kits económicos y ganzúas de chapa estampada.",
+        "Protección contra llaves maestras improvisadas: impide insertar llaves de perfil genérico o bump keys que no coincidan exactamente con las guardas.",
+        "Sin efecto contra ataque bruto: la geometría del bocallave no aumenta la resistencia ante taladros, radiales, amoladoras ni cizallas."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Un perfil paracéntrico protege la entrada del cilindro, pero no convierte un candado de arco fino en un cierre de alta seguridad. Si el cuerpo es de latón blando o usa lengüeta simple con muelle, una cuña metálica por el arco o un corte con cizalla esquivarán el cilindro por completo."
+      }
+    },
+    {
+      "id": "paracentrico-vs-discos-y-llave-puntos",
+      "heading": "Perfil paracéntrico frente a llave de puntos y cilindros de discos",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir una llave de serreta con perfil paracéntrico con las llaves multipunto (reversibles) o con los cilindros de discos rotativos empleados en gamas extremas. Las llaves multipunto ofrecen un bocallave plano y amplio que resulta cómodo para el usuario, pero esa amplitud facilita el acceso de ganzúas tipo bandera si la tolerancia interna no es muy estricta.",
+        "Por su parte, los cilindros de discos giratorios —como los sistemas ABUS-Plus o XPlus presentes en candados CEN 4 a CEN 6— prescinden directamente de pines y muelles helicoidales. En lugar de obstaculizar el paso con nervaduras laterales, sustituyen el mecanismo completo por arandelas ranuradas de acero endurecido que no reaccionan ante un tensor tradicional y toleran mucho mejor el polvo, el hielo y la salinidad."
+      ],
+      "bullets": [
+        "Serreta paracéntrica: excelente equilibrio entre coste, ligereza y defensa antiganzúa en gamas CEN 2 y CEN 3.",
+        "Multipunto económica: más cómoda al insertar la llave en la oscuridad, pero a menudo menos restrictiva si carece de pines telescópicos o magnéticos.",
+        "Discos sin muelles: la opción indicada en exteriores agresivos, persianas comerciales o motos expuestas a lluvia constante."
+      ]
+    },
+    {
+      "id": "errores-mantenimiento-y-eleccion-practica",
+      "heading": "Errores habituales de uso y mantenimiento en climas húmedos",
+      "level": 2,
+      "paragraphs": [
+        "Al contar con canales estrechos y recodos profundos entre las guardas, los cilindros paracéntricos acumulan pelusa, viruta fina o sedimentos si se instalan sin protección en exteriores polvorientos o junto a carreteras. Aplicar aceites espesos o grasas domésticas es un error grave: el lubricante atrapa el polvo en las esquinas del perfil, pega los muelles de los pines y acaba bloqueando la inserción de la llave.",
+        "Tampoco conviene forzar copias de llaves mal fresadas en ferreterías de paso. Si una copia deja rebabas en los surcos longitudinales del perfil, rozará con las nervaduras del rotor hasta desgastar los pines de latón o partir la hoja dentro de la bocallave. Para mantener la suavidad mecánica, basta una pulverización anual de lubricante seco de PTFE o aerosol específico para cilindros sin silicona."
+      ],
+      "bullets": [
+        "Evita grasas densas o aceites vegetales: forman pasta abrasiva dentro de las guardas estrechas.",
+        "Comprueba el duplicado antes de instalar el candado: si la copia entra dura, repasa las rebabas o pide un blanco original.",
+        "Añade cubierta protectora o elige gama sellada IP65–IP67 si el candado va en una verja expuesta a lluvia y barro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena elegir un candado con perfil paracéntrico",
+    "paragraphs": [
+      "Un cilindro de perfil paracéntrico es la mejora más rentable en candados de gama media destinados a trasteros comunitarios, armarios de contadores, taquillas reforzadas o portones secundarios donde el atacante busca discreción y evita hacer ruido con una radial o amoladora. Fíjate siempre en que el cuerpo especifique al menos 5 pines, doble enganche en el arco y una aleación ligera resistente como Titalium o latón macizo con arco de acero cementado de 8 mm.",
+      "Si necesitas asegurar una persiana comercial, un contenedor de obra o una motocicleta en la calle, el perfil paracéntrico de pines por sí solo se queda corto: da el salto a un candado con certificación UNE-EN 12320 CEN 4 o superior, doble bloqueo por bolas templadas, placa antitaladro y cilindro de discos protegido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Todas las llaves dentadas tradicionales tienen perfil paracéntrico?",
+      "answer": "No. Muchos candados económicos de ferretería o de aluminio básico utilizan un bocallave abierto o recto para abaratar el fresado del rotor y los blancos de llave. Solo es paracéntrico cuando las guardas laterales se superponen más allá de la línea central del cilindro."
+    },
+    {
+      "question": "¿Un candado con llave paracéntrica es imposible de ganzuar?",
+      "answer": "Ningún cilindro mecánico es absolutamente imposible de abrir para un especialista con tiempo y herramientas a medida, pero el perfil paracéntrico detiene el 90 % de los intentos oportunistas de rastrillado y exige ganchos muy finos y buena técnica."
+    },
+    {
+      "question": "¿Es más fácil que se rompa una llave paracéntrica dentro del candado?",
+      "answer": "El riesgo solo aumenta si el usuario intenta girar el candado tirando del arco o si usa copias mal calibradas. Una llave original de latón niquelado o acero conserva nervios estructurales rígidos; si el cilindro se endurece por suciedad, aplica lubricante seco PTFE antes de forzar el giro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-alta-seguridad-exterior",
+    "mejores-candados-impermeables-lluvia-antioxido",
+    "abus-granit-37-55",
+    "candados-master-lock-modelos-gamas"
+  ]
+}

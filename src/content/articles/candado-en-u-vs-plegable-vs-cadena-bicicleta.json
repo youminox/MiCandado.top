@@ -1,0 +1,198 @@
+{
+  "id": 77,
+  "slug": "candado-en-u-vs-plegable-vs-cadena-bicicleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-bicicletas-patinetes",
+  "title": "Candado en U vs Plegable vs Cadena: Ventajas en Ciudad",
+  "metaDescription": "Guía práctica sobre candado en u vs plegable vs cadena bici: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "candado en u vs plegable vs cadena bici",
+  "secondaryKeywords": [
+    "candado en u vs plegable vs cadena bici",
+    "guia candados",
+    "seguridad fisica",
+    "abus bordo granit xplus 6500k"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre candado en u vs plegable vs cadena bici",
+  "amazonBrandsModels": [
+    "ABUS Bordo Granit XPlus 6500K"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "5.5 - 16 mm",
+    "materialAlloy": "Acero cementado y carburo de boro",
+    "securityRating": "Sold Secure Gold / Diamond (ART 2-4)",
+    "weatherRating": "IP54 - IP65 (funda termoplástica)",
+    "mechanismType": "Cilindro de discos con doble bloqueo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1674,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En entorno urbano, el candado en U de 13 a 16 mm ofrece la mejor relación peso-resistencia frente a cizalla y palanca. El plegable destaca por portabilidad compacta en cuadros pequeños o patinetes, aunque sus remaches son críticos en gamas bajas. La cadena cementada de más de 10 mm aporta alcance en mobiliario grueso cargando 2,5 a 4 kg.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de formatos antirrobo para bicicleta urbana",
+    "headers": [
+      "Formato",
+      "Sección típica",
+      "Resistencia a cizalla",
+      "Peso habitual",
+      "Clima / Corrosión",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Candado en U (U-Lock)",
+        "13 - 16 mm arco redondo o cuadrado",
+        "Muy alta (Sold Secure Gold / Diamond)",
+        "1,2 - 2,1 kg",
+        "Sellado medio-alto con tapa guardapolvo",
+        "60 € - 180 €"
+      ],
+      [
+        "Candado plegable",
+        "5 - 5,5 mm pletinas acero cementado",
+        "Media-alta (baja en remaches baratos)",
+        "0,9 - 1,75 kg",
+        "Recubrimiento blando anticorrosión",
+        "55 € - 150 €"
+      ],
+      [
+        "Cadena cementada",
+        "8 - 12 mm eslabón hexagonal o cuadrado",
+        "Alta a partir de 10 mm (imposible cizalla manual)",
+        "1,8 - 4,2 kg",
+        "Funda textil Nylon hidrófuga",
+        "50 € - 165 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Bordo Granit XPlus 6500K",
+      "badge": "Referencia plegable alta gama",
+      "bestFor": "Bicicletas eléctricas, cuadros con poco espacio interior y usuarios urbanos que priorizan soporte silencioso al cuadro",
+      "shackleSpec": "Pletinas de acero endurecido de 5,5 mm con recubrimiento bicomponente suave",
+      "securitySpec": "Nivel 15 ABUS / Sold Secure Gold / Cilindro ABUS XPlus antitaladro y antiganzúa",
+      "priceRange": "115 € - 145 €",
+      "keySpecs": [
+        "Longitud desplegada de 90 cm (versión estándar) o 120 cm",
+        "Protección Link-Protection-Shield en los remaches articulares",
+        "Cilindro de discos ABUS XPlus con tarjeta de código para duplicados",
+        "Soporte SH de montaje en portabidón sin vibraciones"
+      ],
+      "pros": [
+        "Resistencia real frente a cizallas de brazo largo gracias a sus 5,5 mm cementados",
+        "Ocupa una fracción del volumen de una U rígida o una cadena de 10 mm",
+        "No raya la pintura del cuadro ni produce golpeteos en marcha"
+      ],
+      "cons": [
+        "Peso elevado de 1,76 kg para ser un formato plegable",
+        "Menor holgura térmica frente a una radial/amoladora de batería que una U de 16 mm"
+      ],
+      "analysis": "El ABUS Bordo Granit XPlus 6500K demuestra hasta dónde puede llegar un candado plegable cuando la metalurgia acompaña al diseño articulado. Frente a los plegables económicos de 3 mm cuyos ejes ceden ante una simple palanca o un cortapernos compacto, aquí las pletinas alcanzan 5,5 mm de acero especialmente endurecido y los remaches cuentan con casquillos giratorios que desvían la hoja de sierra. Su cilindro de discos XPlus evita la apertura limpia con peines o rastrillos, mientras el cuerpo incorpora una funda bicomponente que protege la laca de cuadros de carbono o aluminio. Aun con sus 1,76 kg, permite fijar la bicicleta a farolas o aparcabicis anchos donde una mini-U no alcanzaría, convirtiéndose en el puente lógico entre la comodidad de transporte y una seguridad certificada Sold Secure Gold.",
+      "queryES": "ABUS Bordo Granit XPlus 6500K candado plegable",
+      "queryUS": "ABUS Bordo Granit XPlus 6500K folding lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-y-metalurgia-por-formato",
+      "heading": "Arquitectura mecánica y comportamiento frente a herramientas",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar un candado en U frente a un plegable o una cadena en ciudad, la primera variable no es la marca, sino la geometría de trabajo ante un ataque. Un candado en U presenta un arco rígido de acero al boro o acero cementado de 13 a 16 mm con doble bloqueo por bolas o pestillos en ambos extremos. Para liberarlo, el atacante debe realizar dos cortes si el arco gira o no cede por torsión, y su rigidez impide apoyarlo cómodamente en el suelo para hacer palanca con una cizalla de 90 cm.",
+        "Por el contrario, una cadena de eslabones cuadrados o hexagonales de 10 a 12 mm ofrece una enorme versatilidad de anclaje, pero su flexibilidad juega en contra si queda colgando cerca del pavimento, donde el ladrón puede apoyar un brazo de la cizalla contra el suelo y cargar todo su peso. En cuanto al plegable, sustituye el arco continuo por pletinas planas unidas mediante remaches; en modelos básicos ese pasador es el punto de fallo ante tuercas expansoras o punzones, mientras en series altas como el acero de 5,5 mm tratado térmicamente la articulación queda blindada."
+      ],
+      "bullets": [
+        "Arco en U de 14-16 mm: resiste cizallas manuales grandes y exige dos cortes con radial/amoladora angular.",
+        "Cadena de 8 mm: vulnerable a cizallas de 75 cm; a partir de 10 mm cementados exige herramienta eléctrica o hidráulica.",
+        "Plegable de 5,5 mm: equilibra alcance de 90 cm y rigidez lateral aceptable si los remaches llevan escudo antisierra.",
+        "Doble cierre: imprescindible en U-locks para anular ataques de torsión tras un único corte."
+      ],
+      "callout": {
+        "label": "Dato de cerrajería urbana",
+        "text": "Un arco en U corto (tipo mini de 140-180 mm de alto) reduce el hueco libre interior y prácticamente imposibilita introducir un gato hidráulico de botella o una palanca de tubo entre el cuadro y el poste."
+      }
+    },
+    {
+      "id": "ergonomia-alcance-y-transporte-diario",
+      "heading": "Alcance en mobiliario urbano y transporte sobre la bicicleta",
+      "level": 2,
+      "paragraphs": [
+        "La teoría metalúrgica choca a menudo con la infraestructura real de las ciudades de España y Latinoamérica. En calles donde abundan farolas anchas, señales gruesas o barandillas de sección rectangular sin aparcabicis en U invertida, un candado en U estándar de 230 mm puede quedarse corto para abrazar a la vez el tubo diagonal, la rueda trasera y el punto fijo.",
+        "En ese escenario, una cadena de 100 a 110 cm o un candado plegable de 90 a 120 cm multiplican las opciones legales de estacionamiento sin dejar solo atada la rueda delantera. Sin embargo, transportar una cadena de 3 kg alrededor de la tija altera el centro de gravedad, golpea el cuadro en cada bache y termina fatigando al ciclista urbano, que acaba dejándola en casa. El plegable resuelve el transporte en el soporte del portabidón con cero ruido, mientras la U requiere un buen anclaje lateral al triángulo principal o ir dentro de alforja o mochila."
+      ],
+      "bullets": [
+        "Cuadros pequeños o e-bikes con batería integrada en el tubo diagonal suelen carecer de espacio para un soporte de U grande.",
+        "Las cadenas de 85-90 cm permiten el método Sheldon Brown o abrazar cuadro y vaina sin arrastrar por el suelo.",
+        "En patinetes eléctricos, el mástil estrecho dificulta sujetar una U pesada sin que resbale, favoreciendo plegables o cadenas compactas."
+      ]
+    },
+    {
+      "id": "ataques-reales-cizalla-radial-y-ganzua",
+      "heading": "Ataques reales en vía pública: cizalla, radial y manipulación del cilindro",
+      "level": 2,
+      "paragraphs": [
+        "Los robos oportunistas en paradas breves de 10 a 30 minutos suelen ejecutarse con cizallas de mano ocultas en mochilas, palancas de uña o cortacables. Contra todas estas herramientas silenciosas, cualquier U certificada Sold Secure Gold o una cadena cementada de al menos 10 mm actúa como barrera total. El punto débil en modelos de gama media aparece cuando el cilindro es de pernos convencionales expuestos al taladro o al rastrillado rápido.",
+        "Cuando el riesgo sube hacia estacionamientos prolongados o bicicletas eléctricas de más de 2.000 €, entra en juego la radial/amoladora inalámbrica con disco fino de 1 mm para metal. Frente a ella, solo los modelos de última generación con recubrimiento cerámico o carburo de wolframio integrados en un arco en U de gran sección logran desgastar dos o tres discos de corte y obligar al ladrón a desistir por tiempo y ruido."
+      ],
+      "bullets": [
+        "Evita cilindros de llave tubular o plana simple: prioriza cilindros de discos tipo ABUS Plus/XPlus o equivalente.",
+        "Coloca la cerradura mirando hacia abajo para dificultar la inserción de ganzúas y evitar acumulación de lluvia.",
+        "En zonas de muy alta incidencia, combina una U corta al cuadro trasero con una cadena o cable acerado secundario solo para el sillín y la rueda delantera."
+      ]
+    },
+    {
+      "id": "criterio-de-eleccion-segun-ruta-y-bici",
+      "heading": "Cómo elegir según tu tipo de bicicleta y rutina de aparcamiento",
+      "level": 2,
+      "paragraphs": [
+        "No existe un formato universalmente superior para todos los desplazamientos. Si aparcas siempre en horquillas metálicas homologadas frente a la oficina o la universidad y llevas alforjas, un candado en U de 14 a 16 mm es la compra más racional: más resistente por euro invertido y más ligero que una cadena equivalente.",
+        "Si circulas por barrios con poco mobiliario estrecho, compartes candado entre una bici plegable y un patinete o necesitas aprovechar el hueco del triángulo del cuadro sin ruidos, un plegable de alta gama con pletinas de 5 a 5,5 mm te ofrecerá una adherencia diaria al hábito de candar que una cadena pesada no garantiza. Reserva la cadena cementada de 10-12 mm principalmente como anclaje semifijo en el trabajo, en un garaje comunitario o en trayectos cortos con cesta robusta."
+      ],
+      "bullets": [
+        "Bicicleta urbana de 400 € - 900 €: U-Lock de 13-14 mm (Sold Secure Gold) o plegable certificado.",
+        "E-bike de más de 1.800 €: U-Lock con refuerzo anti-radial o doble sistema (U-Lock + cadena/horquilla).",
+        "Parking fijo en garaje comunitario o trastero: cadena de 12-14 mm combinada con anclaje químico al suelo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla práctica de presupuesto y doble capa de seguridad",
+    "paragraphs": [
+      "Una referencia fiable en cerrajería ciclista consiste en destinar alrededor del 10 % del valor de la bicicleta al sistema antirrobo principal. Recortar en un candado sin certificación o en pletinas delgadas de 3 mm suele salir caro ante la primera cizalla de bolsillo.",
+      "Más allá del formato elegido, la colocación decide el resultado: pasa siempre el cierre por dentro del triángulo trasero junto al punto fijo más sólido disponible y utiliza cierres antirrobo de eje para ruedas y tija si estacionas de forma habitual en la calle."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es más seguro un candado en U que un candado plegable?",
+      "answer": "A igualdad de precio y peso, sí. Un candado en U de 14 a 16 mm carece de remaches móviles y exige cortar acero macizo de gran sección, resistiendo mejor tanto palancas como discos de corte que las pletinas de 5 mm de un plegable."
+    },
+    {
+      "question": "¿Qué grosor mínimo necesita una cadena de bicicleta para resistir cizallas?",
+      "answer": "El umbral práctico en acero cementado está en 10 mm con eslabón cuadrado o hexagonal. Las cadenas de 6 o 8 mm pueden cortarse en segundos con una cizalla manual de 75 a 90 cm apoyada en el suelo."
+    },
+    {
+      "question": "¿Cómo se evita que roben las ruedas si solo llevo un candado en U?",
+      "answer": "Asegura el cuadro y la rueda trasera dentro de la U (método del triángulo trasero) y sustituye el cierre rápido delantero por ejes de seguridad con llave hexagonal codificada o añade un cable de acero auxiliar solo como complemento."
+    },
+    {
+      "question": "¿Sirve un candado plegable para un patinete eléctrico?",
+      "answer": "Sí, especialmente los modelos con funda blanda que abrazan el cuello del chasis sin rayarlo y se transportan en una bolsa sobre el mástil, aunque conviene comprobar que el perímetro desplegado abarque la horquilla fija y la farola."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-bicicleta-antirrobo-seguros",
+    "mejores-candados-plegables-patinete-ebike",
+    "kryptonite-evolution-series-4",
+    "candados-kryptonite-modelos-gamas"
+  ]
+}

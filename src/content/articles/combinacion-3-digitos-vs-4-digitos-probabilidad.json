@@ -1,0 +1,196 @@
+{
+  "id": 123,
+  "slug": "combinacion-3-digitos-vs-4-digitos-probabilidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Combinación de 3 vs 4 Dígitos: Probabilidad Real de Tanteo",
+  "metaDescription": "Guía práctica sobre candado combinacion 3 digitos vs 4 digitos: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "candado combinacion 3 digitos vs 4 digitos",
+  "secondaryKeywords": [
+    "candado combinacion 3 digitos vs 4 digitos",
+    "guia candados",
+    "seguridad fisica",
+    "abus 158/50"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre candado combinacion 3 digitos vs 4 digitos",
+  "amazonBrandsModels": [
+    "ABUS 158/50"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6 - 8 mm según gama (3 vs 4 diales)",
+    "materialAlloy": "Zamac / Aluminio anodizado / Acero endurecido en arco",
+    "securityRating": "Uso diario básico a medio (Nivel ABUS 3–5)",
+    "weatherRating": "Interior (taquillas/equipaje) o exterior moderado",
+    "mechanismType": "Ruedas de código reconfigurables con muescas falsas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1687,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un candado de combinación de 3 dígitos ofrece 1.000 combinaciones (de 000 a 999) y puede abrirse por tanteo manual puro en apenas 8 a 15 minutos; uno de 4 dígitos multiplica por diez el espacio hasta 10.000 claves, exigiendo entre 1,5 y 3 horas de prueba secuencial y desanimando cualquier intento oportunista en taquillas o vestuarios.",
+  "comparisonTable": {
+    "caption": "Matemática y seguridad física real: candado de 3 ruedas frente a 4 ruedas",
+    "headers": [
+      "Parámetro técnico",
+      "Combinación de 3 dígitos (000–999)",
+      "Combinación de 4 dígitos (0000–9999)",
+      "Impacto práctico en uso real"
+    ],
+    "rows": [
+      [
+        "Combinaciones teóricas totales",
+        "1.000 (10³)",
+        "10.000 (10⁴)",
+        "10 veces más margen contra fuerza bruta numérica"
+      ],
+      [
+        "Tiempo medio de tanteo manual (1 giro/seg)",
+        "8 a 16 minutos",
+        "80 a 165 minutos (casi 3 horas)",
+        "En un vestuario vigilado, 3 dígitos sí es viable; 4 dígitos no"
+      ],
+      [
+        "Grosor habitual del arco",
+        "3 – 6 mm (equipaje TSA o taquilla ligera)",
+        "6,5 – 8 mm acero endurecido (taquillas y almacenes)",
+        "Los de 4 dígitos suelen montar cuerpos más robustos"
+      ],
+      [
+        "Vulnerabilidad a decodificación táctil (sin mirar)",
+        "Alta en modelos económicos sin muescas falsas",
+        "Media-baja si incorpora rodillos con tolerancia ajustada",
+        "La calidad interna importa tanto como añadir una rueda"
+      ],
+      [
+        "Uso más indicado",
+        "Maletas de cabina TSA007 y mochilas escolares",
+        "Taquillas de gimnasio, casilleros laborales y trasteros ligeros",
+        "Nunca uses 3 dígitos para objetos de valor sin vigilancia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS 158/50",
+      "badge": "Referencia 4 Dígitos Robusta",
+      "bestFor": "Taquillas de gimnasio, vestuarios de fábrica, armarios de herramientas y cancelas interiores",
+      "shackleSpec": "8 mm Ø de acero endurecido con doble enganche",
+      "securitySpec": "Nivel de seguridad ABUS 5/15 · Código reconfigurable de 4 dígitos",
+      "priceRange": "19 € – 27 €",
+      "keySpecs": [
+        "Cuerpo macizo de zinc fundido a presión de 50 mm con diales numéricos de alto contraste",
+        "Arco de 8 mm en acero endurecido con doble bloqueo mecánico frente a tracción",
+        "4 ruedas independientes (10.000 combinaciones) con ajuste mediante llave lateral o giro controlado"
+      ],
+      "pros": [
+        "Salto claro de solidez física frente a candaditos de maleta de 3 dígitos y 4 mm",
+        "Mecanismo de leva firme que reduce el clásico tacto flojo utilizado para tantear muescas",
+        "Fácil lectura en vestuarios con poca luz gracias a números grandes grabados"
+      ],
+      "cons": [
+        "Su peso (aprox. 260 g) resulta excesivo para cremalleras de mochila o maleta blanda",
+        "No cuenta con sellado IP65 para lluvia directa continua durante todo el año"
+      ],
+      "analysis": "El ABUS 158/50 ejemplifica por qué elegir un buen candado de 4 dígitos va mucho más allá de sumar una rueda numérica. Mientras los modelos básicos de 3 dígitos pensados para equipaje apenas superan los 3 o 4 mm de arco y ceden con unos simples alicates, este bloque de 50 mm aporta un grillete de 8 mm de acero endurecido sujeto por doble enganche en ambos extremos. En la práctica, esto significa que ni el tanteo rápido resulta rentable en un vestuario público ni el cuerpo puede abrirse tirando con fuerza para palpar qué rueda encaja primero. Es una pieza equilibrada para quien guarda portátil, cartera o herramientas en un casillero de gimnasio o empresa y no quiere depender de llevar llaves encima mientras entrena.",
+      "queryES": "ABUS 158/50 candado combinacion",
+      "queryUS": "ABUS 158/50 combination padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "probabilidad-real-tanteo-3-vs-4-digitos",
+      "heading": "La matemática del tanteo: 1.000 claves frente a 10.000 en la vida real",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas un candado combinacion 3 digitos vs 4 digitos, el argumento principal suele reducirse a 'tiene un número más'. En términos probabilísticos, pasar de tres a cuatro ruedas decimales multiplica por diez el espacio de búsqueda: de 10³ (1.000 combinaciones desde 000 hasta 999) a 10⁴ (10.000 combinaciones desde 0000 hasta 9999). Si alguien prueba una combinación por segundo haciendo girar únicamente la última rueda mientras mantiene tensión suave, en el peor caso tardará 16 minutos y 40 segundos en barrer todas las opciones de un candado de 3 dígitos, y una media estadística de solo 8 minutos.",
+        "Con 4 dígitos, ese mismo barrido secuencial completo exige casi tres horas continuadas (166 minutos en el peor escenario y unos 83 minutos de promedio), algo inviable en el vestuario de un gimnasio, un centro escolar o un pasillo comunitario donde entran y salen usuarios cada pocos minutos. Además, si no se elige un patrón predecible, la probabilidad de acierto casual en 20 o 30 intentos pasa del 3 % en 3 dígitos a un ínfimo 0,3 % en 4 dígitos."
+      ],
+      "bullets": [
+        "3 dígitos = máximo 1.000 combinaciones; en 10 minutos sentado en un banco cualquiera recorre más de la mitad.",
+        "4 dígitos = 10.000 combinaciones; hace imposible el ataque por fuerza bruta manual en espacios compartidos.",
+        "Si un modelo ofrece 5 dígitos (100.000 claves), apenas aporta ventaja real en taquillas porque antes atacarán el cierre metálico del casillero."
+      ]
+    },
+    {
+      "id": "decodificacion-tactil-y-galgas-mecanicas",
+      "heading": "Por qué los candados de combinación baratos caen antes por tacto que por cálculo",
+      "level": 2,
+      "paragraphs": [
+        "Las cifras de probabilidad anteriores asumen un escenario limpio donde todas las combinaciones son indistinguibles hasta acertar la correcta. Sin embargo, en cerrajería de gama baja ocurre un fenómeno llamado decodificación por tensión o lectura de muescas. Si tiras suavemente del arco mientras giras cada rueda una por una, los diales mal mecanizados tienden a atascarse ligeramente o hacer un 'clic' distinto justo en el dígito donde se alinea la compuerta real.",
+        "Con esa técnica, un candado económico de 3 o 4 dígitos puede abrirse en treinta segundos sin importar si tiene mil o diez mil combinaciones, porque el atacante no prueba combinaciones enteras sino diez posiciones por cada rueda (apenas 40 movimientos en total para 4 dígitos). De forma similar, los huecos anchos junto a los diales permiten introducir una galga fina metálica (shim) para leer la muesca plana del eje o liberar el pestillo lateral en candados de lengüeta simple."
+      ],
+      "bullets": [
+        "Muescas falsas (false gates): pequeños rebajes en los diales de gama media-alta que engañan al tacto bajo tensión.",
+        "Tolerancias ajustadas: cuanto menos bailan las ruedas lateralmente, más difícil es usar una galga.",
+        "Doble bloqueo por bolas: impide abrir el arco metiendo una lámina fina de lata por el cuello."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Combinación",
+        "text": "Un candado de 4 dígitos barato de bazar se abre por tacto en menos de un minuto; un buen candado de 4 dígitos como el ABUS 158/50 combina 10.000 claves con tolerancias cerradas y arco de 8 mm para neutralizar tanto el tanteo como la lectura táctil."
+      }
+    },
+    {
+      "id": "sesgo-humano-combinaciones-predecibles",
+      "heading": "El factor humano: por qué el 25 % de las claves se adivinan en los primeros 50 intentos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con 10.000 combinaciones disponibles, la entropía real de un candado de 4 dígitos se desploma cuando el usuario elige números cómodos de recordar. Diversos análisis sobre códigos PIN bancarios y candados de taquilla muestran que fechas de nacimiento (empezando por 19xx o 20xx, o pares día/mes por debajo de 3112), años recientes, repeticiones (1111, 2222, 0000) y secuencias del teclado o la mano (1234, 2580, 4321) concentran una fracción enorme de todas las claves activas.",
+        "Además, muchos propietarios olvidan desordenar todas las ruedas después de abrir y cerrar el candado, o solo giran el último dígito un par de posiciones por prisa al salir de la ducha del gimnasio. Si alguien observa el candado colgado en la taquilla con la clave 4-7-2-X ya casi alineada, le basta probar nueve giros para abrirlo delante de todos en cinco segundos."
+      ],
+      "bullets": [
+        "Evita combinaciones que empiecen por 19, 20, días/meses de cumpleaños o el clásico 1234.",
+        "No dejes nunca la clave de fábrica (000 o 0000) sin cambiar el primer día.",
+        "Al cerrar el candado, gira al menos tres de las cuatro ruedas en direcciones opuestas."
+      ]
+    },
+    {
+      "id": "cuando-basta-3-digitos-y-cuando-exigir-4",
+      "heading": "Cuándo tiene sentido un 3 dígitos (TSA007) y cuándo es obligatorio pasar a 4",
+      "level": 2,
+      "paragraphs": [
+        "Los candados de 3 dígitos siguen teniendo un hueco legítimo y práctico: el equipaje facturado o de mano en viajes internacionales, especialmente los modelos homologados TSA007, las fundas de raqueta, las mochilas escolares o los botiquines de acceso restringido a niños. En esos usos el peso y el volumen compacto mandan, y el objetivo no es resistir a un ladrón con tiempo libre, sino evitar aperturas accidentales de cremalleras o hurtos oportunistas al vuelo.",
+        "Por el contrario, en cualquier casillero de gimnasio, taquilla de instituto o universidad, vestuario laboral, armario de herramientas o reja interior donde dejes móvil, cartera, reloj o llaves del coche durante más de diez minutos seguidos, el estándar mínimo sensato es un candado de 4 dígitos con cuerpo metálico macizo y arco de al menos 6,5 a 8 mm de acero endurecido."
+      ],
+      "bullets": [
+        "Maletas y mochilas en tránsito: 3 dígitos TSA007 compacto o cable flexible.",
+        "Taquillas de gimnasio y trabajo: 4 dígitos con arco de 7–8 mm (como ABUS 158/50 o Master Lock 175EURD).",
+        "Exteriores con alto riesgo de robo: sustituye la combinación por un candado de llave CEN 4 con cilindro de discos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir candado de combinación sin fallar",
+    "paragraphs": [
+      "Antes de decidirte por el número de ruedas, comprueba la ranura o argolla de la taquilla o casillero donde vas a colgarlo. Muchos vestuarios metálicos modernos solo admiten arcos de hasta 7 u 8 mm; un diámetro inferior facilita el corte rápido con alicates grandes, mientras que uno de 10 mm puede no entrar por el agujero de la puerta.",
+      "Si el candado es para uso diario en interiores o zonas cubiertas y quieres olvidarte de perder llaves en el gimnasio, apuesta por un modelo de 4 dígitos con cuerpo de zinc o latón macizo y botón o llave de cambio de código segura —como el ABUS 158/50—, evitando mecanismos con botón de reseteo expuesto que puedan pulsarse accidentalmente dentro de la mochila."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto se tarda realmente en abrir un candado de 3 dígitos probando números?",
+      "answer": "Probando de forma metódica de 000 a 999 a un ritmo cómodo de una combinación por segundo, se tarda un máximo de 16 minutos y 40 segundos en recorrerlas todas, y alrededor de 8 minutos en promedio."
+    },
+    {
+      "question": "¿Un candado de 4 dígitos se puede abrir con una lámina de lata o galga?",
+      "answer": "Depende del diseño interno, no del número de dígitos. Los modelos baratos con cierre de lengüeta simple permiten insertar una galga metálica entre el arco y el cuerpo para empujar el muelle; los modelos de calidad con doble bloqueo y tolerancias cerradas neutralizan ese ataque."
+    },
+    {
+      "question": "¿Qué ocurre si olvido la combinación de un candado de 4 dígitos?",
+      "answer": "No existe una llave maestra universal en la mayoría de modelos de taquilla (salvo candados TSA de viaje o modelos corporativos específicos con llave de supervisión). Si olvidas la clave y no funciona el tanteo ordenado, tendrás que cortar el arco con cizalla o radial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

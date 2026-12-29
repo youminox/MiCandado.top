@@ -1,0 +1,203 @@
+{
+  "id": 192,
+  "slug": "como-limpiar-barro-arena-cilindro-candado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-portacandados-cadenas-mantenimiento",
+  "title": "Cómo Limpiar Barro y Arena del Bombín de un Candado Exterior",
+  "metaDescription": "Guía práctica sobre limpiar barro arena cilindro candado: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "limpiar barro arena cilindro candado",
+  "secondaryKeywords": [
+    "limpiar barro arena cilindro candado",
+    "guia candados",
+    "seguridad fisica",
+    "abus ps88 spray"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre limpiar barro arena cilindro candado",
+  "amazonBrandsModels": [
+    "ABUS PS88 Spray"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "8–14 mm (candados exteriores)",
+    "materialAlloy": "Latón / Acero inoxidable AISI 316 / Black Granit",
+    "securityRating": "Compatible CEN 1–6 y discos XPlus",
+    "weatherRating": "Recupera sellado IP65–IP67 y drenajes",
+    "mechanismType": "Pernos con muelles y cilindros de discos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1509,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar barro y arena del bombín de un candado exterior sin dañarlo, primero elimina las partículas sueltas con aire a baja presión o cepillo seco, después realiza un lavado por arrastre con limpiador de contactos seco o alcohol isopropílico boca abajo, deja secar completamente y aplica un lubricante específico no graso como ABUS PS88.",
+  "comparisonTable": {
+    "caption": "Comparativa de limpieza y lubricación para cilindros contaminados por barro y arena",
+    "headers": [
+      "Producto o agente",
+      "Función real",
+      "Riesgo con arena/polvo",
+      "Idoneidad en exterior"
+    ],
+    "rows": [
+      [
+        "Spray sintético no graso (ABUS PS88)",
+        "Lubrica, desplaza agua y protege del óxido",
+        "Muy bajo (película seca/fina)",
+        "Óptimo para pernos y discos"
+      ],
+      [
+        "Limpiador de contactos / isopropílico",
+        "Disuelve grasas viejas y arrastra lodo",
+        "Nulo (evapora sin residuo)",
+        "Ideal en fase previa de limpieza"
+      ],
+      [
+        "PTFE seco en aerosol",
+        "Reduce fricción tras limpiar",
+        "Bajo si evapora el portador",
+        "Apto en climas muy polvorientos"
+      ],
+      [
+        "Aceite multiusos denso / 3 en 1",
+        "Afloja temporalmente piezas",
+        "Alto (crea pasta abrasiva con sílice)",
+        "Desaconsejado como lubricante fijo"
+      ],
+      [
+        "Grafito en polvo",
+        "Lubricación seca en interiores",
+        "Muy alto si entra humedad o barro",
+        "Prohibido en exteriores húmedos"
+      ],
+      [
+        "Grasa de litio o vaselina",
+        "Sellado externo de grilletes",
+        "Crítico (bloquea muelles y discos)",
+        "Nunca introducir en el bombín"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS PS88 Spray",
+      "badge": "Mantenimiento Oficial",
+      "bestFor": "Cilindros de discos ABUS Plus/XPlus y bombines de pernos en intemperie",
+      "shackleSpec": "Aplicador de cánula fina para bocallave y juntas",
+      "securitySpec": "Fórmula sin resinas ni grasas pegajosas que atraigan polvo",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Spray de mantenimiento no graso específico para cerraduras",
+        "Desplaza la humedad residual tras lluvia o lavado",
+        "Seguro para muelles finos, discos y juntas sintéticas"
+      ],
+      "pros": [
+        "No forma pasta abrasiva al contacto con polvo mineral",
+        "Devuelve suavidad inmediata a llaves bloqueadas por salitre",
+        "Tamaño compacto con cánula de precisión"
+      ],
+      "cons": [
+        "No sustituye al lavado previo si hay costra de barro sólido",
+        "Precio por mililitro superior a un aerosol multiusos genérico"
+      ],
+      "analysis": "El ABUS PS88 Spray es la referencia estándar cuando se aborda cómo limpiar barro arena cilindro candado de forma profesional: tras expulsar los sólidos con un solvente evaporativo, su película sintética ligera protege pernos, muelles y discos rotativos sin dejar residuos adherentes donde vuelva a pegarse la sílice.",
+      "queryES": "ABUS PS88 spray mantenimiento cerraduras",
+      "queryUS": "ABUS PS88 lock maintenance spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-arena-y-barro-traban-el-bombin",
+      "heading": "Por qué el barro y la arena bloquean pernos y cilindros de discos",
+      "level": 2,
+      "paragraphs": [
+        "En candados expuestos en obras, portones rurales, motos todoterreno, remolques o amarres marinos, la entrada de tierra arcillosa y arena de sílice destruye la precisión micrométrica del cilindro. En un bombín convencional de pernos y contrapernos (pin tumbler), un grano de arena de apenas 0,3 mm basta para atascar un muelle helicoidal en posición comprimida e impedir que el rotor gire.",
+        "En candados de alta seguridad con cilindro de discos apilados (como los sistemas ABUS-Plus, XPlus o discos rotativos de acero inoxidable), no hay muelles que se traben en cada disco, pero la arcilla seca actúa como cemento entre las arandelas separadoras y frena el deslizamiento lateral de la barra lateral (sidebar). Si fuerzas la llave en ese estado, puedes torcer o partir el espadín dentro de la bocallave."
+      ],
+      "bullets": [
+        "Abrasión de latón: la sílice tiene mayor dureza en la escala de Mohs que el latón del rotor y desgasta las puntas de la llave con cada giro forzado.",
+        "Efecto pasta con aceites incorrectos: echar aceite lubricante denso sobre un bombín sucio convierte la arena suelta en lija líquida.",
+        "Bloqueo de drenajes: los candados exteriores con sellado IP65 o IP66 incorporan pequeños canales de evacuación inferiores que el barro sella por completo."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-paso-a-paso",
+      "heading": "Protocolo técnico en 4 pasos para limpiar un cilindro atascado",
+      "level": 2,
+      "paragraphs": [
+        "Al ejecutar cómo limpiar barro arena cilindro candado de manera segura, nunca metas la llave ni apliques aceite desde el primer segundo. El objetivo inicial es extraer los sólidos hacia fuera por gravedad, nunca empujarlos hacia el fondo del rotor ni hacia la cámara donde descansan las bolas de bloqueo.",
+        "Coloca el candado con la bocallave apuntando hacia el suelo y retira la costra superficial alrededor de la tapa guardapolvo con un cepillo de cerdas duras seco. A continuación, realiza pulsaciones cortas de aire comprimido (sin exceso de presión para no incrustar granos en los muelles) antes de pasar a la limpieza húmeda por arrastre."
+      ],
+      "bullets": [
+        "Paso 1 (En seco): cepilla el exterior, libera los orificios de drenaje inferiores con un palillo de madera y sopla el canal en vertical hacia abajo.",
+        "Paso 2 (Lavado por arrastre): aplica limpiador de contactos electrónicos de secado rápido o alcohol isopropílico en abundancia mediante cánula con el bombín boca abajo para que el líquido arrastre la suciedad al caer sobre un papel.",
+        "Paso 3 (Accionamiento suave): una vez disuelto el lodo, introduce la llave con suavidad sin forzar el giro, sácala y límpiala con un paño limpio repetidas veces hasta que salga sin manchas ni arena.",
+        "Paso 4 (Secado y protección): deja evaporar 15 minutos el limpiador y aplica dos pulverizaciones breves de spray sintético no graso como ABUS PS88 para restaurar la película anticorrosiva."
+      ],
+      "callout": {
+        "label": "Advertencia Mecánica",
+        "text": "Si el barro está completamente petrificado tras meses de abandono y el limpiador evaporativo no basta, puedes sumergir el candado en agua tibia destilada con agitación suave para reblandecer la arcilla, pero sécalo inmediatamente con aire caliente moderado, desplaza la humedad con alcohol isopropílico y lubrica antes de que aparezca óxido flash."
+      }
+    },
+    {
+      "id": "errores-graves-lubricacion-exterior",
+      "heading": "Lubricantes prohibidos que empeoran el atasco en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido en ferretería y bricolaje consiste en inyectar grafito en polvo dentro de un candado de jardín, portón o cadena de moto. El grafito funciona bien en cerraduras interiores completamente secas, pero al mezclarse con lluvia, rocío matinal o restos de lubricante previo forma grumos sólidos conductores que aceleran la corrosión galvánica entre el acero y el latón.",
+        "Tampoco deben usarse aceites de motor, aceites de cocina, grasas de litio ni aflojatodos aceitosos pesados como solución permanente. Aunque el aflojatodos inicial destrabe temporalmente un arco oxidado, su residuo oleoso atrapa polvo ambiental y polen en cuestión de días, provocando un agarrotamiento peor que el original."
+      ],
+      "bullets": [
+        "Evita los solventes agresivos tipo acetona o disolvente universal: resecan y agrietan las juntas tóricas (O-rings) que protegen los candados impermeables.",
+        "No uses palillos metálicos ni alfileres dentro del bombín: puedes doblar los finos muelles de bronce fosforoso o rayar las guardas.",
+        "Revisa el estado del arco y las bolas: limpia también las cavidades donde encajan las patas del grillete y aplica una gota mínima de lubricante en la unión móvil."
+      ]
+    },
+    {
+      "id": "prevencion-y-proteccion-intemperie",
+      "heading": "Cómo evitar que el barro y la arena vuelvan a entrar en el candado",
+      "level": 2,
+      "paragraphs": [
+        "Tras recuperar el giro suave del rotor, la durabilidad del candado en exterior depende de minimizar la exposición directa a salpicaduras y polvo en suspensión. En cadenas de moto, remolques o maquinaria agrícola, situar el candado demasiado cerca del suelo expone la bocallave al barro proyectado por las ruedas y al agua estancada.",
+        "Siempre que instales un candado en portones de finca, casetas de obra o anclajes al suelo, selecciona modelos con tapa guardapolvo integrada en goma o metal, cuerpo de acero inoxidable AISI 316 o recubrimiento resistente como Black Granit, y mantén la bocallave orientada hacia abajo."
+      ],
+      "bullets": [
+        "Capuchón guardapolvo: comprueba tras cada uso que la tapa de goma o disco protector cubre íntegramente la entrada de la llave.",
+        "Mantenimiento semestral: una limpieza preventiva rápida antes del otoño y otra tras el invierno evitan el 90 % de los bloqueos definitivos.",
+        "Llave de repuesto limpia: no guardes la llave de uso diario llena de grasa o arena en el bolsillo junto a monedas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit básico tener para rescatar y mantener candados de exterior",
+    "paragraphs": [
+      "Para mantener operativos candados instalados en exterior —desde modelos de obra y persianas metálicas hasta cadenas de moto o anclajes de suelo—, basta con guardar dos botes económicos en el taller o maletero: un spray limpiador de contactos seco (sin residuo oleoso) para expulsar barro y aceite viejo, y un lubricante sintético específico para cerraduras como ABUS PS88.",
+      "Si el punto de cierre sufre salpicaduras constantes de lodo, salinidad marina o polvo de obra, conviene dar el salto a candados encapsulados con certificación IP66 o IP67, cuerpo de latón marino o acero inoxidable AISI 316 y cilindro de discos sin muelles frágiles, reduciendo así la probabilidad de gripado incluso tras semanas sin uso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar WD-40 tradicional para limpiar un candado lleno de arena?",
+      "answer": "El WD-40 Multi-Uso estándar actúa como buen limpiador inicial y desplazador de humedad para aflojar barro agarrado, pero deja una película ligera que con el tiempo atrae polvo fino. Si lo empleas para desatascar de urgencia, conviene enjuagar después con limpiador seco y terminar con un spray específico de cerraduras o PTFE seco."
+    },
+    {
+      "question": "¿Sirve el mismo método para candados con cilindro de discos como ABUS Plus?",
+      "answer": "Sí, incluso es más recomendable en cilindros de discos que en pernos tradicionales porque carecen de muelles individuales que puedan quedar pegados. Aplica limpiador evaporativo boca abajo, limpia la llave tras cada inserción sin forzarla y termina con una pulverización mínima de ABUS PS88."
+    },
+    {
+      "question": "¿Cómo sé si un candado ya está dañado internamente y debo sustituirlo?",
+      "answer": "Si tras lavar con limpiador seco y lubricar correctamente la llave entra y gira con holguras metálicas irregulares, rasca internamente, se queda enganchada al intentar extraerla en posición abierta o el arco no libera con limpieza, los muelles o discos internos están deformados y conviene reemplazar el candado antes de que te deje bloqueado fuera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-suelo-pared-moto-bicicleta",
+    "mejores-portacandados-aldabas-anticizalla-cadenas",
+    "abus-granit-wba-100-anclaje-analisis",
+    "urban-security-ur55-anclaje-analisis"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 174,
+  "slug": "como-cambiar-pila-alarma-candado-disco-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-motocicletas-antirrobo",
+  "title": "Cómo Cambiar la Pila y Mantener el Módulo de Alarma 120 dB",
+  "metaDescription": "Guía práctica sobre cambiar pila alarma candado disco moto: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "cambiar pila alarma candado disco moto",
+  "secondaryKeywords": [
+    "cambiar pila alarma candado disco moto",
+    "guia candados",
+    "seguridad fisica",
+    "urban security ur6"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre cambiar pila alarma candado disco moto",
+  "amazonBrandsModels": [
+    "Urban Security UR6"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6 mm pasador acero templado",
+    "materialAlloy": "Acero inoxidable / Aleación templada",
+    "securityRating": "Alarma 120 dB + Sensor A+ (SRA / ART según gama)",
+    "weatherRating": "IP65–IP67 (electrónica sellada)",
+    "mechanismType": "Módulo alarma CR2 + cilindro cerradura SEK"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1507,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar pila alarma candado disco moto con seguridad, desbloquea el cuerpo del candado, retira el tornillo Allen o Torx del alojamiento del módulo electrónico, sustituye la batería de litio (habitualmente CR2 de 3 V) respetando la polaridad y limpia las juntas tóricas de goma para conservar la estanqueidad frente a lluvia y polvo.",
+  "comparisonTable": {
+    "caption": "Tipos de batería habituales y especificaciones en candados de disco con alarma",
+    "headers": [
+      "Formato de pila",
+      "Voltaje / Química",
+      "Autonomía media",
+      "Estanqueidad módulo",
+      "Resistencia al frío",
+      "Coste reposición"
+    ],
+    "rows": [
+      [
+        "CR2 (litio fotográfico)",
+        "3,0 V Litio (Li-MnO2)",
+        "8 – 14 meses",
+        "IP65 – IP67 con junta tórica",
+        "Excelente (-20 °C a +60 °C)",
+        "3 € – 7 €"
+      ],
+      [
+        "CR2032 (botón grande)",
+        "3,0 V Litio",
+        "4 – 8 meses",
+        "IP54 – IP65 (básico)",
+        "Media (cae por debajo de 0 °C)",
+        "1,5 € – 4 €"
+      ],
+      [
+        "LR44 / AG13 (pack x6)",
+        "1,5 V Alcalina (x6 = 9 V)",
+        "3 – 6 meses",
+        "IP44 – IP54",
+        "Baja (riesgo de sulfatación)",
+        "3 € – 6 €"
+      ],
+      [
+        "Batería Li-ion USB-C",
+        "3,7 V Recargable",
+        "3 – 5 meses por carga",
+        "IP65 con tapón de silicona",
+        "Buena (evitar cargas bajo 0 °C)",
+        "Integrada (sin compra)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urban Security UR6",
+      "badge": "Estándar práctico para scooter y moto urbana",
+      "bestFor": "Motocicletas y scooters que duermen en la calle y necesitan aviso acústico 120 dB",
+      "shackleSpec": "Eje de cierre de 6 mm en acero templado",
+      "securitySpec": "Alarma 120 dB con sensor dual (choque y movimiento) + cerradura SEK",
+      "priceRange": "42 € – 62 €",
+      "keySpecs": [
+        "Módulo electrónico independiente extraíble y reemplazable con pila CR2 de 3 V",
+        "Función de bloqueo mecánico con opción de activar o desactivar la alarma",
+        "Acabado metálico resistente a la intemperie con protección electrónica sellada",
+        "Compatible con discos de freno estrechos de scooter y motos de media cilindrada"
+      ],
+      "pros": [
+        "Sustitución rápida de la pila CR2 sin desmontar resortes ni bolas de la cerradura",
+        "Sirena de 120 dB con aviso previo (warning beep) que evita falsas alarmas al desbloquear",
+        "Permite seguir usando el candado en modo puramente mecánico si se agota la batería"
+      ],
+      "cons": [
+        "Un eje de 6 mm ofrece menor resistencia al corte bruto que pasadores SRA de 14 mm",
+        "Conviene comprobar anualmente la junta de goma del compartimento tras lavados a presión"
+      ],
+      "analysis": "El Urban Security UR6 destaca por la accesibilidad de su módulo electrónico: en lugar de obligar a desechar el candado o pelear con microtornillos oxidados, separa el bloque de alarma del cuerpo mecánico y funciona con una pila de litio CR2 estándar de larga duración. Su función dual te permite armar la sirena de 120 dB en la calle y apagarla dentro de un garaje comunitario o durante el transporte en el baúl.",
+      "queryES": "Urban Security UR6 candado disco alarma",
+      "queryUS": "Urban Security UR6 disc lock alarm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sintomas-bateria-baja-en-candado",
+      "heading": "Señales de batería agotada y cuándo conviene sustituir la pila",
+      "level": 2,
+      "paragraphs": [
+        "Saber cuándo toca cambiar pila alarma candado disco moto evita quedarse sin disuasión sonora justo en el aparcamiento más expuesto o sufrir pitidos erráticos en mitad de la noche. La mayoría de módulos de 120 dB basados en pila de litio CR2 avisan mediante una secuencia de beeps rápidos o un tono apagado y grave al cerrar el pasador.",
+        "Las pilas alcalinas múltiples tipo LR44 sufren caídas bruscas de voltaje con las heladas invernales y tienden a sulfatarse, corroyendo los muelles de contacto de la placa base. Por el contrario, una celda CR2 de litio mantiene los 3 V estables hasta el final de su vida útil, aunque cuando cae por debajo de 2,6 V provoca que el piezoeléctrico active avisos falsos o entre en bucle por falta de amperaje al intentar disparar los 120 dB."
+      ],
+      "bullets": [
+        "Pitido entrecortado o volumen notablemente inferior al pulsar el brazo de armado.",
+        "Serie de 3 a 5 pitidos consecutivos de advertencia tras retirar la llave.",
+        "Activación espontánea de la sirena sin golpes ni viento fuerte (caída de tensión en el sensor piezoeléctrico)."
+      ]
+    },
+    {
+      "id": "procedimiento-paso-a-paso-cambio-pila",
+      "heading": "Proceso paso a paso para cambiar la pila sin dañar la electrónica",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir el candado, colócate sobre una mesa limpia y seca: la mayoría de módulos de alarma quedan accesibles únicamente cuando el pasador o eje está completamente abierto, como medida antirrobo para que nadie pueda silenciar el dispositivo mientras está anclado al disco de freno.",
+        "Usa la llave Allen exacta incluida de serie (normalmente de 2,5 mm o 3 mm) o un destornillador Torx de precisión para retirar el tornillo prisionero que sujeta el módulo interno. Extrae el bloque electrónico tirando suavemente sin forzar los cables del altavoz piezoeléctrico. Sustituye la batería CR2 respetando los signos positivo y negativo marcados en el portapilas y verifica que el candado emite el pitido de confirmación al volver a armarlo."
+      ],
+      "bullets": [
+        "Paso 1: abre el candado y limpia barro o polvo exterior con un trapo seco antes de aflojar el tornillo.",
+        "Paso 2: retira el tornillo de fijación y extrae la carcasa interna del módulo de alarma.",
+        "Paso 3: cambia la pila CR2 de 3 V por una de marca reconocida con fecha de caducidad vigente.",
+        "Paso 4: comprueba la posición de la junta tórica (O-ring) de goma y aprieta el tornillo sin pasarlo de rosca."
+      ],
+      "callout": {
+        "label": "Precaución con la Junta Tórica y el Agua",
+        "text": "Nunca lubriques la placa electrónica ni el compartimento de la pila con aceites penetrantes multiusos tipo WD-40 clásico: degradan las juntas de goma, atraen polvo abrasivo y pueden dañar el sensor de vibración."
+      }
+    },
+    {
+      "id": "mantenimiento-estanqueidad-y-cerradura",
+      "heading": "Mantenimiento del sensor, bocallave y juntas frente a lluvia e intemperie",
+      "level": 2,
+      "paragraphs": [
+        "Un candado de disco trabaja a pocos centímetros del asfalto, expuesto a salpicaduras de agua sucia, grasa de cadena, sal de carretera en invierno y lavados a presión. Aunque un buen módulo alcance sellado IP65 o IP67, la suciedad acumulada en la ranura del altavoz reduce drásticamente la presión acústica real de la sirena de 120 dB.",
+        "Cada vez que cambies la pila, limpia la rejilla acústica con aire comprimido suave o un cepillo seco de cerdas blandas. Para el cilindro de cerradura (ya sea de tipo SEK, de discos o sistemas de alta seguridad tipo ABUS-Plus / XPlus), aplica únicamente lubricante seco de grafito o spray específico de PTFE para cerraduras, nunca grasa densa que bloquee los muelles o discos internos en invierno."
+      ],
+      "bullets": [
+        "Hidrata levemente la junta tórica del módulo con una película mínima de grasa de silicona pura para mantener su elasticidad.",
+        "Revisa los contactos metálicos del portapilas; si ves óxido blanco o verdoso, límpialos con alcohol isopropílico y bastoncillo.",
+        "Utiliza siempre el cable recordatorio fluorescente conectado al puño del manillar para no arrancar con el candado puesto."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-uso-diario",
+      "heading": "Errores habituales que inutilizan la alarma o atascan el pasador",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso en candados de disco electrónicos es intentar silenciar la sirena sumergiendo el candado o usando pilas alcalinas económicas que rezuman ácido dentro de la placa sellada. También es frecuente apretar en exceso el microtornillo Allen del módulo hasta barrer la cabeza o fisurar la carcasa plástica interna.",
+        "En el uso cotidiano, muchos motoristas dejan el candado apoyado en el suelo mientras limpian la moto o lo guardan suelto bajo el asiento sin funda protectora, provocando microgolpes constantes que consumen la batería antes de tiempo si el sensor de movimiento permanece activo. En modelos como el Urban Security UR6, recuerda dejar el módulo en modo sin alarma al transportarlo en el hueco del scooter."
+      ],
+      "bullets": [
+        "Evitar lavados directos con lanza a presión apuntando a la bocallave o a la salida de la sirena.",
+        "No guardar el candado húmedo dentro de una bolsa hermética: la condensación oxida el cilindro y la placa.",
+        "En motos de gran cilindrada aparcadas en la calle toda la noche, combinar el candado de disco con una cadena homologada SRA o ART 4 anclada a punto fijo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en un candado de disco con alarma para reducir averías",
+    "paragraphs": [
+      "Si buscas un candado de disco duradero, prioriza modelos cuyo módulo de alarma sea extraíble e intercambiable de forma independiente al cuerpo de acero cementado. Eso garantiza que, si tras años de uso la electrónica falla por un golpe o humedad extrema, puedas reemplazar únicamente el cartucho interno sin tirar la cerradura entera.",
+      "Elige siempre alimentación mediante pila CR2 de litio en lugar de packs de varias pilas de botón alcalinas, verifica que cuente con avisos previos antes del disparo completo a 120 dB y exige un cilindro de discos o cierre de doble bloqueo por bolas si necesitas homologación SRA para tu seguro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la pila CR2 en un candado de disco con alarma de 120 dB?",
+      "answer": "En condiciones normales de uso urbano, una pila de litio CR2 de calidad dura entre 8 y 14 meses. La autonomía se reduce si el candado sufre múltiples disparos falsos al día por viento fuerte, vibración de tráfico pesado o transporte en el baúl con el sensor armado."
+    },
+    {
+      "question": "¿Puedo seguir usando el candado si la pila se agota por completo en la calle?",
+      "answer": "Sí. La parte electrónica y el bloqueo mecánico funcionan de forma independiente. Aunque la batería se quede a cero voltios, el cilindro y el pasador de acero templado siguen abriendo y cerrando con la llave física sin dejarte tirado."
+    },
+    {
+      "question": "¿Por qué suena la alarma justo cuando meto el candado en el disco?",
+      "answer": "Muchos modelos emiten un pitido único de armado tras cerrar y disparan una ráfaga de preaviso si mueves la moto durante los primeros segundos de calibración. Si suena en bucle continuo al instante, suele indicar batería baja o presencia de humedad en el sensor piezoeléctrico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-disco-moto-con-alarma",
+    "mejores-cadenas-antirrobo-moto-homologadas-sra",
+    "abus-granit-detecto-xplus-8077-analisis",
+    "candados-urban-security-modelos-gamas"
+  ]
+}

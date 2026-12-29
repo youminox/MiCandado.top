@@ -1,0 +1,203 @@
+{
+  "id": 205,
+  "slug": "cuanto-tiempo-resiste-cable-espiral-vs-ulock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-bicicletas-patinetes",
+  "title": "Por Qué un Cable Espiral Se Corta en 3 Segundos Frente a un U",
+  "metaDescription": "Guía práctica sobre cuanto resiste cable espiral vs candado u: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "cuanto resiste cable espiral vs candado u",
+  "secondaryKeywords": [
+    "cuanto resiste cable espiral vs candado u",
+    "guia candados",
+    "seguridad fisica",
+    "kryptonite kryptolok standard"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre cuanto resiste cable espiral vs candado u",
+  "amazonBrandsModels": [
+    "Kryptonite Kryptolok Standard"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "12,7 mm (U) vs 4–6 mm núcleo (cable)",
+    "materialAlloy": "Acero cementado templado vs cable trenzado",
+    "securityRating": "Sold Secure Gold / ART 2*",
+    "weatherRating": "IP65 (tapa guardapolvo en cilindro)",
+    "mechanismType": "Doble pasador Deadbolt / cilindro de discos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1712,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cable espiral convencional cae en apenas 1 a 3 segundos ante unos alicates cortacables o una cizalla compacta porque su grosor real de acero apenas alcanza los 4 o 6 mm bajo la funda de PVC. Un candado en U de acero cementado de 12–13 mm resiste herramientas manuales de bolsillo y exige una radial o amoladora durante 45 a 90 segundos.",
+  "comparisonTable": {
+    "caption": "Comparativa de resistencia real: cable espiral vs. candado en U de acero cementado",
+    "headers": [
+      "Parámetro técnico",
+      "Cable espiral (10–12 mm ext.)",
+      "Candado en U básico (bloqueo simple)",
+      "Candado en U certificado (ej. Kryptolok)"
+    ],
+    "rows": [
+      [
+        "Núcleo real de acero",
+        "4 a 6 mm (alambres finos trenzados)",
+        "10 a 12 mm (acero templado básico)",
+        "12,7 a 14 mm (acero cementado / boro)"
+      ],
+      [
+        "Tiempo con alicates o mini cizalla",
+        "1 a 3 segundos (corte hilo a hilo)",
+        "Inmune (exige cizalla > 750 mm)",
+        "Inmune a herramientas manuales de bolsillo"
+      ],
+      [
+        "Tiempo con radial / amoladora",
+        "Menos de 2 segundos",
+        "20 a 35 segundos (1 solo corte)",
+        "45 a 90 segundos (exige 2 cortes)"
+      ],
+      [
+        "Resistencia a torsión y palanca",
+        "Nula (el cable flecta y cede)",
+        "Media (el extremo libre puede pivotar)",
+        "Alta (doble bloqueo bilateral / Deadbolt)"
+      ],
+      [
+        "Certificación habitual",
+        "Sin homologación (nivel 1–2/10)",
+        "Sold Secure Bronze o sin sello",
+        "Sold Secure Gold / ART 2* / SRA"
+      ],
+      [
+        "Precio orientativo",
+        "10 € – 25 €",
+        "25 € – 40 €",
+        "45 € – 75 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kryptonite Kryptolok Standard",
+      "badge": "Referencia Sold Secure Gold",
+      "bestFor": "Bicicletas urbanas y patinetes eléctricos en paradas medias o zonas con riesgo moderado-alto",
+      "shackleSpec": "Horquilla de acero cementado de 12,7 mm (10,2 x 22,9 cm)",
+      "securitySpec": "Sold Secure Gold / Nivel 6/10 Kryptonite",
+      "priceRange": "48 € – 65 €",
+      "keySpecs": [
+        "Arco de acero endurecido de 12,7 mm resistente a cizalla manual",
+        "Doble bloqueo reforzado (Double Deadbolt) contra ataque por torsión",
+        "Cilindro de discos de alta seguridad con tapa antipolvo deslizante",
+        "Incluye cable auxiliar Kryptoflex de 120 cm para rueda delantera"
+      ],
+      "pros": [
+        "Obliga a realizar dos cortes completos de radial o amoladora para liberar el cuadro",
+        "Peso contenido (~1,32 kg) con soporte FlexFrame-U para llevar en el cuadro",
+        "Inmune a ganzúas tradicionales de serreta y resistente a golpes secos"
+      ],
+      "cons": [
+        "Su arco de 10,2 cm de ancho requiere elegir aparcabicis o postes finos",
+        "No detiene una radial a batería de disco fino más allá de 1 minuto de ataque continuo"
+      ],
+      "analysis": "El Kryptonite Kryptolok Standard ilustra con exactitud la diferencia mecánica al analizar cuanto resiste cable espiral vs candado u. Mientras el cable auxiliar Kryptoflex que incluye el paquete sirve únicamente para disuadir el robo oportunista de la rueda delantera o el sillín, la horquilla principal de acero cementado de 12,7 mm soporta fuerzas de corte y palanca muy superiores. Su doble pasador reforzado evita que el arco pivote tras un único corte, multiplicando el ruido, las chispas y el tiempo de exposición del ladrón en plena vía pública.",
+      "queryES": "Kryptonite Kryptolok Standard candado U",
+      "queryUS": "Kryptonite Kryptolok Standard U-Lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "engano-visual-grosor-cable-espiral",
+      "heading": "El engaño visual del grosor: por qué 12 mm de cable no son 12 mm de acero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un ciclista o usuario de patinete eléctrico sostiene un cable espiral en la mano, la sensación de robustez resulta engañosa. La mayoría de estos modelos lucen un diámetro exterior de entre 10 y 15 mm, pero gran parte de ese volumen corresponde a una funda de vinilo o PVC translúcido diseñada para no rayar la pintura del cuadro.",
+        "Al seccionar esa cubierta plástica, el núcleo metálico real rara vez supera los 4 a 6 mm efectivos. Además, para poder enrollarse en espiral sobre sí mismo, ese núcleo no está formado por una barra maciza de acero templado, sino por decenas de alambres finos trenzados (configuración 7x7 o 7x19) de baja dureza Rockwell."
+      ],
+      "bullets": [
+        "Corte secuencial sin esfuerzo: unas tenazas o alicates cortacables de bolsillo no necesitan cortar todo el diámetro a la vez; muerden grupos de 4 o 5 hilos en cada apretón y completan el corte en menos de 3 segundos.",
+        "Acero sin tratamiento térmico profundo: los filamentos flexibles no pueden recibir un temple de alta dureza (58–62 HRC) porque se volverían quebradizos al enrollarlos.",
+        "Cerradura integrada vulnerable: muchos cables espirales rematan en cilindros de latón simples o combinaciones plásticas de 4 diales que ceden por decodificación manual o golpe seco."
+      ]
+    },
+    {
+      "id": "fisica-del-corte-cable-vs-ulock",
+      "heading": "Cuanto resiste cable espiral vs candado u bajo herramientas reales de robo",
+      "level": 2,
+      "paragraphs": [
+        "Al evaluar cuanto resiste cable espiral vs candado u en pruebas reales de cerrajería y ensayos independientes como Sold Secure o ART, la brecha temporal supera el factor veinte. Una cizalla corta de 350 mm oculta en una mochila atraviesa un cable espiral de un solo golpe silencioso en 1 o 2 segundos, sin generar chispas ni llamar la atención de los peatones.",
+        "Por el contrario, una horquilla en U fabricada en acero cementado o aleación de carburo de boro de entre 12 y 16 mm presenta una sección maciza con núcleo tenaz y superficie extremadamente dura. Las mandíbulas de unos alicates o una cizalla compacta simplemente se mellan contra el arco; incluso una cizalla hidráulica o manual de 900 mm requiere apoyar un mango contra el suelo para ejercer suficiente palanca."
+      ],
+      "bullets": [
+        "Ataque silencioso con cizalla de mano: 1–3 s en cable espiral frente a resistencia total en candados U de 13 mm o más con acero cementado.",
+        "Ataque con palanca o gato hidráulico: el cable se estira o arranca el casquillo crimpado del cabezal; el U-lock bien ajustado apenas deja hueco para introducir una barra de uña.",
+        "Ataque con radial o amoladora portátil: el único método rápido contra una buena U, pero genera ruido superior a 95 dB, lluvia de chispas y exige entre 45 y 90 segundos si cuenta con doble bloqueo."
+      ],
+      "callout": {
+        "label": "Dato de Taller",
+        "text": "Incluso los cables blindados con casquillos metálicos articulados (cables pitón de 20–25 mm) esconden en su interior el mismo cable trenzado de 5–6 mm. Basta deslizar una hoja de sierra o separar dos casquillos con un destornillador plano para cortar el núcleo interno en menos de 15 segundos."
+      }
+    },
+    {
+      "id": "doble-bloqueo-cilindro-discos-ulock",
+      "heading": "Por qué no todos los candados en U ofrecen la misma resistencia",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de un cable espiral a un candado en U barato de ferretería puede dar una falsa sensación de seguridad si la horquilla carece de doble bloqueo en ambos extremos. En los modelos económicos de bloqueo simple, una sola pata del arco queda retenida por una lengüeta con muelle mientras la otra termina en un codo doblado.",
+        "Si un ladrón corta un brazo con amoladora o aplica torsión girando el cuerpo, el extremo doblado pivota libremente y libera el cuadro tras un único corte. Los U-locks de gama media y alta incorporan doble bloqueo por bolas templadas o pasadores dobles (Double Deadbolt) y cilindros de discos giratorios tipo ABUS Plus o Kryptonite disc-detainer, inmunes a cuñas metálicas y al ganzuado tradicional de pines."
+      ],
+      "bullets": [
+        "Exige certificación verificable: busca sellos Sold Secure Gold/Diamond, ART 2* o 3*, o grados CEN 4–6 según UNE-EN 12320.",
+        "Ajusta el tamaño del arco (Mini U vs Standard): cuanto menos espacio libre quede dentro de la U, menor será la superficie disponible para introducir un gato mecánico o una barra de palanca.",
+        "Cuida el sellado exterior: las tapas antipolvo mantienen la suciedad y la humedad fuera de los discos del cilindro, evitando bloqueos tras rodar bajo la lluvia."
+      ]
+    },
+    {
+      "id": "errores-comunes-y-estrategia-combinada",
+      "heading": "Errores habituales al candar la bici o el patinete y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido en ciudades de España y Latinoamérica es anclar únicamente la rueda delantera con un cable espiral o pasar la U solo por el tubo del sillín. Con cierres rápidos (quick release) o una llave Allen de 5 mm, el ladrón suelta la rueda o la tija en diez segundos y se lleva el resto de la bicicleta.",
+        "El único escenario legítimo para conservar un cable espiral o trenzado recto es como complemento secundario. La estrategia recomendada consiste en abrazar con el candado en U el triángulo trasero del cuadro y la llanta trasera contra un aparcabicis fijo bien anclado al pavimento, usando el cable secundario únicamente para enlazar la rueda delantera con la propia U."
+      ],
+      "bullets": [
+        "Nunca dejes el candado descansando en el suelo: dificulta la maniobra de apoyo para cizallas largas y protege el cilindro de charcos y suciedad.",
+        "Comprueba la solidez del mobiliario urbano: evita farolas bajas sin tope superior, bolardos extraíbles o señales con tornillos flojos en la base.",
+        "En patinetes eléctricos, busca el punto estrecho entre el mástil y la plataforma (cuello del chasis) para que el U-lock no pueda deslizarse hacia arriba ni hacia abajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primer candado en U sin cargar peso innecesario",
+    "paragraphs": [
+      "Si estacionas tu bicicleta o patinete eléctrico en la calle durante más de 15 minutos, descarta por completo cualquier cable espiral como candado principal. El umbral mínimo razonable empieza en un U-lock de 12 a 13 mm de acero cementado con doble bloqueo simétrico y certificación Sold Secure Silver o Gold, como el Kryptonite Kryptolok Standard o equivalentes en acero templado de 1,1 a 1,4 kg.",
+      "Para bicicletas eléctricas (e-bikes) de alto valor o estacionamientos nocturnos en vía pública, sube a un arco de 14 a 16 mm con resistencia certificada Sold Secure Diamond o recubrimiento de carburo de boro diseñado para desgastar discos abrasivos de amoladora. Reserva los cables ligeros exclusivamente para sujetar ruedas delanteras, sillines o cascos en paradas breves a la vista."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un cable espiral de 15 o 20 mm para dejar la bici solo 10 minutos?",
+      "answer": "No en zonas urbanas transitadas o estacionamientos comerciales. Diez minutos superan con creces los 2 o 3 segundos que tarda un ladrón oportunista en cortar el núcleo interno de 5 mm con unos alicates ocultos bajo una chaqueta. Si necesitas ligereza extrema para paradas muy breves, elige al menos un candado plegable de pletinas templadas o un Mini U-lock."
+    },
+    {
+      "question": "¿Por qué los fabricantes siguen vendiendo cables junto a los candados en U?",
+      "answer": "Porque cumplen una función auxiliar muy práctica: sujetar la rueda delantera de cierre rápido o el sillín al arco principal del U-lock. De este modo evitas llevar dos candados pesados, pero la responsabilidad de impedir que se lleven el cuadro completo recae siempre sobre la horquilla de acero cementado."
+    },
+    {
+      "question": "¿Un candado en U también protege contra el robo con radial o amoladora?",
+      "answer": "Un U-lock convencional no detiene indefinidamente una radial a batería, pero sí multiplica por 20 o 30 veces el tiempo de ataque frente a un cable y obliga al ladrón a hacer dos cortes con gran escándalo acústico y chispas. Los modelos de última generación con recubrimiento cerámico o carburo de boro llegan a consumir varios discos antes de ceder."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-bicicleta-antirrobo-seguros",
+    "mejores-candados-plegables-patinete-ebike",
+    "kryptonite-evolution-series-4",
+    "candados-kryptonite-modelos-gamas"
+  ]
+}

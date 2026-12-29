@@ -1,0 +1,183 @@
+{
+  "id": 307,
+  "slug": "como-fijar-caja-guardallaves-pared-ladrillo-hueco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Cómo Fijar una Caja Guardallaves en Ladrillo Hueco u Hormigón",
+  "metaDescription": "Guía práctica sobre fijar caja guardallaves ladrillo hueco tacos: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "fijar caja guardallaves ladrillo hueco tacos",
+  "secondaryKeywords": [
+    "fijar caja guardallaves ladrillo hueco tacos",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 5401eurd select access"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre fijar caja guardallaves ladrillo hueco tacos",
+  "amazonBrandsModels": [
+    "Master Lock 5401EURD Select Access"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "Orificios traseros de ~5 mm a 5,5 mm (tornillería M5 / #10)",
+    "materialAlloy": "Cuerpo metálico fundido o acero + anclaje en tamiz químico o expansión",
+    "securityRating": "Resistencia al arranque depende en un 80 % del tipo de taco y muro",
+    "weatherRating": "Sellado con silicona neutra trasera en fachadas con lluvia",
+    "mechanismType": "Taco químico con tamiz (ladrillo hueco) vs anclaje de hormigón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1478,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fijar una caja guardallaves en ladrillo hueco sin que la arranquen de un tirón, descarta los tacos de plástico estándar que trae la caja: utiliza taco químico (resina bicomponente con tamiz de nailon) o tacos de expansión multipunto de nailon de calidad (como Fischer DuoPower largos). En hormigón macizo, emplea tornillos directos para hormigón o anclajes metálicos de expansión con broca sin desgastar.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de fijación recomendada según el material del muro o tabique",
+    "headers": [
+      "Tipo de pared",
+      "Anclaje recomendado",
+      "Broca y modo de taladro",
+      "Resistencia al arranque",
+      "Error habitual a evitar"
+    ],
+    "rows": [
+      [
+        "Ladrillo hueco / tabique cerámico",
+        "Taco químico + tamiz de nailon (o Fischer DuoPower 8×65)",
+        "Broca de widia 6–10 mm SIN percusión",
+        "Alta (el tamiz crea tapón interno tras las celdillas)",
+        "Usar percusión y romper las paredes interiores del ladrillo"
+      ],
+      [
+        "Hormigón armado o macizo",
+        "Tornillo directo de hormigón o taco metálico M5/M6",
+        "Broca SDS / widia 5–6 mm CON percusión",
+        "Máxima (anclaje mecánico continuo en masa sólida)",
+        "No aspirar el polvo del taladro antes de roscar"
+      ],
+      [
+        "Ladrillo caravista macizo",
+        "Taco de nailon largo (6×50 mm) o taco químico en el cuerpo",
+        "Broca widia 6 mm en ladrillo (no en la llaga)",
+        "Muy alta si se ancla en el centro de la pieza",
+        "Taladrar en la junta de mortero que se desgrana"
+      ],
+      [
+        "Fachada con SATE (aislamiento exterior)",
+        "Espárrago largo de rotura térmica + taco químico al muro base",
+        "Broca larga hasta alcanzar ladrillo/hormigón interior",
+        "Media-alta (solo si llega a la estructura portante)",
+        "Atornillar solo sobre el poliestireno o mortero fino"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 5401EURD Select Access",
+      "badge": "Modelo de Referencia para Instalación Mural",
+      "bestFor": "Portales, apartamentos turísticos, garajes, oficinas y acceso de personal técnico",
+      "shackleSpec": "Fijación mural trasera de 4 puntos (~5–5,5 mm) · Tapa deslizante climática",
+      "securitySpec": "Cuerpo metálico reforzado · Combinación mecánica de 4 dígitos reconfigurable",
+      "priceRange": "24 € – 36 €",
+      "keySpecs": [
+        "Orificios posteriores compatibles con tornillos de 5 mm (#10) y anclajes de pared pesados",
+        "Tapa frontal abatible/deslizante que resguarda las ruedas numéricas del polvo y la lluvia",
+        "Capacidad interior para múltiples llaves de portal, vivienda o tarjetas de proximidad",
+        "Mecanismo totalmente mecánico sin baterías ni mantenimiento electrónico"
+      ],
+      "pros": [
+        "La cubierta frontal alarga la vida útil de los diales en fachadas expuestas al sol y agua",
+        "Los cuatro puntos de atornillado quedan ocultos dentro del compartimento cerrado",
+        "Fácil cambio de código cuando rotan inquilinos o personal de obra"
+      ],
+      "cons": [
+        "Los tacos plásticos básicos incluidos en muchos kits no bastan para ladrillo hueco",
+        "Sus orificios de ~5 mm limitan el paso a tornillos de métrica gruesa tipo M8 sin avellanar"
+      ],
+      "analysis": "La Master Lock 5401EURD Select Access es una de las cajas guardallaves murales más extendidas en portales y fachadas de España y Latinoamérica, lo que la convierte en el ejemplo perfecto para entender por qué la instalación manda sobre la cerradura. Su chasis metálico protege cuatro orificios traseros de entre 5 y 5,5 mm pensados para tornillería de unos 5 mm (#10), inaccesibles desde fuera mientras la compuerta esté cerrada. Sin embargo, si se atornilla sobre un tabique de ladrillo hueco con los taquetes simples de plástico que suelen acompañarla, un tirón con palanca arranca la caja entera con un trozo de cerámica adherido en segundos. Cuando se instala sustituyendo esa tornillería ligera por tacos químicos con tamiz o anclajes largos de expansión de nailon bicomponente —y sellando el perímetro posterior con cordón de silicona neutra—, la 5401EURD ofrece un cierre fiable, protegido de la lluvia por su visera frontal y perfectamente operativo durante años.",
+      "queryES": "Master Lock 5401EURD Select Access",
+      "queryUS": "Master Lock 5401EURD Select Access"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-taco-estandar-ladrillo-hueco",
+      "heading": "Por qué el taco de plástico convencional fracasa en ladrillo hueco",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cajas guardallaves incluyen en el blíster cuatro tornillos con tacos cilíndricos de plástico rígido pensados para hormigón o madera maciza. Al taladrar un muro de ladrillo hueco (o ladrillo cerámico perforado, muy frecuente en fachadas y portales), la broca atraviesa una primera pared cerámica de apenas 8 a 12 milímetros y entra en una cámara de aire vacía.",
+        "Cuando introduces un taco corto convencional en ese hueco, la punta se expande en el aire sin hacer presión contra nada y solo muerde la fina lámina frontal del ladrillo. Basta insertar una palanqueta o un destornillador grande por detrás de la caja para que esa lámina cerámica se fracture limpiamente y el guardallaves salga entero con las llaves dentro."
+      ],
+      "bullets": [
+        "Ladrillo hueco doble o tabicón: múltiples tabiquillos finos de arcilla cocida muy frágiles al impacto.",
+        "Mortero o enfoscado exterior: aporta espesor decorativo, pero carece de resistencia estructural a la tracción.",
+        "Regla básica: la resistencia al arranque de una caja mural depende del taco más que del grosor de su tapa."
+      ]
+    },
+    {
+      "id": "como-anclar-en-ladrillo-hueco-con-seguridad",
+      "heading": "Solución profesional en ladrillo hueco: taco químico con tamiz o nudo largo",
+      "level": 2,
+      "paragraphs": [
+        "El método más sólido para fijar una caja guardallaves sobre ladrillo hueco es el anclaje químico mediante resina bicomponente (poliéster o viniléster sin estireno) combinada con un tamiz perforado de nailon. Al inyectar la resina dentro del tamiz y empujar la varilla o tornillo compatible con los agujeros de 5 mm de la caja, la pasta rebosa por las perforaciones creando un remache sólido detrás de cada tabiquillo interior del ladrillo.",
+        "Si prefieres una instalación limpia sin pistola de resina, la alternativa mecánica válida es usar tacos de expansión bi-material largos (como los de tipo nudo de 6 × 50 mm o 8 × 65 mm si amplías ligeramente la entrada o usas tornillo de 5 mm compatible). Estos tacos se retuercen formando un nudo detrás de la primera pared cerámica y reparten la carga sin astillar el ladrillo, siempre que taladres despacio y con la percusión desconectada."
+      ],
+      "callout": {
+        "label": "Regla de oro al taladrar cerámica",
+        "text": "Desactiva siempre el percutor del taladro cuando perfores ladrillo hueco o ladrillo caravista fino. La percusión revienta la cara trasera del tabique y destruye la zona donde debe agarrar el taco."
+      }
+    },
+    {
+      "id": "como-fijar-en-hormigon-o-ladrillo-macizo",
+      "heading": "Fijación en hormigón macizo y piedra: pasos para un agarre definitivo",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes la suerte de montar la caja sobre un pilar de hormigón armado o un muro de bloque macizo relleno, dispones de la mejor base posible. Aquí sí debes activar el percutor con una broca de widia o SDS en perfecto estado del diámetro exacto (normalmente 5 mm para tornillo directo de hormigón o 6 mm para taco de expansión de calidad).",
+        "Tras perforar entre 5 y 10 mm más profundo que la longitud del tornillo, resulta indispensable limpiar el polvo mineral del fondo del orificio con una pera de aire, aspirador o cepillo redondo. El polvo suelto actúa como lubricante e impide que el taco muerda o que el tornillo directo de hormigón talle la rosca correctamente."
+      ],
+      "bullets": [
+        "Evita siempre las llagas o juntas de mortero entre ladrillos: perfora en el cuerpo sólido de la pieza.",
+        "Aprieta los tornillos a mano al final con destornillador para no pasar de rosca el hormigón ni doblar la chapa trasera.",
+        "Si las cabezas del tornillo quedan muy justas respecto al tamaño del agujero, intercala una arandela plana de acero inoxidable."
+      ]
+    },
+    {
+      "id": "sellado-y-ubicacion-discreta",
+      "heading": "Ubicación discreta y sellado frente a humedad y palanca",
+      "level": 2,
+      "paragraphs": [
+        "Tan importante como el taco es dónde colocas la caja. Montarla en una esquina saliente o sobre un listón deja espacio libre para introducir una barra de uña detrás del cuerpo. Lo ideal es fijarla pegada a un marco o rincón rehundido que dificulte el ángulo de palanca, a ser posible bajo un alero que la resguarde de la lluvia directa.",
+        "En exteriores, antes de dar el apriete final a los cuatro tornillos, aplica un cordón fino de silicona neutra o polímero MS en el perímetro trasero (dejando un pequeño hueco libre abajo para posible condensación). Así impides que el agua escurra por detrás de la caja hacia los tacos o entre por los agujeros de fijación, evitando grietas por helada en invierno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar taco químico si los agujeros de mi caja guardallaves son de solo 5 mm?",
+      "answer": "Sí. Existen tamices de diámetro estrecho (como 10 o 12 mm con entrada adaptada) o puedes emplear varillas roscadas M4 o M5 con tuerca ciega interior. Otra opción muy práctica si el agujero limita a tornillo de 5 mm es usar tacos largos de nailon tipo nudo de 6 × 50 mm con cabeza compatible."
+    },
+    {
+      "question": "¿Es mejor taladrar en el centro del ladrillo o en la línea de cemento entre ladrillos?",
+      "answer": "Siempre en el centro del ladrillo macizo o perforado. El mortero de las juntas (llagas) suele ser arenoso y mucho más blando, por lo que cede con facilidad bajo presión de expansión o tirones laterales."
+    },
+    {
+      "question": "¿Qué broca necesito para instalar una Master Lock 5401EURD en pared?",
+      "answer": "Para los orificios traseros de ~5 a 5,5 mm con tacos de expansión de nailon estándar de calidad se suele usar broca de hormigón/widia de 6 mm y tornillos de 4,8 a 5 mm (#10) de al menos 45–50 mm de largo. Si optas por tornillo directo de hormigón, la broca suele ser de 5 mm."
+    },
+    {
+      "question": "¿Se puede pegar una caja guardallaves solo con adhesivo de montaje sin taladrar?",
+      "answer": "No es seguro. Aunque un adhesivo polímero MS aguante bien el peso estático de la caja, carece de resistencia frente al esfuerzo de cizalla y palanca de un destornillador o cuña. Un guardallaves pegado se despega con un golpe seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

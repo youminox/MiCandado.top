@@ -1,0 +1,215 @@
+{
+  "id": 255,
+  "slug": "cuantos-candados-llevar-viaje-internacional",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-maletas-tsa-viaje",
+  "title": "Cuántos Candados Llevar en un Viaje: Cabina, Facturada y Mochila",
+  "metaDescription": "Guía práctica sobre cuantos candados llevar viaje avion: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "cuantos candados llevar viaje avion",
+  "secondaryKeywords": [
+    "cuantos candados llevar viaje avion",
+    "guia candados",
+    "seguridad fisica",
+    "forge candado tsa cable de acero"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre cuantos candados llevar viaje avion",
+  "amazonBrandsModels": [
+    "Forge Candado TSA Cable de Acero"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "3–4 mm (cable TSA) / 6–8 mm (taquilla o casillero)",
+    "materialAlloy": "Aleación de zinc + cable acero trenzado / latón o Titalium",
+    "securityRating": "Homologación TSA007 (equipaje) · CEN 1–2 (taquillas)",
+    "weatherRating": "Cable recubierto de vinilo anticorrosión",
+    "mechanismType": "Combinación reconfigurable de 3–4 dígitos o llave plana"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1885,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un viaje internacional estándar conviene llevar entre 2 y 3 candados según su función: un candado TSA007 de cable flexible por cada maleta facturada de cremallera, un cierre ligero para la mochila de cabina y, si usarás albergues o consignas, un candado sólido no-TSA de arco de 6–8 mm para taquillas o casilleros.",
+  "comparisonTable": {
+    "caption": "Dotación recomendada de candados según tipo de equipaje y etapa del viaje",
+    "headers": [
+      "Bulto / Situación",
+      "Cantidad recomendada",
+      "Tipo de candado ideal",
+      "Estándar / Grosor",
+      "Objetivo principal"
+    ],
+    "rows": [
+      [
+        "Maleta facturada en bodega",
+        "1 por maleta (o 2 si tiene bolsillo frontal)",
+        "Candado TSA de cable flexible",
+        "TSA007 · cable trenzado 3–4 mm",
+        "Evitar apertura casual y rotura aduanera"
+      ],
+      [
+        "Mochila o bolso de cabina",
+        "1 compacto + 1 repuesto ligero",
+        "TSA de cable fino o mini combinación",
+        "Cable 2,5–3 mm o arco fino",
+        "Frenar hurtos en colas, buses y trenes"
+      ],
+      [
+        "Taquilla / casillero de hostal o gimnasio",
+        "1 independiente (NO TSA)",
+        "Candado macizo latón, Titalium o acero",
+        "Arco 6–8 mm · doble enganche",
+        "Resistencia real frente a palanca o tenaza"
+      ],
+      [
+        "Cierre nocturno en litera o consigna",
+        "1 cable largo auxiliar (opcional)",
+        "Candado con cable retráctil o eslinga",
+        "Cable acero 3–4 mm (60–90 cm)",
+        "Amarrar la mochila a la estructura metálica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Forge Candado TSA Cable de Acero",
+      "badge": "Estándar Práctico para Equipaje",
+      "bestFor": "Cremalleras de maletas facturadas, mochilas de cabina y bolsas técnicas con ojales pequeños",
+      "shackleSpec": "Cable de acero trenzado flexible de ~3,2 mm con recubrimiento protector",
+      "securitySpec": "Homologación oficial TSA007 · Combinación reconfigurable de 3 dígitos",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Cuerpo compacto de aleación de zinc resistente a impactos y golpes de cinta transportadora",
+        "Cable flexible de acero trenzado que pasa fácilmente por tiradores estrechos o varios compartimentos a la vez",
+        "Ruedas numéricas contrastadas de giro suave con código personalizable de 3 cifras sin llaves que perder",
+        "Compatible con inspección aduanera TSA007 en aeropuertos de EE. UU., Canadá, Europa y Asia"
+      ],
+      "pros": [
+        "El cable flexible absorbe tensiones laterales en la cinta de equipaje sin doblar ni arrancar las cremalleras",
+        "Permite unir dos o tres tiradores en mochilas multicapa donde un arco rígido no encajaría",
+        "Evita llevar llaves pequeñas encima durante escalas largas"
+      ],
+      "cons": [
+        "Un cable de 3 mm no detiene herramientas de corte intencionado; está pensado contra aperturas oportunistas",
+        "No debe utilizarse para asegurar taquillas o casilleros con contenido de valor en hostales"
+      ],
+      "analysis": "El Forge Candado TSA Cable de Acero resuelve el fallo más frecuente de los candados tradicionales rígidos en maletas blandas y mochilas de viaje: la rotura del tirador de la cremallera durante el manejo en bodega. Cuando un arco fijo metálico queda rígido entre dos carros de cremallera y la maleta sufre un golpe lateral en la cinta de distribución, la palanca acaba partiendo el ojal de aluminio del carro; el cable trenzado flexible cede y acompaña el movimiento sin dañar la maleta. Al contar con cerradura maestra homologada TSA007 y combinación reconfigurable de tres dígitos, permite que los agentes aeroportuarios abran e inspeccionen el bulto con su llave universal sin cortar el candado, convirtiéndolo en la pieza base ideal para el equipaje facturado.",
+      "queryES": "Forge Candado TSA Cable de Acero",
+      "queryUS": "Forge TSA Cable Lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-practica-numero-candados-viaje",
+      "heading": "La regla 1+1+1: cuántos candados llevar según tu itinerario",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca cuantos candados llevar viaje avion suele oscilar entre dos extremos poco prácticos: viajar sin ningún cierre confiando en la cremallera simple, o cargar cinco candados metálicos pesados que añaden peso muerto al equipaje de cabina. En la práctica, el cálculo exacto responde al número de cremalleras expuestas y al tipo de alojamiento.",
+        "La fórmula equilibrada para un viajero internacional consiste en llevar un candado TSA por cada maleta que vaya a bodega (más uno extra en el bolsillo interior por si el bolso secundario necesita facturarse en puerta por falta de espacio en cabina), un cierre compacto para la mochila diaria de cabina y un único candado sólido convencional si prevés utilizar taquillas o casilleros en hostales, gimnasios o estaciones."
+      ],
+      "bullets": [
+        "Viaje de hotel solo con equipaje de mano: 1 candado TSA ligero + 1 de repuesto en bolsillo interior.",
+        "Vuelo largo con maleta facturada y mochila: 2 candados TSA de cable flexible (uno por bulto).",
+        "Ruta mochilera en albergues o trenes nocturnos: 2 TSA de cable + 1 candado macizo no-TSA con arco de 6–8 mm para taquilla."
+      ]
+    },
+    {
+      "id": "maleta-facturada-y-norma-tsa007",
+      "heading": "Maleta facturada en bodega: por qué el cable flexible TSA007 evita destrozos",
+      "level": 2,
+      "paragraphs": [
+        "En vuelos hacia Estados Unidos, Canadá, Reino Unido, Japón o conexiones internacionales sometidas a controles aleatorios de seguridad aeroportuaria, las agencias de inspección (como la TSA) están autorizadas a abrir cualquier maleta facturada que genere dudas en el escáner. Si colocas un candado normal sin el logotipo del diamante rojo TSA007, el personal cortará directamente el arco o destruirá los carros de la cremallera para revisar el interior.",
+        "Otro detalle mecánico decisivo es elegir cable de acero trenzado frente a arco rígido de latón en maletas textiles y mochilas facturadas. Las bolsas en bodega reciben presión, apilamientos y golpes en tolvas automáticas; un cable flexible de unos 3 mm permite cierta articulación sin arrancar los ojales de la cremallera. Recuerda también que el candado de maleta previene robos oportunistas de operarios con prisa, no un ataque con alicates, por lo que dinero, pasaporte, portátil y cámaras deben viajar siempre contigo en cabina."
+      ],
+      "bullets": [
+        "Comprueba que la maleta rígida no incluya ya una cerradura TSA integrada en el lateral antes de comprar duplicados.",
+        "Si tu maleta de lona tiene bolsillo frontal para documentos, añade un segundo candado TSA fino o guárdalos dentro del compartimento principal.",
+        "No olvides que una cremallera simple puede abrirse con un bolígrafo y volver a cerrarse: las maletas con cremallera doble antirrobo ofrecen mucha mejor base."
+      ]
+    },
+    {
+      "id": "mochila-de-cabina-y-transporte-publico",
+      "heading": "Mochila de cabina y traslados urbanos: discreción frente al carterismo",
+      "level": 2,
+      "paragraphs": [
+        "El tramo más vulnerable para tu ordenador portátil, auriculares o cámara no suele ser el vuelo en sí, sino los trayectos entre aeropuerto y ciudad en metro, autobús nocturno o estaciones con aglomeraciones, así como los momentos en que la mochila queda en los portaequipajes superiores de trenes de alta velocidad.",
+        "En estos desplazamientos no necesitas un candado pesado de ferretería que cuelgue llamando la atención, sino un cierre ligero de cable flexible que enlace los dos tiradores del compartimento principal hacia la parte pegada a la espalda, o incluso hacia un anclaje con eslinga fina al reposabrazos o rejilla del vagón. Un candado de combinación de 3 dígitos resulta muy cómodo porque permite abrir y cerrar la mochila en segundos sin buscar llaves entre bolsillos."
+      ],
+      "bullets": [
+        "Un solo candado TSA de cable puede enlazar hasta tres tiradores contiguos si las cremalleras coinciden en un punto.",
+        "Evita colores neón llamativos en el candado de la mochila si prefieres no señalizar qué bolsillo guarda la tecnología.",
+        "En vuelos con mucha ocupación, tener un candado ligero a mano protege tus cosas si la aerolínea te obliga a bajar tu trolley a bodega en la puerta de embarque."
+      ],
+      "callout": {
+        "label": "Por Qué NO Usar Candados TSA en Taquillas de Hostal",
+        "text": "Las llaves maestras TSA007 (especialmente de las series antiguas) circulan en copias y archivos de impresión 3D por internet. Para equipaje en aeropuerto la norma TSA es obligatoria, pero en la taquilla o casillero de un albergue debes usar un candado convencional NO TSA con arco de acero endurecido de 6 a 8 mm."
+      }
+    },
+    {
+      "id": "taquillas-casilleros-y-consignas",
+      "heading": "Taquillas de hostales y consignas: dónde sí necesitas acero sólido",
+      "level": 2,
+      "paragraphs": [
+        "Si tu viaje incluye albergues juveniles, habitaciones compartidas o vestuarios de paso, el candado que cierra tu taquilla o casillero soporta un nivel de exposición muy distinto al de una maleta: permanece horas solo en una habitación accesible a otros huéspedes. Un candado TSA de cable de 3 mm instalado en una portacandado metálico se corta con unos alicates de electricista o cede ante una simple palanca con cuchara o destornillador.",
+        "Para ese uso concreto conviene incluir en tu neceser o bolsa un candado compacto no-TSA de aluminio Titalium, acero laminado o latón con arco de acero endurecido de al menos 6 mm (y máximo 8 mm para asegurarte de que entra en casi cualquier aldaba de taquilla estándar en Europa, América y Asia). Mejor aún si incorpora combinación de 4 dígitos o cilindro de 5 pines para resistir aperturas improvisadas."
+      ],
+      "bullets": [
+        "Diámetro universal recomendado para taquillas de viaje: entre 6 mm y 7 mm de arco.",
+        "Evita arcos de 10 mm o más para viajar: muchas aldabas de hostal tienen orificios estrechos de 7–8 mm.",
+        "Combina el candado de taquilla con una bolsita interior antirrobo si el casillero tiene holgura en las bisagras."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-aeropuerto-y-rutas",
+      "heading": "Errores habituales con candados de viaje que arruinan un vuelo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al estrenar un candado de combinación TSA ocurre en el propio mostrador de facturación: cambiar el código de fábrica (habitualmente 0-0-0) con prisas justo antes de entregar la maleta y pulsar accidentalmente el botón de reinicio o desalinear una rueda al girarla. Llegar al destino sin poder abrir tu propia maleta por un dígito desplazado es más habitual de lo que parece.",
+        "Configura y prueba tu código en casa al menos diez veces antes del viaje, guarda una nota cifrada en el móvil y nunca dejes llaves sueltas dentro de la misma maleta facturada. Por último, si el candado dispone de indicador visual de inspección (una pequeña ventana roja o collarín que salta si usaron llave maestra TSA), revísalo nada más recoger el bulto en la cinta para verificar tu contenido antes de salir de la terminal."
+      ],
+      "bullets": [
+        "Cambiar la combinación en la cola del aeropuerto sin verificar el cierre dos veces.",
+        "Colocar un candado pesado no-TSA en una maleta facturada rumbo a Estados Unidos o Reino Unido.",
+        "Llevar un candado de arco muy grueso esperando que sirva para cualquier taquilla desconocida.",
+        "Usar llaves idénticas sin diferenciar el juego de repuesto (guarda siempre la copia en otra bolsa o con tu acompañante)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra inteligente antes de hacer la maleta",
+    "paragraphs": [
+      "No compres paquetes sobredimensionados de diez candados endebles que acaban oxidándose o atascándose tras dos escalas. Un lote de 2 unidades TSA007 de cable flexible —como el Forge Candado TSA Cable de Acero— cubre sobradamente una maleta facturada y la mochila de cabina, soportando golpes de cinta transportadora sin dañar tus cremalleras.",
+      "Añade únicamente un candado independiente no-TSA de arco de 6–7 mm (Titalium o acero endurecido) si sabes que dormirás en hostales o usarás casilleros públicos en estaciones o playas. Con esas tres piezas ocupando menos de 300 gramos en total, tendrás cubiertos todos los escenarios de un viaje internacional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pasar controles de cabina con candados sueltos dentro de la mochila?",
+      "answer": "Sí. Los candados pequeños de equipaje y taquilla están permitidos en el equipaje de mano por las normativas aeroportuarias habituales; solo las cadenas muy pesadas o candados de moto de gran masa pueden ser retenidos si el agente los considera un objeto contundente."
+    },
+    {
+      "question": "¿Son más seguros los candados TSA de llave o los de combinación?",
+      "answer": "En la gama TSA ofrecen un nivel de resistencia similar porque ambos comparten la cerradura maestra TSA007. El de combinación suele ser más práctico para viajar al evitar el riesgo de extraviar llaves diminutas durante las escalas."
+    },
+    {
+      "question": "¿Cuántos dígitos debe tener un candado de combinación para viajar?",
+      "answer": "Para maletas facturadas y mochilas en tránsito, 3 dígitos (1.000 combinaciones) son suficientes como disuasión rápida; si vas a proteger una taquilla de hostal durante varias horas sin vigilancia, prioriza modelos de 4 dígitos (10.000 combinaciones) o de llave."
+    },
+    {
+      "question": "¿Qué hago si el indicador TSA muestra que abrieron mi maleta en aduanas?",
+      "answer": "Abre el equipaje en una zona tranquila antes de abandonar el aeropuerto o haz fotografías del estado interior. Habitualmente los agentes dejan una notificación impresa dentro si realizaron un registro físico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-tsa-maletas-viaje",
+    "mejores-candados-mochilas-equipaje-estuches",
+    "candado-tsa-forge-cable-acero",
+    "forge-tsa-arco-rigido-alert-analisis"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": 41,
+  "slug": "norma-une-en-12320-grados-cen-candados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-alta-seguridad-exteriores",
+  "title": "Norma UNE-EN 12320: Qué Significan los Grados CEN 1 al 6",
+  "metaDescription": "Guía práctica sobre norma une en 12320 grados cen candados: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "norma une en 12320 grados cen candados",
+  "secondaryKeywords": [
+    "norma une en 12320 grados cen candados",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit 37/55"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre norma une en 12320 grados cen candados",
+  "amazonBrandsModels": [
+    "ABUS Granit 37/55"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "5 mm (CEN 1) a 16 mm (CEN 6)",
+    "materialAlloy": "Acero cementado y carburo de boro",
+    "securityRating": "UNE-EN 12320 Grados CEN 1 al 6",
+    "weatherRating": "Corrosión EN 12320 / IP65-IP67",
+    "mechanismType": "Discos detainers y pines antitaladro"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1174,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La norma UNE-EN 12320 clasifica la resistencia física de los candados en seis grados CEN (del 1 al 6). Los grados 1 y 2 cubren taquillas o casilleros interiores; los grados 3 y 4 protegen trasteros y persianas o cortinas metálicas; y los grados 5 y 6 certifican acero cementado frente a cizalla, taladro, tracción e impactos bajo cero.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de referencia: Grados CEN 1 al 6 según UNE-EN 12320",
+    "headers": [
+      "Grado CEN",
+      "Seguridad",
+      "Arco (mm)",
+      "Material habitual",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "CEN 1",
+        "Básica",
+        "4 - 6 mm",
+        "Latón macizo o acero estándar",
+        "Equipaje y taquillas o casilleros vigilados"
+      ],
+      [
+        "CEN 2",
+        "Estándar",
+        "6 - 8 mm",
+        "Titalium o acero cementado ligero",
+        "Armarios metálicos y vestuarios interiores"
+      ],
+      [
+        "CEN 3",
+        "Media",
+        "8 - 10 mm",
+        "Acero cementado o carburo de boro",
+        "Trasteros comunitarios y cobertizos"
+      ],
+      [
+        "CEN 4",
+        "Alta",
+        "10 - 12 mm",
+        "Acero aleado endurecido antitaladro",
+        "Persianas o cortinas metálicas y furgonetas"
+      ],
+      [
+        "CEN 5",
+        "Extra alta",
+        "11 - 14 mm",
+        "Acero cementado con arco semicubierto",
+        "Naves, motos y locales expuestos"
+      ],
+      [
+        "CEN 6",
+        "Máxima",
+        "13 - 16 mm",
+        "Acero cementado macizo / pasador oculto",
+        "Contenedores e infraestructuras críticas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit 37/55",
+      "badge": "Referencia CEN 4",
+      "bestFor": "Persianas o cortinas metálicas, almacenes y cadenas cementadas",
+      "shackleSpec": "11 mm en acero aleado endurecido",
+      "securitySpec": "UNE-EN 12320 Grado CEN 4 (cilindro ABUS Plus)",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Arco de 11 mm con doble bloqueo por bolas",
+        "Recubrimiento anticorrosión Black Granit",
+        "Cilindro de discos ABUS Plus antitaladro"
+      ],
+      "pros": [
+        "Resistencia CEN 4 verificada en formato manejable",
+        "Alta fiabilidad mecánica bajo lluvia y heladas",
+        "Tarjeta de código para duplicados controlados"
+      ],
+      "cons": [
+        "Exige portacandados aptos para arco de 11 mm",
+        "Sin arco protegido salvo en variantes Shackle Guard"
+      ],
+      "analysis": "El ABUS Granit 37/55 ejemplifica un Grado CEN 4 real. Su arco de 11 mm en acero endurecido, junto al cilindro ABUS Plus y el tratamiento anticorrosión, ofrece resistencia probada para persianas metálicas, trasteros y cadenas gruesas.",
+      "queryES": "ABUS Granit 37/55 candado alta seguridad",
+      "queryUS": "ABUS Granit 37/55 padlock high security"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-une-en-12320",
+      "heading": "Qué evalúa exactamente la norma UNE-EN 12320",
+      "level": 2,
+      "paragraphs": [
+        "La norma UNE-EN 12320 es la versión española de la norma europea EN 12320 para candados mecánicos. Frente a las puntuaciones internas que cada marca imprime en el envase, los grados CEN del 1 al 6 exigen ensayos destructivos en laboratorios acreditados.",
+        "Las pruebas miden la fuerza y el tiempo que resiste el conjunto antes de fallar, además de la durabilidad cíclica de la llave y la resistencia a la corrosión en cámara de niebla salina para exteriores."
+      ],
+      "bullets": [
+        "Tracción y torsión: miden la carga axial y el par necesarios para arrancar o partir el arco.",
+        "Corte y serrado: evalúan el aguante frente a cizallas manuales de palanca larga y sierras de acero.",
+        "Impacto bajo cero: en CEN 4, 5 y 6 el candado se congela entre -20 °C y -40 °C antes de recibir golpes de maza.",
+        "Taladrado y corrosión: comprueban blindajes sobre el rotor y el comportamiento frente a oxidación."
+      ]
+    },
+    {
+      "id": "desglose-grados-cen-1-al-6",
+      "heading": "Significado práctico de los grados CEN 1 al 6",
+      "level": 2,
+      "paragraphs": [
+        "Escoger bien dentro de la escala CEN evita gastar de más en piezas pesadas que no encajan en tu cierre o quedar expuesto. Los grados CEN 1 y CEN 2 cubren taquillas o casilleros de gimnasio, armarios metálicos y cajas ligeras mediante arcos de 4 a 8 mm.",
+        "La protección patrimonial real empieza en CEN 3 para trasteros y cancelas, y sube en CEN 4 para persianas o cortinas metálicas comerciales y furgonetas. Los grados CEN 5 y CEN 6 reservan arcos de 11 a 16 mm y cuerpos blindados para naves, contenedores y motocicletas de alto valor."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Un candado CEN 6 nunca compensa un portacandados débil. Si la pletina o los eslabones tienen menos de 10 mm de acero cementado, el atacante cortará el anclaje antes de tocar el candado."
+      }
+    },
+    {
+      "id": "metalurgia-arco-y-diametros",
+      "heading": "Metalurgia del arco y límites frente a la radial o amoladora",
+      "level": 2,
+      "paragraphs": [
+        "El grado CEN combina diámetro en milímetros y metalurgia. El latón macizo resiste bien la humedad, pero cede rápido ante cizalla. Las aleaciones Titalium aligeran candados CEN 2 y 3, mientras el acero inoxidable AISI 316 prioriza el ambiente marino frente a la dureza extrema.",
+        "Desde CEN 4 hasta CEN 6 se emplea acero cementado o acero al carburo de boro, mucho más difícil de cortar con cizalla. Conviene recordar un límite real: ningún candado es indestructible frente a una radial o amoladora con disco fino, aunque un arco de 13 a 16 mm semicubierto dispara el ruido y el tiempo de corte."
+      ],
+      "bullets": [
+        "Latón macizo y Titalium (5-8 mm): óptimos para CEN 1-2 en taquillas, casilleros y uso interior.",
+        "Acero inoxidable AISI 316: ideal en costa y embarcaciones, normalmente en CEN 2-3.",
+        "Acero cementado y carburo de boro (10-16 mm): necesarios en CEN 4-6 contra cizalla pesada."
+      ]
+    },
+    {
+      "id": "otras-certificaciones-seguridad-fisica",
+      "heading": "Relación con Sold Secure, SRA, ART, IP y OSHA LOTO",
+      "level": 2,
+      "paragraphs": [
+        "En fichas técnicas suelen coexistir otros sellos útiles. Sold Secure (Bronze, Silver, Gold y Diamond), SRA en Francia y ART (1 a 5 estrellas) en Países Bajos evalúan ataques con herramientas reales sobre motos, bicis y cierres exigidos por aseguradoras.",
+        "Por su parte, IP65, IP66 o IP67 indican estanqueidad al polvo y agua, no resistencia al corte. Tampoco deben confundirse con grados antirrobo CEN normativas funcionales como OSHA LOTO (bloqueo industrial de maquinaria) o Travel Sentry TSA007 (apertura aduanera en equipaje)."
+      ]
+    },
+    {
+      "id": "errores-habituales-etiqueta-cen",
+      "heading": "Errores habituales al interpretar la certificación CEN",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es confundir el grado de resistencia a la corrosión con el grado de seguridad CEN. Un modelo puede puntuar alto frente a niebla salina y quedarse en CEN 2 frente a palanca o cizalla.",
+        "También es frecuente montar un arco largo expuesto en una persiana o cortina metálica. Dejar holgura libre permite meter una cizalla de 900 mm o un gato pequeño; siempre que sea posible, conviene elegir arcos cortos o semicubiertos."
+      ],
+      "bullets": [
+        "Mide el paso real del portacandados antes de pedir arcos de 11 mm o 14 mm.",
+        "Exige cilindro de discos o pines antitaladro desde CEN 3 en adelante.",
+        "Acompaña el candado de cadenas cementadas y tornillería oculta sin cabeza vista."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el grado CEN adecuado sin pagar de más",
+    "paragraphs": [
+      "Adapta el grado al riesgo del punto de cierre: CEN 1-2 para taquillas o casilleros vigilados, CEN 3 en trasteros comunitarios y CEN 4 o 5 en persianas o cortinas metálicas, furgonetas y almacenes aislados.",
+      "Comprueba siempre tres cotas en milímetros: grosor del arco, altura libre vertical y anchura interior. Un ajuste ceñido reduce palancas y protege tanto como subir un peldaño en la escala."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un candado sin sello UNE-EN 12320 es necesariamente de mala calidad?",
+      "answer": "No siempre. Algunas marcas certifican bajo Sold Secure Gold o SRA en lugar de CEN, aunque en modelos muy baratos la ausencia suele indicar aleaciones incapaces de superar ensayos de tracción y corte."
+    },
+    {
+      "question": "¿Qué grado CEN necesito para una persiana o cortina metálica de tienda?",
+      "answer": "El mínimo recomendable a pie de calle es CEN 4 con arco de 10 a 12 mm en acero endurecido; en calles solitarias conviene subir a CEN 5 con arco protegido o candado blindado de suelo."
+    },
+    {
+      "question": "¿Qué cambia realmente entre un grado CEN 4 y un CEN 6?",
+      "answer": "Un CEN 4 ya frena herramientas manuales pesadas con arcos de 10-12 mm. Un CEN 6 sube a 13-16 mm o pasador oculto, mayor masa de acero cementado y ensayos extremos bajo cero para contenedores y naves."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-alta-seguridad-exterior",
+    "mejores-candados-impermeables-lluvia-antioxido",
+    "abus-granit-37-55",
+    "candados-master-lock-modelos-gamas"
+  ]
+}

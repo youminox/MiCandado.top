@@ -1,0 +1,202 @@
+{
+  "id": 265,
+  "slug": "como-evitar-condensacion-interna-candado-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-alta-seguridad-exteriores",
+  "title": "Cómo Evitar la Condensación y Congelación en Candados",
+  "metaDescription": "Guía práctica sobre evitar condensacion interna candado exterior: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "evitar condensacion interna candado exterior",
+  "secondaryKeywords": [
+    "evitar condensacion interna candado exterior",
+    "guia candados",
+    "seguridad fisica",
+    "burg-wächter atlantic 217f"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre evitar condensacion interna candado exterior",
+  "amazonBrandsModels": [
+    "Burg-Wächter Atlantic 217F"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6 - 8 mm acero inoxidable",
+    "materialAlloy": "Inoxidable AISI / latón y polímero sellado",
+    "securityRating": "Uso exterior moderado (sin CEN) a CEN 4 sellado",
+    "weatherRating": "IP65 / drenaje interno y tapón guardapolvo",
+    "mechanismType": "Doble bloqueo por bolas o levas inoxidables"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "9 min de lectura",
+  "wordCount": 1750,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar la condensación interna y la congelación de un candado exterior hay que impedir la entrada de humedad líquida sin sellar el aire húmedo dentro, utilizar lubricantes sintéticos secos o de PTFE hidrófugos —nunca grasas espesas ni aceites vegetales— y elegir cuerpos con orificio de drenaje inferior, cubierta termoplástica y muelles de acero inoxidable.",
+  "comparisonTable": {
+    "caption": "Comparativa de soluciones y diseños para evitar condensación y hielo en candados de exterior",
+    "headers": [
+      "Sistema o medida preventiva",
+      "Protección frente a condensación",
+      "Comportamiento bajo heladas (< 0 °C)",
+      "Mantenimiento recomendado",
+      "Coste orientativo"
+    ],
+    "rows": [
+      [
+        "Candado con cuerpo encapsulado y tapón guardapolvo",
+        "Alta (reduce choque térmico directo)",
+        "Muy buena si drena por la base",
+        "Lubricación ligera con PTFE cada 6 meses",
+        "18 € – 45 €"
+      ],
+      [
+        "Candado marino 100 % inoxidable (ej. Burg-Wächter 217F)",
+        "Alta (no genera óxido interno por humedad)",
+        "Buena (muelles no se sueldan por corrosión)",
+        "Aclarado y gota de aceite sintético fino",
+        "18 € – 26 €"
+      ],
+      [
+        "Lubricante seco de PTFE / grafito vs. aceite multiusos",
+        "Media-alta con PTFE; baja con multiusos",
+        "PTFE fluido hasta -40 °C; multiusos espesa",
+        "Reaplicar tras lluvias intensas o heladas",
+        "6 € – 12 € (aerosol)"
+      ],
+      [
+        "Cilindro de discos sin muelles (ej. ABUS Plus / XPlus)",
+        "Muy alta (tolera humedad sin agarrotarse)",
+        "Excelente (no depende de pequeños muelles)",
+        "Limpieza ocasional del bocallave con aire",
+        "65 € – 130 €"
+      ],
+      [
+        "Capuchón protector casero o bolsa hermética cerrada",
+        "Contraproducente (atrapa vapor en el interior)",
+        "Mala (condensa al enfriarse por la noche)",
+        "Retirar y dejar ventilar el drenaje inferior",
+        "No recomendable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Burg-Wächter Atlantic 217F",
+      "badge": "Referencia Anticorrosión Exterior",
+      "bestFor": "Cancelas húmedas, embarcaderos, portones expuestos a heladas ligeras y zonas costeras",
+      "shackleSpec": "6 mm Ø (talla 40: luz 22 × 17 mm) u 8 mm Ø (talla 50: luz 28 × 19,5 mm) en acero inoxidable",
+      "securitySpec": "Resistencia náutica y exterior ligera-media (sin CEN) · Doble enganche",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Componentes internos 100 % inoxidables pensados para no griparse tras ciclos repetidos de humedad",
+        "Arco de acero inoxidable con doble bloqueo frente a tracción ligera",
+        "Orificio de evacuación inferior diseñado para expulsar el agua acumulada"
+      ],
+      "pros": [
+        "Mantiene la suavidad de giro del rotor aunque pase meses bajo lluvia o rocío matinal",
+        "Evita que los muelles internos se partan por picadura galvánica tras el invierno",
+        "Precio contenido para asegurar puntos expuestos donde un candado de hierro común se bloquea"
+      ],
+      "cons": [
+        "El acero inoxidable austenítico es más blando frente a cizallas pesadas o radial que el acero cementado",
+        "Sin certificación UNE-EN 12320 CEN para persianas comerciales o trasteros críticos"
+      ],
+      "analysis": "El Burg-Wächter Atlantic 217F demuestra por qué la selección de materiales internos importa tanto como el sellado exterior cuando se busca evitar condensacion interna candado exterior. En lugar de intentar crear una cámara estanca imposible en un mecanismo con bocallave abierto, su diseño asume que la humedad ambiental acabará entrando por diferencia de presión térmica y resuelve el problema desde dentro: emplea muelles, pines y piezas de accionamiento resistentes a la corrosión junto con vías de drenaje en la base para que el agua líquida salga por gravedad. De este modo, incluso si las gotas de rocío o el deshielo humedecen la cavidad del cilindro, no se forma óxido rojo que suelde las contrapines ni sedimentos que bloqueen la llave al llegar la madrugada fría. En cancelas secundarias, casetas de jardín, válvulas exteriores o amarres náuticos ofrece una fiabilidad operativa muy superior a la de los candados económicos de acero laminado.",
+      "queryES": "Burg-Wachter Atlantic 217F",
+      "queryUS": "Burg-Wachter Atlantic 217F padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-condensacion-interior-candado",
+      "heading": "Por qué aparece agua dentro de un candado aunque no llueva",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se sorprenden al comprobar que un candado instalado bajo un techo o dentro de un cobertizo aparece empapado por dentro o completamente congelado al amanecer. El fenómeno no se debe únicamente a la lluvia directa, sino al ciclo diario de dilatación y contracción del aire atrapado en la cámara del cilindro y los alojamientos del arco. Cuando el metal se calienta al mediodía, el aire interior se expande y parte de él escapa por la holgura del bocallave o las ranuras del grillete; al caer la noche, el metal pierde calor rápido, la presión interna baja y el candado aspira aire húmedo del exterior.",
+        "Al tocar las paredes frías de acero o latón por debajo del punto de rocío, ese vapor de agua se transforma en microgotas líquidas adheridas a los pines, los muelles de latón fosforoso y las bolas de cierre. Si la temperatura desciende por debajo de 0 °C durante la madrugada, esa película de agua invisible pasa a estado sólido y bloquea tanto las contrapines como el retroceso del arco, impidiendo que la llave entre o gire aunque el exterior parezca seco."
+      ],
+      "bullets": [
+        "El contraste térmico entre sol directo de tarde y helada nocturna multiplica la respiración húmeda del cuerpo metálico.",
+        "Las fundas plásticas totalmente cerradas alrededor del candado suelen empeorar la condensación al impedir la ventilación.",
+        "En zonas costeras, el aire aspirado contiene microcristales de sal que aceleran la corrosión galvánica entre acero y latón."
+      ]
+    },
+    {
+      "id": "errores-lubricacion-y-mitos-calor",
+      "heading": "Lubricantes que bloquean el bombín y errores al descongelar un candado",
+      "level": 2,
+      "paragraphs": [
+        "El fallo de mantenimiento más extendido consiste en aplicar grasa consistente, vaselina, aceite de cocina o aflojatodo convencional en grandes cantidades pensando que así se sella el interior contra la humedad. Con el frío, los aceites espesos incrementan su viscosidad hasta volverse pastosos y atrapan polvo fino o partículas metálicas de desgaste, formando una pasta pegajosa que impide que los muelles empujen los pines a su altura de corte.",
+        "Cuando el candado ya está helado, otro error peligroso es verter agua hirviendo directamente sobre el cilindro o forzar la llave con unos alicates. El agua caliente deshace el tapón de hielo durante treinta segundos, pero deja más agua líquida alojada en el fondo de las recámaras, provocando una congelación aún más severa horas después. Forzar la llave de latón niquelado suele acabar con la hoja partida dentro del rotor, obligando a cortar el candado con amoladora o radial."
+      ],
+      "bullets": [
+        "Evita el grafito en polvo en climas húmedos: al mezclarse con condensación forma un lodo conductor que atranca los pines.",
+        "No uses aceites vegetales ni lubricantes multiusos con base mineral pesada en exteriores invernales.",
+        "Si el bombín ya tiene hielo, aplica un descongelante específico con base alcohólica o calienta suavemente la llave antes de introducirla, nunca fuego directo sobre piezas con juntas de goma."
+      ],
+      "callout": {
+        "label": "Protocolo de Lubricación Invernal",
+        "text": "Antes de que lleguen las primeras heladas, limpia el cilindro con un limpiador de contactos o aire comprimido, deja evaporar cinco minutos y aplica una pulverización breve de lubricante seco de PTFE (teflón) o aceite sintético fino especial para cerraduras resistente a -40 °C. Desplaza la humedad sin dejar residuos pegajosos."
+      }
+    },
+    {
+      "id": "arquitectura-candado-anticongelacion",
+      "heading": "Qué diseño mecánico resiste mejor la humedad y el hielo en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del mantenimiento periódico, la arquitectura interna del candado marca la diferencia entre abrir a la primera en enero o quedarse bloqueado frente a una persiana o cortina metálica. Los cilindros tradicionales de pines con muelles helicoidales minúsculos son especialmente sensibles a la condensación porque basta una gota congelada en uno de los alojamientos inferiores para inmovilizar todo el rotor.",
+        "En cambio, los cilindros de discos giratorios (como los sistemas ABUS Plus o XPlus de gama alta) carecen de muelles individuales que empujen pitones y toleran mucho mejor la humedad y la suciedad ambiental. Para presupuestos moderados donde no se requiere un candado CEN 4 o CEN 5 de acero cementado, la mejor alternativa es buscar cuerpos con camisa protectora termoplástica, tapón guardapolvo en el bocallave, juntas tóricas en los vástagos del arco y un orificio de drenaje inferior que evacúe cualquier gota condensada."
+      ],
+      "bullets": [
+        "Orienta siempre el bocallave hacia abajo al colgar el candado para facilitar el drenaje por gravedad.",
+        "Comprueba que el arco cuente con doble bloqueo por bolas inoxidables: el cierre por pestillo simple con muelle se gripa con mucha más facilidad.",
+        "En trasteros, portones o furgonetas sometidos a salpicaduras de carretera, prioriza tapones de goma ajustados al cuerpo."
+      ]
+    },
+    {
+      "id": "rutina-preventiva-estacional",
+      "heading": "Rutina práctica de tres pasos para todo el año",
+      "level": 2,
+      "paragraphs": [
+        "Mantener un candado de exterior libre de condensación problemática requiere apenas cinco minutos al cambio de estación. En otoño y a finales de invierno conviene desmontar el candado del portacandados o aldaba, sacudirlo en posición invertida para comprobar si sale humedad acumulada y observar si la llave entra con tacto uniforme o presenta pequeños enganches en la primera inserción.",
+        "Si el candado está instalado en una valla metálica o en una caseta expuesta a viento húmedo, instalar una pequeña visera metálica o protector de chapa abierta por abajo reduce drásticamente el rocío nocturno sobre el cuerpo sin crear un efecto invernadero cerrado. De ese modo el metal acompaña los cambios térmicos de forma progresiva y el drenaje inferior cumple su función sin retener vapor."
+      ],
+      "bullets": [
+        "Paso 1: desaloja polvo y humedad residual con aire seco comprimido a través del bocallave.",
+        "Paso 2: aplica una dosis mínima de lubricante sintético con PTFE y acciona la llave diez veces para repartirlo por discos o pines.",
+        "Paso 3: seca el excedente exterior del arco y cierra el tapón guardapolvo tras comprobar que los retenes de drenaje siguen despejados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar según el nivel de riesgo y el clima de tu zona",
+    "paragraphs": [
+      "Si vives en una región costera, de montaña o con heladas frecuentes y necesitas proteger una cancela secundaria, un embarcadero o un cobertizo donde la corrosión y la condensación son el enemigo principal, un modelo con mecánica inoxidable y drenaje activo como el Burg-Wächter Atlantic 217F evita averías prematuras por un coste muy contenido.",
+      "En cambio, si aseguras una persiana comercial, un trastero urbano o una motocicleta en la calle, no sacrifiques resistencia física frente a cizallas o radiales por usar un cuerpo ligero: elige un candado de acero cementado con grado UNE-EN 12320 CEN 4 o superior equipado con cilindro de discos, cubierta exterior impermeable y mantenimiento semestral con PTFE seco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el WD-40 multiusos tradicional para evitar que se congele un candado?",
+      "answer": "Sirve como solución de emergencia para desplazar agua puntual si un candado acaba de mojarse, pero su película residual es fina y tiende a evaporarse o arrastrar suciedad con el tiempo. Para prevenir condensación y heladas de forma duradera es mucho mejor usar un lubricante específico con PTFE o aceite sintético para cerraduras."
+    },
+    {
+      "question": "¿Por qué no conviene envolver el candado en una bolsa de plástico cerrada?",
+      "answer": "Porque una bolsa cerrada atrapa la humedad del aire en su interior; con los cambios de temperatura entre el día y la noche, el vapor condensa dentro de la propia bolsa y mantiene el candado en un microclima húmedo constante que acelera la oxidación y la formación de escarcha."
+    },
+    {
+      "question": "¿Es mejor el grafito o el PTFE en candados de exterior?",
+      "answer": "El PTFE seco o los aceites sintéticos hidrófugos son muy superiores en exteriores. El grafito en polvo funciona bien en cerraduras secas de interior, pero en presencia de condensación o lluvia se apelmaza y bloquea los muelles del cilindro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-alta-seguridad-exterior",
+    "mejores-candados-impermeables-lluvia-antioxido",
+    "abus-granit-37-55",
+    "candados-master-lock-modelos-gamas"
+  ]
+}

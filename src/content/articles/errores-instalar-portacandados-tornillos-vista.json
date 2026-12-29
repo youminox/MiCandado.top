@@ -1,0 +1,189 @@
+{
+  "id": 128,
+  "slug": "errores-instalar-portacandados-tornillos-vista",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-portacandados-cadenas-mantenimiento",
+  "title": "Por Qué un Portacandados con Tornillos a la Vista No Protege",
+  "metaDescription": "Guía práctica sobre errores portacandados tornillos a la vista: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "errores portacandados tornillos a la vista",
+  "secondaryKeywords": [
+    "errores portacandados tornillos a la vista",
+    "guia candados",
+    "seguridad fisica",
+    "abus portacandados granit 130/180"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre errores portacandados tornillos a la vista",
+  "amazonBrandsModels": [
+    "ABUS Portacandados Granit 130/180"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "Argolla 12,5 mm (para candados de arco oculto)",
+    "materialAlloy": "Acero maleable / acero cementado endurecido",
+    "securityRating": "Nivel 10 ABUS / apto candados CEN 4–6",
+    "weatherRating": "Acabado anticorrosión para exterior y persianas",
+    "mechanismType": "Pernos pasantes ocultos bajo bisagra y candado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1530,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un portacandados instalado con tornillos a la vista no protege porque permite al ladrón ignorar por completo el candado y desmontar la pletina entera con un simple destornillador o llave inglesa en menos de veinte segundos. Para que una aldaba de seguridad funcione, toda la tornillería debe quedar oculta tras la chapa cerrada y fijada mediante pernos pasantes con tuerca interior.",
+  "comparisonTable": {
+    "caption": "Resistencia real según tipo de portacandados y sistema de fijación",
+    "headers": [
+      "Configuración de montaje",
+      "Acceso a cabezas de tornillo",
+      "Resistencia a palanca y cizalla",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Aldaba fina con tirafondos a la vista",
+        "Totalmente accesibles incluso cerrado",
+        "Nula (cae en 15 s con destornillador)",
+        "Solo cajas decorativas o interior sin valor"
+      ],
+      [
+        "Aldaba chapa plegada con tornillo oculto en madera",
+        "Ocultos por la pletina cerrada",
+        "Baja-media (arrancable con pata de cabra)",
+        "Taquillas, casilleros o cobertizos básicos"
+      ],
+      [
+        "Portacandados acero cementado + perno pasante",
+        "Ocultos y sin cabeza atacable fuera",
+        "Alta (requiere cortar acero grueso)",
+        "Trasteros, furgonetas y puertas exteriores"
+      ],
+      [
+        "Cazoleta blindada + candado acorazado (ej. Granit 130/180)",
+        "Ocultos bajo chapa y carcasa protectora",
+        "Muy alta (protege también el arco del candado)",
+        "Persianas/cortinas metálicas, naves y puertas de alto riesgo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Portacandados Granit 130/180",
+      "badge": "Blindaje integral para candados Granit",
+      "bestFor": "Proteger trasteros, puertas de almacén, furgonetas y persianas metálicas eliminando puntos débiles de fijación",
+      "shackleSpec": "Argolla maciza endurecida con paso de 12,5 mm protegida por cazoleta",
+      "securitySpec": "Nivel de seguridad 10 ABUS / diseñado para candados serie Granit 37",
+      "priceRange": "55 € – 80 €",
+      "keySpecs": [
+        "Construcción en fundición maleable y pletinas de acero endurecido anticorrosión",
+        "Tornillería completamente inaccesible cuando el portacandados permanece cerrado",
+        "Cazoleta protectora que blinda el arco del candado frente a cizallas y palancas",
+        "Incluye pernos de montaje y placa trasera de refuerzo para fijación pasante"
+      ],
+      "pros": [
+        "Anula de raíz los dos ataques más rápidos: desatornillado exterior y corte del arco con cizalla",
+        "Pensado para emparejarse con candados de alta gama como ABUS Granit 37/55 o 37RK/70",
+        "Excelente resistencia en exteriores gracias al tratamiento superficial contra intemperie"
+      ],
+      "cons": [
+        "Su tamaño (180 mm) exige una hoja de puerta plana con anchura suficiente para asentar bien",
+        "Requiere perforar la puerta de lado a lado para instalar los pernos pasantes con seguridad"
+      ],
+      "analysis": "El ABUS Portacandados Granit 130/180 corrige todos los errores portacandados tornillos a la vista habituales en instalaciones domésticas. Al cerrar su pletina articulada, las placas de montaje quedan totalmente cubiertas, mientras la carcasa lateral rodea el candado para impedir el acceso con cizallas al arco. Combinado con sus pernos pasantes con contraplaca interior, la puerta no cede ni ante ataques con destornillador ni frente a tirones directos con barra de uña.",
+      "queryES": "ABUS portacandados Granit 130/180",
+      "queryUS": "ABUS Granit 130/180 hasp staple"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-paradoja-del-candado-blindado-sobre-aldaba-debil",
+      "heading": "La paradoja del candado de 100 euros sobre un portacandados de 4 euros",
+      "level": 2,
+      "paragraphs": [
+        "Es una de las escenas más repetidas en trasteros comunitarios, casetas de jardín y puertas de furgonetas: el propietario invierte en un candado acorazado certificado CEN grado 4 o 5 con cilindro de discos antibumping y arco de carburo de boro, pero lo cuelga de una aldaba barata de ferretería fijada con cuatro tornillos de estrella expuestos.",
+        "La seguridad física obedece siempre al principio de la cadena: el conjunto resiste exactamente lo que resiste su eslabón más débil. Un ladrón que se encuentra un portacandados con cabezas Phillips o hexagonales a la vista ni se molesta en tocar el candado. Con un atornillador a batería o una llave fija desenrosca los tornillos exteriores en diez segundos, abre la puerta limpiamente y se lleva el candado intacto de recuerdo."
+      ],
+      "bullets": [
+        "Ataque silencioso y sin chispas: desmontar tornillos expuestos no hace ruido ni alerta a vecinos en garajes o rellanos.",
+        "Pasadores de bisagra desprotegidos: en aldabas simples, el eje de la bisagra lateral suele sobresalir y basta golpearlo con un botador para soltar la hoja.",
+        "Chapa doblada sin templar: incluso sin quitar los tornillos, una pletina delgada de acero dulce se parte retorciéndola con una llave grifa."
+      ]
+    },
+    {
+      "id": "como-funcionan-tornillos-ocultos-y-pernos-pasantes",
+      "heading": "Tornillos ocultos y pernos pasantes: cómo blindar la fijación",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores portacandados tornillos a la vista debes exigir dos características de diseño simultáneas: ocultamiento mecánico y fijación pasante. En un portacandados profesional, las perforaciones de montaje quedan en la cara interior de la hoja articulada; cuando abates la pletina sobre la argolla para pasar el candado, el propio cuerpo de acero tapa por completo todos los tornillos.",
+        "Sin embargo, ocultar la cabeza del tornillo no basta si solo utilizas tirafondos cortos roscados sobre madera o chapa fina. Si alguien mete una pata de cabra entre la puerta y el marco, unos tornillos cortos de 25 mm arrancarán las astillas de madera o rasgarán la chapa metálica sin demasiado esfuerzo. La instalación correcta emplea pernos de carruaje (cuello cuadrado redondeado sin ranura exterior) que atraviesan toda la puerta hasta una contraplaca de acero y tuercas autoblocantes por la cara interior."
+      ],
+      "bullets": [
+        "Perno de carruaje (cabeza bombeada lisa): aunque lograran acceder bajo la chapa, no ofrece muesca alguna donde encajar llaves ni destornilladores.",
+        "Contraplaca metálica trasera: reparte la fuerza de tracción sobre una superficie amplia e impide que la tuerca atraviese la madera o PVC.",
+        "Tuercas autoblocantes o remachado de rosca: tras apretar en el interior, un toque con martillo o fijador impide vibraciones y aflojamientos."
+      ],
+      "callout": {
+        "label": "Regla para Persianas y Cortinas Metálicas",
+        "text": "En cierres enrollables de locales comerciales, jamás atornilles el portacandados únicamente a la primera lama fina de aluminio o chapa galvanizada. Ancla la base inferior al hormigón del suelo con taco expansivo o soldadura continua sobre pletina gruesa y usa un modelo con cazoleta anticizalla."
+      }
+    },
+    {
+      "id": "proteccion-de-la-argolla-y-del-arco-del-candado",
+      "heading": "Más allá de los tornillos: blindaje anticizalla de la argolla y el arco",
+      "level": 2,
+      "paragraphs": [
+        "Una vez solucionada la fijación a la puerta, el siguiente punto crítico es el espacio vacío que queda entre la argolla y el cuerpo del candado. Si instalas una aldaba plana convencional con un candado de arco largo expuesto, cualquier cizalla de brazo medio encontrará ángulo perfecto para morder el arco.",
+        "Los portacandados de gama alta, como el ABUS Portacandados Granit 130/180, incorporan orejetas o una cazoleta envolvente de acero cementado a ambos lados de la argolla. Esa geometría encaja el cuerpo del candado dentro de la carcasa protectora y oculta prácticamente todo el arco, dejando sin espacio útil tanto a las mandíbulas de la cizalla como a las puntas de una palanca."
+      ],
+      "bullets": [
+        "Ajuste exacto de diámetro: si la argolla tiene un ojo de 12,5 mm, utiliza un candado con grillete de 11–12 mm para minimizar holguras de palanca.",
+        "Acero cementado frente a acero inoxidable: en exteriores marinos con mucha salinidad, busca versiones protegidas frente a corrosión pero manteniendo núcleo endurecido.",
+        "Alineación de puerta y marco: un portacandados mal nivelado fuerza el arco del candado al cerrar y provoca atascos prematuros del bombín."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-instalar-en-trasteros-y-furgonetas",
+      "heading": "Errores de montaje que arruinan un buen portacandados en obra real",
+      "level": 2,
+      "paragraphs": [
+        "Al montar un cierre en puertas de trastero huecas, armarios metálicos o puertas traseras de furgonetas de reparto, los errores de carpintería suelen comprometer la resistencia del acero. El fallo más común en puertas metálicas rellenas de espuma o cartón alveolar es apretar los pernos pasantes sin insertar casquillos separadores ni contraplaca: la chapa se hunde, los tornillos ceden y el portacandados queda bailando.",
+        "También conviene vigilar la altura de montaje y el sentido de apertura. Colocar el portacandados a una altura incómoda o con el eje de giro invertido puede impedir abrir la puerta por completo o dejar el candado colgando boca arriba recogiendo lluvia directa sobre el cilindro."
+      ],
+      "bullets": [
+        "Olvidar la placa de reparto interior en puertas huecas o de chapa fina de furgoneta.",
+        "Soldar acero cementado sin control térmico: el calor excesivo de la soldadura destempla el tratamiento superficial del portacandados.",
+        "Usar tacos de plástico en pared para la hembrilla fija: en mampostería o ladrillo, exige siempre taco químico o anclaje metálico sobre hormigón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de compra e instalación sin fisuras",
+    "paragraphs": [
+      "Elige siempre un portacandados fabricado en acero cementado o fundición maleable de alta resistencia con tornillos 100% ocultos en posición cerrada, bisagra protegida y defensa lateral para el arco del candado.",
+      "Verifica el grosor máximo de argolla antes de comprar tu candado: un conjunto equilibrado como el ABUS Portacandados Granit 130/180 emparejado con un candado de arco corto u oculto de 12 mm garantiza protección real en trasteros, persianas comerciales y vehículos industriales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede proteger una puerta metálica fina si no puedo atravesarla con pernos?",
+      "answer": "Si no puedes usar pernos pasantes con acceso interior (por ejemplo en algunos portones cerrados o perfiles tubulares), la única alternativa segura es emplear remaches roscados de acero estructural de alto par o soldadura profesional sobre una pletina base gruesa, siempre bajo la pletina oculta del portacandados."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una aldaba normal y un portacandados anticizalla?",
+      "answer": "Una aldaba normal deja el arco del candado totalmente expuesto al aire para que entre una cizalla o barra de palanca. Un portacandados anticizalla incorpora orejetas o cazoleta de acero endurecido que cubren el arco por completo cuando el candado está cerrado."
+    },
+    {
+      "question": "¿Qué tipo de candado encaja mejor en un portacandados de cazoleta?",
+      "answer": "Los candados de arco corto o acorazados de perfil rectangular (como la serie ABUS Granit 37/55 o modelos de bloqueo recto tipo monobloque) son los ideales, ya que quedan encastrados dentro de las defensas laterales sin dejar ángulo de ataque."
+    },
+    {
+      "question": "¿Puedo instalar un portacandados con tornillos ocultos en una puerta de madera de trastero?",
+      "answer": "Sí, pero debes asegurarte de usar pernos pasantes con arandela ancha o contraplaca metálica por la cara interior de la puerta. Si atornillas solo con tirafondos cortos a la madera, una palanca arrancará la pieza entera."
+    }
+  ]
+}

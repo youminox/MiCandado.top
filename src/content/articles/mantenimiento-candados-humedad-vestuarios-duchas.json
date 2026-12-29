@@ -1,0 +1,198 @@
+{
+  "id": 203,
+  "slug": "mantenimiento-candados-humedad-vestuarios-duchas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Cómo Evitar que el Vapor de las Duchas Oxide tu Candado",
+  "metaDescription": "Guía práctica sobre mantenimiento candados humedad vestuarios: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "mantenimiento candados humedad vestuarios",
+  "secondaryKeywords": [
+    "mantenimiento candados humedad vestuarios",
+    "guia candados",
+    "seguridad fisica",
+    "abus 145/40"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre mantenimiento candados humedad vestuarios",
+  "amazonBrandsModels": [
+    "ABUS 145/40"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6 mm",
+    "materialAlloy": "Aluminio anodizado / Inoxidable",
+    "securityRating": "Uso interior taquilla (CEN 2)",
+    "weatherRating": "Anticorrosión / Vapor húmedo",
+    "mechanismType": "Combinación 4 diales o llave"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1473,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vapor cálido de vestuarios y piscinas condensa agua con cloro dentro de los diales y los muelles internos, atascando el candado en pocas semanas. Para evitarlo, usa cuerpos de aluminio anodizado, latón macizo o acero inoxidable AISI 316, seca el arco al salir, evita grasas espesas y aplica lubricante seco de PTFE o silicona cada dos meses.",
+  "comparisonTable": {
+    "caption": "Resistencia de materiales y lubricantes frente al vapor y cloro de vestuarios",
+    "headers": [
+      "Componente / Material",
+      "Comportamiento en vapor y cloro",
+      "Riesgo principal",
+      "Mantenimiento recomendado"
+    ],
+    "rows": [
+      [
+        "Aluminio anodizado (ej. Titalium)",
+        "Excelente en cuerpo; muy ligero",
+        "El arco y muelle de acero sí oxidan",
+        "Secado rápido y PTFE cada 2 meses"
+      ],
+      [
+        "Acero inoxidable AISI 316",
+        "Máxima inmunidad a cloro y humedad",
+        "Peso algo mayor y precio más alto",
+        "Enjuague ocasional y silicona en eje"
+      ],
+      [
+        "Latón macizo con arco cromado",
+        "Bueno en vapor dulce; se mancha con cloro",
+        "Pérdida de tensión en muelles de acero",
+        "Aceite sintético ligero 1 vez al trimestre"
+      ],
+      [
+        "Acero laminado zincado barato",
+        "Malo; ampollas y óxido rojo rápido",
+        "Diales o bocallave bloqueados en meses",
+        "Sustituir en cuanto aparezca herrumbre"
+      ],
+      [
+        "Lubricante PTFE seco / Grafito",
+        "PTFE repele agua; grafito forma pasta",
+        "El grafito se apelmaza con humedad",
+        "Usar solo PTFE o spray de silicona"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS 145/40",
+      "badge": "Aluminio Ligero Gimnasio",
+      "bestFor": "Taquillas y casilleros de gimnasio, piscina cubierta y spa",
+      "shackleSpec": "Arco de acero 6 mm (cuerpo 40 mm aluminio)",
+      "securitySpec": "Combinación reprogramable de 4 dígitos (10.000 claves)",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Cuerpo de aluminio anodizado resistente a la corrosión ambiental",
+        "Mecanismo con resorte interno de apertura automática tras alinear código",
+        "Peso ultracompacto cercano a 110 g para bolsa deportiva",
+        "Disponible en varios colores para identificar tu casillero rápido"
+      ],
+      "pros": [
+        "La carcasa de aluminio no desarrolla óxido rojo por el vapor",
+        "Diales suaves que giran con precisión sin llevar llaves encima",
+        "Ideal para pasadores estándar de taquilla o casillero de 6–7 mm"
+      ],
+      "cons": [
+        "El arco de acero requiere secado y gota de PTFE en zonas con cloro",
+        "Seguridad media (no apto para exterior contra cizalla o radial)"
+      ],
+      "analysis": "El ABUS 145/40 resuelve la primera causa de fallo en vestuarios al sustituir la chapa de acero laminado por un cuerpo de aluminio anodizado. Aunque su arco de acero de 6 mm y la lengüeta con muelle son suficientes para un casillero interior, un minuto de cuidado bimestral con lubricante seco impide que la condensación agarrote las ruedas numéricas.",
+      "queryES": "ABUS 145/40 candado combinacion taquilla",
+      "queryUS": "ABUS 145/40 combination padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-vapor-ataca-mas-que-la-lluvia",
+      "heading": "Por qué el vapor de las duchas destruye antes que la lluvia fría",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas se sorprenden al ver bloqueado un candado que nunca sale a la calle, mientras buscan soluciones de mantenimiento candados humedad vestuarios tras tener que pedirle a recepción una cizalla o amoladora para abrir su propia taquilla. El motivo es físico: el aire caliente saturado de humedad de las duchas penetra por microhuecos que el agua líquida ni siquiera atravesaría.",
+        "Cuando ese vapor cálido entra en contacto con el metal frío del cuerpo o del pasador del casillero, condensa gotitas microscópicas justo encima de los muelles internos, los pines de latón o los ejes donde giran las ruedas de combinación. En piscinas climatizadas y spas, el problema se agrava por las cloraminas volátiles del ambiente, que aceleran la corrosión galvánica entre el acero del muelle y el aluminio o latón del cuerpo."
+      ],
+      "bullets": [
+        "Condensación capilar: la humedad queda atrapada entre los discos numéricos sin ventilación para evaporarse.",
+        "Sales y sudor: tocar los diales con las manos húmedas deposita sales minerales que gripan las tolerancias finas.",
+        "Muelles fatigados: los pequeños resortes de acero pierden elasticidad al picarse y dejan la lengüeta trabada."
+      ]
+    },
+    {
+      "id": "rutina-preventiva-paso-a-paso",
+      "heading": "Protocolo de mantenimiento en 3 minutos cada dos meses",
+      "level": 2,
+      "paragraphs": [
+        "Alargar la vida útil de un candado de taquilla o casillero no requiere desmontarlo ni usar productos industriales complejos. Basta con evitar que la película de agua permanezca estancada dentro del mecanismo y renovar periódicamente una barrera hidrofóbica fina que no atraiga pelusa de la mochila.",
+        "La regla de oro tras entrenar es sacar el candado de la bolsa húmeda junto a la toalla: dejarlo dentro de un bolsillo cerrado con ropa mojada mantiene el 100 % de humedad relativa durante horas y multiplica la oxidación del arco."
+      ],
+      "bullets": [
+        "1. Limpieza en seco: pasa un paño de microfibra por el arco y las rendijas entre diales nada más salir de la ducha.",
+        "2. Aireación fuera de la bolsa: deja el candado sobre una superficie seca en casa si ha estado en zona de piscina.",
+        "3. Aplicación de PTFE seco o silicona: introduce una pulsación breve con cánula por el hueco del talón del arco y en las juntas de las ruedas.",
+        "4. Ciclos de giro: gira todos los diales (del 0 al 9) y abre y cierra el arco diez veces para repartir la película protectora.",
+        "5. Retirada de exceso: limpia cualquier resto exterior para evitar manchas en la ropa o en la mochila deportiva."
+      ],
+      "callout": {
+        "label": "Error Crítico",
+        "text": "Nunca apliques polvo de grafito ni aceites de cocina en candados sometidos a vapor. El grafito mezclado con condensación crea una pasta negra conductora que bloquea los diales, y los aceites vegetales se enrancian formando goma pegajosa."
+      }
+    },
+    {
+      "id": "que-lubricante-usar-y-cual-evitar",
+      "heading": "Lubricante seco de PTFE vs. aceites multiusos, grasas y grafito",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido ante un candado duro es vaciar medio bote de aflojatodo multiusos convencional sobre la cerradura o los números. Aunque los disolventes iniciales sueltan el óxido superficial durante unos días, suelen arrastrar el lubricante de fábrica y dejan un residuo aceitoso que atrapa polvo textil de la mochila y calcificaciones del agua.",
+        "Para ambientes de vestuario funcionan mejor los lubricantes secos con politetrafluoroetileno (PTFE) o los sprays específicos de cerrajería a base de silicona ligera. Secan en segundos dejando una capa microscópica antiadherente que repele el vapor sin ensuciar las manos al marcar la combinación. Si ya notas óxido incipiente en un candado de llave, un limpiador desplazador de humedad seguido de PTFE suele rescatar el cilindro antes de que parta la llave dentro."
+      ]
+    },
+    {
+      "id": "materiales-recomendados-taquillas-vs-exterior",
+      "heading": "Cómo elegir candado si entrenas en piscina climatizada o spa",
+      "level": 2,
+      "paragraphs": [
+        "Si solo usas vestuarios secos con ventilación normal, un candado de aluminio anodizado como el ABUS 145/40 o la gama Titalium, o modelos compactos de latón, duran años con un cuidado mínimo. En cambio, en vestuarios con acceso directo a piscina cubierta, sauna o baño turco, los modelos de acero laminado económico acaban agarrotados en menos de una temporada.",
+        "Para esos entornos húmedos extremos conviene priorizar cuerpos no ferrosos y arcos de acero inoxidable AISI 316 o aleaciones con sellado real. Recuerda además la diferencia de uso: en taquillas y casilleros interiores bastan arcos de 6 mm y muelles rápidos (como ocurre también en candados TSA007 de equipaje o dispositivos de consignación OSHA LOTO), pero nunca traslades un candado de aluminio ligero a una verja exterior donde puedan atacarlo con cizalla o radial."
+      ],
+      "bullets": [
+        "Evita candados con cuerpo de chapa remachada sin recubrimiento cerca de piscinas con cloro.",
+        "Comprueba que el grosor del arco (habitualmente 6 mm) entre holgado en el ojo de la puerta del casillero sin forzar el muelle.",
+        "Si usas candado de llave, opta por llaves de latón niquelado o alpaca y protégelas de doblarse dentro de la bolsa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un candado para el gimnasio o la piscina",
+    "paragraphs": [
+      "Elige primero el diámetro compatible con tu centro deportivo: la mayoría de taquillas europeas y casilleros de Latinoamérica aceptan arcos de 5 a 7 mm; un arco de 8 o 10 mm suele quedar fuera por grosor. Prioriza cuerpos de aluminio anodizado, latón macizo o acero inoxidable y combina esa elección con un mantenimiento bimestral en seco con spray PTFE.",
+      "Si entrenas cada día junto a duchas abiertas sin extracción de aire, ten siempre un segundo candado de repuesto en casa y sustituye el habitual al primer síntoma de dureza en los diales antes de quedar atrapado tras entrenar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el WD-40 tradicional para desatascar un candado de gimnasio?",
+      "answer": "Puede servir de rescate puntual para desplazar agua y soltar óxido ligero, pero no es un lubricante de largo plazo para diales de taquilla. Tras desbloquearlo y secarlo, aplica un spray seco de PTFE o silicona específica de cerrajería."
+    },
+    {
+      "question": "¿Por qué no debo dejar el candado dentro de la bolsa de deporte húmeda?",
+      "answer": "La bolsa cerrada junto a la toalla o bañador mojado actúa como una cámara de condensación continua. Sacar el candado y dejarlo airear fuera tras llegar a casa reduce drásticamente la corrosión de muelles y ejes."
+    },
+    {
+      "question": "¿Es mejor combinación o llave para zonas con mucha humedad?",
+      "answer": "Ambos funcionan bien si tienen cuerpo anticorrosión, aunque los de llave con pocos componentes móviles suelen tolerar algo mejor la suciedad si llevan tapa en la bocallave. Los de combinación ahorran llevar llave en la ducha, pero requieren PTFE ocasional entre los diales para no endurecerse."
+    },
+    {
+      "question": "¿Cómo abro un candado de combinación ligeramente agarrotado por el vapor?",
+      "answer": "Aplica una ráfaga pequeña de spray desplazador de humedad entre las ruedas numéricas y en la entrada del arco, espera 5 minutos y mueve cada rueda arriba y abajo suavemente antes de alinear el código y presionar ligeramente el arco hacia adentro para liberar la tensión del muelle."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

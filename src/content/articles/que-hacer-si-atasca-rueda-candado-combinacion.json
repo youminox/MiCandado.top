@@ -1,0 +1,200 @@
+{
+  "id": 155,
+  "slug": "que-hacer-si-atasca-rueda-candado-combinacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Por Qué se Atascan las Ruedas de un Candado de Combinación",
+  "metaDescription": "Guía práctica sobre rueda candado combinacion atascada solucion: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "rueda candado combinacion atascada solucion",
+  "secondaryKeywords": [
+    "rueda candado combinacion atascada solucion",
+    "guia candados",
+    "seguridad fisica",
+    "abus 158/50"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre rueda candado combinacion atascada solucion",
+  "amazonBrandsModels": [
+    "ABUS 158/50"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6 - 8 mm según uso",
+    "materialAlloy": "Fundición de zinc / Latón / Aluminio",
+    "securityRating": "ABUS Nivel 4 - 5 (doble enganche)",
+    "weatherRating": "Interior y exterior cubierto",
+    "mechanismType": "4 ruedas mecánicas reprogramables con muesca interna"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando buscas rueda candado combinacion atascada solucion, el bloqueo casi siempre nace por suciedad mineral entre los diales, grasa reseca, tensión en el arco o una rueda desalineada durante el cambio de clave. Alivia la presión tirando o empujando suavemente el grillete, limpia con aire y lubricante seco PTFE y jamás fuerces las ruedas con alicates.",
+  "comparisonTable": {
+    "caption": "Diagnóstico técnico de atascos en candados de combinación y solución correcta",
+    "headers": [
+      "Síntoma observado",
+      "Causa mecánica probable",
+      "Solución segura recomendada",
+      "Qué NO hacer nunca",
+      "Nivel de éxito"
+    ],
+    "rows": [
+      [
+        "Una rueda no gira o va muy dura",
+        "Polvo, arena, salitre o grasa pegajosa en el eje",
+        "Limpiador de contactos + spray seco PTFE",
+        "Echar aceite de cocina o forzar con tenazas",
+        "Muy alto"
+      ],
+      [
+        "Las ruedas giran pero el arco no abre",
+        "Desalineación +/- 1 dígito al reprogramar",
+        "Probar variaciones de 1 número en cada rueda",
+        "Golpear el cuerpo contra el suelo",
+        "Alto"
+      ],
+      [
+        "La rueda queda trabada con el arco abierto",
+        "Arco girado accidentalmente a posición de reset (90°)",
+        "Devolver el arco a la muesca exacta y probar clave",
+        "Cerrar a golpes el grillete desalineado",
+        "Muy alto"
+      ],
+      [
+        "Rueda gira loca sin clics definidos",
+        "Muelle de retención roto o leva interna partida",
+        "Sustituir candado (corte controlado si está cerrado)",
+        "Seguir confiándole una taquilla o trastero",
+        "Requiere reemplazo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS 158/50",
+      "badge": "Mecánica de Alta Precisión",
+      "bestFor": "Casilleros amplios, cobertizos cubiertos, armarios técnicos y trasteros compartidos",
+      "shackleSpec": "8 mm Ø acero cementado · luz 25 × 26 mm",
+      "securitySpec": "ABUS Nivel 5 · Doble bloqueo bilateral",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Cuerpo sólido de fundición de zinc de 50 mm con ruedas dentadas de clics nítidos",
+        "Arco de acero endurecido de 8 mm con doble enganche frente a tirones",
+        "Código de 4 dígitos reprogramable (10.000 combinaciones) mediante giro de 90° en abierto"
+      ],
+      "pros": [
+        "Tolerancias de mecanizado finas que reducen holguras y bloqueos prematuros de los diales",
+        "Clics marcados que evitan saltos involuntarios de número al manipularlo con guantes",
+        "Arco de 8 mm mucho más robusto que los modelos ligeros de gimnasio de 3 o 4 dígitos"
+      ],
+      "cons": [
+        "Las ranuras de los diales no son herméticas frente a lluvia directa o barro abundante",
+        "El vástago de 8 mm no cabe en taquillas metálicas pequeñas de ojal estrecho"
+      ],
+      "analysis": "Gran parte de los atascos crónicos en candados numéricos se producen en modelos de bajo coste donde las ruedas de plástico o zamak pobre bailan sobre un eje impreciso y acumulan viruta interna. El ABUS 158/50 evita ese problema con un cuerpo macizo de fundición de zinc de 50 mm y ruedas con retención por resorte de tacto seco y definido. Cada dígito encaja en su posición con un clic limpio, lo que además de mejorar la comodidad diaria dificulta la decodificación por tacto al eliminar puntos muertos. Su cambio de código mediante giro de 90 grados del grillete en posición abierta evita botones laterales diminutos que suelen trabarse con el tiempo, siempre que se devuelva el arco a su tope antes de mover las ruedas. Acompañado por un grillete de acero cementado de 8 mm y doble enganche bilateral, es el salto lógico cuando buscas olvidar llaves y diales atascados en puertas de servicio o casilleros amplios bajo techo.",
+      "queryES": "ABUS 158 50 combinacion",
+      "queryUS": "ABUS 158 50 combination padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-por-dentro-candado-combinacion",
+      "heading": "Cómo funciona por dentro un candado de combinación y dónde se traba",
+      "level": 2,
+      "paragraphs": [
+        "Para aplicar con éxito una rueda candado combinacion atascada solucion conviene visualizar qué ocurre bajo la carcasa. En un candado de 3 o 4 ruedas alineadas en línea recta, cada dial exterior arrastra un anillo interior ranurado (el gate o muesca de liberación) alrededor de un eje central conectado al pie del arco.",
+        "Cuando todas las ruedas coinciden con la combinación correcta, sus muescas forman un canal continuo que permite al eje desplazarse lateralmente y liberar el pestillo del arco. Si entre dos anillos entra arena, humedad con cal o viruta metálica, o si el usuario tira con fuerza del grillete mientras intenta girar un dial, el eje muerde el borde de la muesca y bloquea la rotación de esa rueda."
+      ],
+      "bullets": [
+        "Muesca verdadera: ranura profunda alineada con la combinación programada.",
+        "Muescas falsas: rebajes superficiales en modelos de calidad media para frenar intentos de apertura al tacto.",
+        "Casquillo de embrague: pieza móvil que desconecta el dial exterior del anillo interno cuando se gira el arco para cambiar el código."
+      ]
+    },
+    {
+      "id": "causas-principales-rueda-atascada",
+      "heading": "Las 4 causas reales de que una rueda se quede bloqueada",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno en candados instalados en exteriores, bicicletas o cobertizos es la corrosión combinada con suciedad en suspensión. A diferencia de un cilindro de llave protegido por una tapeta frontal, las ruedas de combinación dejan rendijas abiertas directamente hacia el eje central; el agua de lluvia, el salitre o el polvo fino entran ahí, oxidan el muelle del pasador y forman una pasta abrasiva.",
+        "La segunda causa más habitual es el 'accidente de reprogramación'. Muchos candados permiten cambiar la clave girando el arco 90 grados o pulsando un pin lateral cuando están abiertos. Si el usuario roza ligeramente una rueda con el pulgar justo en ese instante antes de devolver el arco a su sitio, la clave real queda desplazada un dígito respecto al número memorizado y el candado parece atascado."
+      ],
+      "bullets": [
+        "Tensión manual sobre el arco: tirar de la U mientras giras los números clava el eje contra los discos.",
+        "Lubricantes inadecuados: aceites vegetales, vaselinas o residuos pegajosos atrapan pelusa de bolsillos y taquillas.",
+        "Desgaste de ruedas plásticas: en candados baratos, los dientes internos se redondean y dejan de arrastrar el anillo."
+      ],
+      "callout": {
+        "label": "Truco Antes de Cortar",
+        "text": "Si el candado dejó de abrir justo después de cambiar la clave o cerrarlo rápido, prueba sistemáticamente a girar una sola rueda un dígito arriba o abajo manteniendo las demás fijas; más de la mitad de bloqueos repentinos se resuelven así en dos minutos."
+      }
+    },
+    {
+      "id": "paso-a-paso-desatascar-rueda-sin-romper",
+      "heading": "Protocolo paso a paso para desatascar el dial sin dañar el mecanismo",
+      "level": 2,
+      "paragraphs": [
+        "Ante una rueda dura o completamente bloqueada, lo primero es eliminar toda tensión mecánica. Presiona el arco hacia adentro del cuerpo (en dirección de cierre, nunca tirando hacia fuera) y muévelo lateralmente con suavidad para liberar la presión de las muescas sobre los pasadores internos.",
+        "Si el dial sigue agarrotado por suciedad u óxido, aplica aire comprimido por las rendijas laterales y rocía un limpiador dieléctrico o spray desplazador de humedad sin residuos espesos para disolver la costra mineral. Deja actuar cinco minutos, mueve cada rueda milímetro a milímetro adelante y atrás hasta que suelte, y termina con una aplicación mínima de lubricante seco de PTFE (teflón) para que vuelva a deslizar sin atraer polvo."
+      ],
+      "bullets": [
+        "Paso 1: empuja el arco hacia el fondo del cuerpo mientras tanteas la rueda trabada.",
+        "Paso 2: limpia las ranuras con limpiador de contactos o alcohol isopropílico y aire a presión.",
+        "Paso 3: lubrica con spray seco PTFE o aceite específico para cilindros (como ABUS PS88), nunca con grasa densa.",
+        "Paso 4: cuando logres abrir, verifica si el arco está girado en posición de cambio de código antes de cerrarlo."
+      ]
+    },
+    {
+      "id": "cuando-sustituir-candado-y-como-evitar-futuros-atascos",
+      "heading": "Cuándo conviene jubilar el candado y cómo evitar que vuelva a ocurrir",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una rueda gira completamente loca sin resistencia ni clics, o cuando después de limpiar y lubricar necesitas hacer palanca para alinear los números, el mecanismo interno ha sufrido fractura de un muelle o desgaste irreversible en los engranajes de arrastre. Dejar ese candado puesto en una taquilla o trastero es arriesgarse a quedar fuera en el peor momento.",
+        "Para usos cotidianos en exterior moderado o cuartos húmedos, elige modelos de cuerpo metálico macizo (latón o fundición de zinc) con clics firmes y funda protectora opcional sobre los diales, o bien opta por candados de llave con cilindro sellado si el cierre va a soportar lluvia directa y polvo constante."
+      ],
+      "bullets": [
+        "En gimnasio y piscina, sacude el agua del candado tras usarlo y no lo guardes húmedo en bolsas cerradas.",
+        "Si necesitas combinación a la intemperie, busca cajas o diales con tapa guardapolvo deslizante.",
+        "Comprueba siempre dos veces tu nueva clave con el candado abierto antes de volver a pasarlo por la aldaba."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué candado de combinación elegir para no sufrir atascos prematuros",
+    "paragraphs": [
+      "Si el problema recurrente ocurre en vestuarios, mochilas o casilleros de trabajo por culpa de candados ligeros de tres dígitos con ruedas flojas, el primer paso es subir a un cuerpo metálico de 4 ruedas con tolerancias firmes. Para taquillas estrechas, formatos de aluminio anodizado de 40 mm y arco de 6 mm cumplen bien sin sobrecargar la puerta.",
+      "Para trasteros cubiertos, cobertizos o armarios metálicos amplios donde buscas durabilidad mecánica real y arcos resistentes a tirones, el ABUS 158/50 ofrece un cuerpo pesado de zinc de 50 mm, grillete cementado de 8 mm y un mecanismo de cambio de código limpio mediante giro de 90 grados que minimiza los fallos de alineación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WD-40 tradicional sirve para desatascar las ruedas de un candado?",
+      "answer": "Puede ayudar puntualmente a aflojar óxido y expulsar humedad si está bloqueado, pero al evaporarse deja una película aceitosa que con los meses atrapa polvo y pelusa. Tras limpiar el atasco, conviene repasar con lubricante seco PTFE específico para cerrajería."
+    },
+    {
+      "question": "¿Por qué el candado no cierra o no gira las ruedas tras cambiar el código?",
+      "answer": "Normalmente porque el arco o el botón de reseteo no volvió por completo a su posición inicial tras introducir la nueva combinación, o porque una de las ruedas quedó desplazada medio paso entre dos dígitos durante el proceso."
+    },
+    {
+      "question": "¿Es posible abrir un candado de combinación atascado si olvidé la clave?",
+      "answer": "En modelos económicos con holgura se puede percibir una resistencia distinta al tirar del arco mientras se giran los discos, pero en candados modernos de precisión como el ABUS 158/50 las tolerancias bloquean esa lectura y la única salida ante olvido definitivo es el corte mecánico controlado."
+    },
+    {
+      "question": "¿Qué dura más sin atascarse: un candado de llave o uno de combinación?",
+      "answer": "En ambientes con barro, cemento o lluvia continua, un buen candado de llave con tapeta guardapolvo y cilindro de discos dura mucho más sin griparse, ya que tiene menos rendijas abiertas al exterior que cuatro ruedas móviles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

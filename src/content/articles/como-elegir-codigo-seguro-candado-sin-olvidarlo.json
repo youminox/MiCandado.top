@@ -1,0 +1,203 @@
+{
+  "id": 187,
+  "slug": "como-elegir-codigo-seguro-candado-sin-olvidarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Cómo Elegir Códigos Seguros (y los 10 PINs Más Probados)",
+  "metaDescription": "Guía práctica sobre como elegir codigo seguro candado combinacion: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "como elegir codigo seguro candado combinacion",
+  "secondaryKeywords": [
+    "como elegir codigo seguro candado combinacion",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 175eurd"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como elegir codigo seguro candado combinacion",
+  "amazonBrandsModels": [
+    "Master Lock 175EURD"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6–9 mm",
+    "materialAlloy": "Latón macizo / Zamak / Acero cementado",
+    "securityRating": "UNE-EN 12320 CEN 1–3",
+    "weatherRating": "IP44–IP65 (modelos de exterior)",
+    "mechanismType": "4 ruedas numéricas reprogramables"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un candado de 4 diales ofrece 10.000 combinaciones teóricas, pero más del 25 % de los usuarios repite unos pocos PINs triviales. Para elegir un código seguro sin olvidarlo, evita fechas de nacimiento, repeticiones o secuencias, crea un número a partir de una regla mnemotécnica personal de cuatro dígitos y revuelve todas las ruedas al cerrar.",
+  "comparisonTable": {
+    "caption": "Los 10 PINs más probados por atacantes en candados de 4 dígitos y nivel de riesgo",
+    "headers": [
+      "Ranking",
+      "Código probado",
+      "Patrón habitual",
+      "Tiempo estimado de prueba manual",
+      "Riesgo"
+    ],
+    "rows": [
+      [
+        "1–3",
+        "0000 / 1234 / 1111",
+        "Código de fábrica o secuencia directa",
+        "Menos de 5 segundos",
+        "Crítico"
+      ],
+      [
+        "4–5",
+        "4321 / 2580",
+        "Secuencia inversa o columna central de teclado",
+        "Menos de 10 segundos",
+        "Crítico"
+      ],
+      [
+        "6–7",
+        "1212 / 1010",
+        "Pares alternos fáciles de recordar",
+        "10–15 segundos",
+        "Muy Alto"
+      ],
+      [
+        "8–9",
+        "7777 / 6969",
+        "Dígito repetido o número popular",
+        "15–20 segundos",
+        "Muy Alto"
+      ],
+      [
+        "10",
+        "1985–2008 (años)",
+        "Año de nacimiento o década reciente",
+        "1–2 minutos (30 intentos)",
+        "Alto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 175EURD",
+      "badge": "Estándar 4 Diales Latón",
+      "bestFor": "Taquillas, casilleros, cobertizos, verjas y cajas de herramientas",
+      "shackleSpec": "Arco de acero cementado de 8 mm",
+      "securitySpec": "Cuerpo de latón macizo de 51 mm con 10.000 combinaciones reprogramables",
+      "priceRange": "20 € – 32 €",
+      "keySpecs": [
+        "4 ruedas numéricas con 10.000 combinaciones configurables",
+        "Cuerpo de latón macizo resistente a la corrosión exterior",
+        "Arco de acero endurecido de 8 mm con 25 mm de luz vertical",
+        "Sistema de cambio de código mediante llave de ajuste lateral"
+      ],
+      "pros": [
+        "Mayor resistencia a la intemperie que los cuerpos de zamak pintado",
+        "Mecanismo mecánico fiable sin pilas ni piezas electrónicas",
+        "Permite cambiar el código en segundos al rotar usuarios o empleados"
+      ],
+      "cons": [
+        "Requiere guardar la pequeña llave de reinicio para modificar el PIN",
+        "No alcanza grado CEN 4 ni sustituye a un candado acorazado en comercios"
+      ],
+      "analysis": "El Master Lock 175EURD es un referente clásico entre los candados de combinación reprogramable para taquillas, casilleros y puertas secundarias. Su cuerpo de latón de 51 mm y arco endurecido de 8 mm aportan buena durabilidad frente a humedad moderada, aunque como en todo candado mecánico de diales conviene girar siempre las ruedas al cerrar y evitar códigos predecibles.",
+      "queryES": "Master Lock 175EURD candado combinacion",
+      "queryUS": "Master Lock 175EURD combination padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "psicologia-y-los-10-pins-mas-probados",
+      "heading": "Por qué fallan 10.000 combinaciones: los 10 PINs más probados en taquillas",
+      "level": 2,
+      "paragraphs": [
+        "En teoría, pasar de un candado de 3 ruedas (1.000 combinaciones) a uno de 4 ruedas (10.000 combinaciones) multiplica por diez el tiempo de fuerza bruta. En la práctica, los hurtos oportunistas en taquillas de gimnasio, vestuarios o casilleros escolares rara vez prueban miles de números: explotan los sesgos humanos.",
+        "Estudios sobre contraseñas de cuatro dígitos demuestran que casi el 27 % de los códigos activos coincide con apenas veinte secuencias previsibles. Quien busca un objeto rápido prueba primero el ajuste de fábrica (0000), secuencias ascendentes (1234), descendentes (4321), repeticiones (1111, 7777), columnas del teclado telefónico (2580), pares (1212, 1010, 6969) y rangos de años recientes (1980–2008)."
+      ],
+      "bullets": [
+        "Nunca dejes el código por defecto de fábrica (0000 o 000): suele ser el primer intento en cualquier vestuario.",
+        "Evita fechas visibles en tu perfil o matrícula: en entornos laborales o estudiantiles, conocer tu año o mes de nacimiento reduce la búsqueda a menos de veinte intentos.",
+        "No uses dos dígitos repetidos seguidos (como 4488 o 5500): facilitan además la lectura por tacto si un dial tiene holgura."
+      ]
+    },
+    {
+      "id": "reglas-mnemotecnicas-sin-apuntar-el-pin",
+      "heading": "Métodos seguros para crear un código memorable sin escribirlo",
+      "level": 2,
+      "paragraphs": [
+        "Al investigar como elegir codigo seguro candado combinacion, el objetivo es equilibrar entropía real —distribución uniforme entre 0000 y 9999— con facilidad de recuerdo sin tener que anotarlo en el móvil ni en una etiqueta pegada al candado.",
+        "Una técnica eficaz consiste en transformar palabras de dos sílabas o un acrónimo privado mediante la posición alfabética o el teclado telefónico T9 (por ejemplo, una palabra corta de cuatro letras convertida en dígitos), desplazando luego uno de los números según una regla fija que solo tú conozcas, como sumar 3 al último dígito. Así eliminas fechas y patrones obvios manteniendo un anclaje mental inmediato."
+      ],
+      "bullets": [
+        "Conversión T9 con desplazamiento: elige una palabra memorable de 4 letras (ej. LUNA = 5862) y altera un dígito fijo para evitar palabras obvias.",
+        "Coordenadas de un código postal antiguo o número de portal desplazado: combina cifras familiares que no aparezcan en tu documentación actual.",
+        "Cuatro dígitos distintos o al menos tres valores diferentes sin progresión aritmética (+1 o -1) ni simetrías."
+      ],
+      "callout": {
+        "label": "Hábito Imprescindible al Cerrar",
+        "text": "Muchos robos en taquillas ocurren porque el usuario solo mueve una rueda al cerrar. Si tu código es 4927 y únicamente giras el último dial al 0, cualquiera que pruebe 492X lo abrirá en diez segundos. Revuelve siempre los cuatro diales en sentidos opuestos."
+      }
+    },
+    {
+      "id": "vulnerabilidades-fisicas-decodificacion-y-cunas",
+      "heading": "Decodificación táctil, cuñas y diferencias mecánicas entre gamas",
+      "level": 2,
+      "paragraphs": [
+        "Elegir un buen código no sirve si la mecánica interna del candado delata la posición correcta. En candados económicos de cuerpo de zamak y tres o cuatro diales con tolerancias amplias, ejercer tracción constante sobre el arco permite notar una muesca falsa o un punto de menor fricción cuando la rueda correcta alinea su compuerta (gate).",
+        "Asimismo, ciertos modelos antiguos o de baja gama con leva simple admiten la inserción de una lámina metálica fina entre el dial y el cuerpo para palpar los huecos de las ruedas sin mirar, o el uso de cuñas sobre el arco si carecen de bloqueo rígido. En cambio, modelos mejor mecanizados o diseños direccionales y de ruedecillas con discos anti-tacto minimizan esas holguras."
+      ],
+      "bullets": [
+        "Desconfía de diales que bailan demasiado lateralmente: facilitan el tacto de compuertas bajo tensión.",
+        "Para equipaje aéreo usa únicamente candados con estándar TSA007, sabiendo que su función es evitar manipulaciones casuales, no robos con herramientas.",
+        "Si necesitas bloquear herramientas de valor o un cobertizo exterior, prioriza arco endurecido de al menos 8 mm o pasa directamente a un candado de llave con doble bloqueo por bolas."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-recuperacion-sin-bloqueos",
+      "heading": "Errores al cambiar el código y cómo evitar bloqueos accidentales",
+      "level": 2,
+      "paragraphs": [
+        "Más de la mitad de los candados de combinación cortados por el propio dueño no se deben a olvidos reales, sino a errores durante el procedimiento de reprogramación. En diseños donde se gira el arco 90 grados y se presiona hacia abajo para fijar el nuevo PIN, soltar ligeramente la presión antes de devolver el arco puede grabar un dígito desplazado en una posición.",
+        "Antes de cerrar la taquilla o verja con el nuevo código, prueba siempre abrir y cerrar el candado en la mano al menos tres veces seguidas manteniendo el arco libre. Y si gestionas varios candados en una empresa o familia, evita reutilizar el mismo código en el candado del garaje y en el de la taquilla pública del gimnasio."
+      ],
+      "bullets": [
+        "Prueba el nuevo PIN con el arco fuera del pasador tres veces consecutivas antes de cerrar nada.",
+        "Guarda la llave de cambio (en modelos como el Master Lock 175EURD) en casa, nunca en la misma mochila que guardas en la taquilla.",
+        "Limpia el polvo entre los diales con aire o spray seco de silicona/PTFE si se usan en exteriores polvorientos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué exigir en un candado de combinación antes de configurarlo",
+    "paragraphs": [
+      "Asegúrate de elegir un modelo con un mínimo de 4 diales (10.000 combinaciones) si va a proteger un casillero con cartera, teléfono o portátil. Los candados de 3 dígitos (1.000 combinaciones) pueden recorrerse por fuerza bruta manual en apenas quince minutos mientras nadie vigila el vestuario.",
+      "Revisa también el material del cuerpo y el arco: para interiores secos basta aluminio o zamak ligero, pero para trasteros, portones de jardín o zonas húmedas busca cuerpos de latón macizo o recubiertos resistentes a la corrosión y un arco de acero cementado de 7 a 8 mm como mínimo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda un atacante en abrir un candado de 4 dígitos por fuerza bruta?",
+      "answer": "Probar todas las 10.000 combinaciones de forma ordenada lleva entre 90 minutos y 3 horas dependiendo de la suavidad de las ruedas. Por eso los ladrones en taquillas prueban primero los 10–30 códigos más frecuentes o recurren a decodificación táctil si el candado tiene mucha holgura."
+    },
+    {
+      "question": "¿Es más seguro un candado direccional (como Master Lock Speed Dial) que uno de ruedas?",
+      "answer": "Ofrece una ventaja clara contra la decodificación táctil tradicional porque oculta las compuertas internas tras un joystick multidireccional, aunque sigue dependiendo de no usar secuencias simples como arriba-arriba-abajo-abajo y de evitar su apertura por golpeo en versiones muy básicas."
+    },
+    {
+      "question": "¿Qué hago si cambié el código del candado y ahora no abre con el nuevo ni con el viejo?",
+      "answer": "Lo más probable es que uno de los diales quedara desplazado un dígito arriba o abajo durante el giro de reprogramación. Prueba sistemáticamente sumar y restar 1 unidad a cada rueda respecto al código previsto antes de recurrir al corte del arco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

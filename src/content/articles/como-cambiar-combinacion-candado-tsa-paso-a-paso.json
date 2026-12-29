@@ -1,0 +1,191 @@
+{
+  "id": 59,
+  "slug": "como-cambiar-combinacion-candado-tsa-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-maletas-tsa-viaje",
+  "title": "Cómo Cambiar la Combinación de un Candado TSA Paso a Paso",
+  "metaDescription": "Guía práctica sobre como cambiar combinacion candado tsa: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "como cambiar combinacion candado tsa",
+  "secondaryKeywords": [
+    "como cambiar combinacion candado tsa",
+    "guia candados",
+    "seguridad fisica",
+    "forge candado tsa cable de acero"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como cambiar combinacion candado tsa",
+  "amazonBrandsModels": [
+    "Forge Candado TSA Cable de Acero"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "3–4 mm (cable trenzado / arco fino)",
+    "materialAlloy": "Aleación de zinc / Cable de acero",
+    "securityRating": "Certificación aduanera TSA007",
+    "weatherRating": "Interior / Tránsito aeroportuario",
+    "mechanismType": "3 o 4 diales reprogramables + cilindro maestro TSA"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1705,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber como cambiar combinacion candado tsa sin bloquearlo, alinea el código actual (0-0-0 de fábrica), abre el arco o extrae el cable y activa el modo de programación: presionando el botón lateral empotrado con un bolígrafo, girando el arco 90° o 180° según el modelo, o deslizando la palanca trasera. Fija los nuevos dígitos y devuelve el mecanismo a su posición inicial.",
+  "comparisonTable": {
+    "caption": "Los 3 sistemas de reseteo en candados TSA007 de maletas y mochilas",
+    "headers": [
+      "Mecanismo de programación",
+      "Cómo se identifica en el candado",
+      "Acción requerida para programar",
+      "Error más común al usarlo"
+    ],
+    "rows": [
+      [
+        "Botón empotrado (Reset Button)",
+        "Pequeño orificio lateral o inferior con muelle",
+        "Presionar con clip o punta de bolígrafo mientras cambias los dígitos",
+        "Soltar el botón antes de alinear las 3–4 cifras"
+      ],
+      [
+        "Giro de arco (90° o 180°)",
+        "Muesca en el cuerpo junto a la base del grillete",
+        "Abrir, girar el arco al ángulo marcado y presionar hacia abajo",
+        "Dejar de presionar el arco mientras giras las ruedas"
+      ],
+      [
+        "Palanca o collarín interno",
+        "Interruptor deslizante A–B en lateral o cierre",
+        "Deslizar la palanca de posición normal a SET con la tapa abierta",
+        "Cerrar el cable o arco sin devolver la palanca a su sitio"
+      ],
+      [
+        "Cerradura integrada en maleta",
+        "Orificio TSA007 junto a las cremalleras fijas",
+        "Pulsar botón empotrado con las lengüetas fuera y pulsar botón de apertura",
+        "Programar con las cremalleras aún insertadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Forge Candado TSA Cable de Acero",
+      "badge": "Estándar Práctico de Equipaje",
+      "bestFor": "Maletas rígidas, mochilas de cabina, bolsas de deporte y estuches fotográficos con cremalleras estrechas",
+      "shackleSpec": "Cable flexible de acero trenzado recubierto",
+      "securitySpec": "Certificación oficial TSA007 / Combinación reprogramable",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Cuerpo compacto de aleación de zinc resistente a golpes en cintas de aeropuerto",
+        "Cable de acero trenzado que pasa fácilmente por ojales estrechos de cremallera",
+        "Sistema de cambio de clave mediante botón lateral seguro anti-reseteo accidental",
+        "Cerradura maestra TSA007 para inspección aduanera sin rotura de cremalleras"
+      ],
+      "pros": [
+        "El cable flexible absorbe torsiones en bodega sin partir el tirador de la maleta",
+        "Programación rápida y nítida sin riesgo de girar el arco en falso",
+        "Diales bien contrastados fáciles de leer en pasillos o aeropuertos con poca luz"
+      ],
+      "cons": [
+        "Un cable de 3–4 mm no sustituye a un candado de seguridad para taquillas o bicicletas",
+        "Requiere un objeto fino (bolígrafo o clip) para pulsar el botón de reseteo"
+      ],
+      "analysis": "El Forge Candado TSA Cable de Acero simplifica dos aspectos críticos al viajar: la compatibilidad con casi cualquier cremallera y un mecanismo de cambio de combinación sin errores. Al utilizar un botón de reseteo empotrado en lugar de un arco rígido giratorio, resulta casi imposible cambiar el código por accidente dentro de la mochila o al manipular las cintas del equipaje. Su cuerpo de aleación de zinc y el cable flexible absorben impactos durante el manejo de maletas sin arrancar los tiradores metálicos.",
+      "queryES": "Forge candado TSA cable de acero maleta",
+      "queryUS": "Forge TSA cable luggage lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodos-cambio-combinacion-tsa",
+      "heading": "Los tres métodos exactos para cambiar la combinación de un candado TSA",
+      "level": 2,
+      "paragraphs": [
+        "No todos los candados de viaje comparten el mismo sistema de reseteo, pero prácticamente el 99 % de los modelos TSA007 del mercado se dividen en tres arquitecturas mecánicas. Antes de tocar nada, comprueba el código actual: todos los candados nuevos vienen calibrados de fábrica en 0-0-0 (o 0-0-0-0 en modelos de cuatro diales).",
+        "El primer método, muy extendido en candados de cable de acero como los de Forge, emplea un pequeño botón lateral o inferior hundido (Reset). Con el candado abierto en el código actual, presiona ese botón con la punta de un bolígrafo hasta notar un clic o mantenerlo pulsado según indique el fabricante, gira las ruedas al nuevo número y pulsa el botón principal de apertura o suelta el reseteo para fijar la clave."
+      ],
+      "bullets": [
+        "Método 1 (Botón empotrado): alinea 0-0-0 -> abre el cable -> pulsa el botón de reseteo -> elige tu clave -> pulsa el botón de liberar cable o suelta el botón lateral.",
+        "Método 2 (Giro de arco rígido): abre el arco -> gíralo 90° o 180° hasta que encaje en la muesca del cuerpo -> presiona el arco hacia abajo sin soltarlo -> gira los diales al nuevo código -> levanta y vuelve el arco a su posición.",
+        "Método 3 (Palanca deslizante SET): abre el candado -> mueve la palanquita interior de «A» a «B» o hacia «SET» -> fija la nueva clave -> devuelve la palanca a su posición original antes de cerrar."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-bloqueo-accidental",
+      "heading": "Por qué se bloquean los candados TSA al reprogramarlos y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de incidentes con un candado recién estrenado no se debe a un defecto de fábrica, sino a un error de milímetros durante el cambio de clave. Si en un candado de arco giratorio dejas de presionar el grillete hacia abajo mientras mueves la segunda rueda, o si una de las ruedas queda a medio clic entre el número 4 y el 5 al devolver la palanca a su sitio, el mecanismo registrará una combinación inesperada o se trabará por completo.",
+        "Otro despiste clásico consiste en probar el cierre encajando primero el arco dentro de las cremalleras de la maleta cerrada antes de comprobar la combinación nueva. Haz siempre dos pruebas completas de apertura y cierre con el candado en la mano sobre la mesa antes de montarlo en el equipaje."
+      ],
+      "bullets": [
+        "Alinea exactamente los números con la línea guía o las flechas impresas en la carcasa antes de soltar el botón o levantar el arco.",
+        "No cambies nunca la combinación mientras el candado esté sujeto a la maleta ni con las cremalleras puestas.",
+        "Anota tu código nuevo de forma discreta en el teléfono o libreta de viaje antes de facturar el equipaje en el aeropuerto."
+      ],
+      "callout": {
+        "label": "Prueba Obligatoria en Mano",
+        "text": "Después de programar tu clave nueva, abre y cierra el arco o cable al menos tres veces girando todas las ruedas al azar entre cada apertura. Solo cuando hayas comprobado que abre suave en tu código y queda bloqueado en cualquier otro número debes colocarlo en la maleta."
+      }
+    },
+    {
+      "id": "funcion-real-cerradura-tsa007",
+      "heading": "Qué hace la cerradura maestra TSA007 y qué nivel de seguridad ofrece",
+      "level": 2,
+      "paragraphs": [
+        "Muchos viajeros compran un candado TSA creyendo que incluye una llave pequeña en la caja, y al no encontrarla piensan que falta una pieza. Esa bocallave marcada como TSA007 (o con el rombo rojo de Travel Sentry) no es para el propietario: pertenece exclusivamente a las llaves maestras que utilizan los agentes de aduanas y seguridad aeroportuaria (TSA en Estados Unidos, CATSA en Canadá y controles equivalentes) cuando necesitan abrir una maleta facturada para inspección manual sin destrozar las cremalleras con unas cizallas.",
+        "Desde el punto de vista de la cerrajería física, hay que ser honesto con sus límites. Un candado de maleta con cable de 3 mm o arco de aleación de zinc está pensado para evitar aperturas oportunistas en cintas, hostales o taquillas ligeras y mantener unidos los carros de la cremallera; no resiste alicates cortacables ni ofrece seguridad equivalente a un candado exterior CEN 4–6."
+      ],
+      "bullets": [
+        "El testigo rojo de alerta (en modelos que lo equipan) salta cuando un agente ha abierto el candado con la llave maestra TSA.",
+        "Evita combinaciones triviales como 000, 111, 123 o el año actual: cualquiera puede probarlas en cinco segundos.",
+        "Para mochilas de uso diario con portátil, combina el candado TSA con cremalleras bloqueables o un modelo de cable de 4 diales (10.000 combinaciones frente a 1.000)."
+      ]
+    },
+    {
+      "id": "que-hacer-si-olvidaste-combinacion",
+      "heading": "Qué hacer si ya bloqueaste el candado y olvidaste el código",
+      "level": 2,
+      "paragraphs": [
+        "Si el candado quedó cerrado con una combinación desconocida y ya está fuera de la maleta, todavía puedes recuperarlo sin destruirlo. En un candado de 3 diales existen exactamente 1.000 combinaciones posibles (de 000 a 999); probando de forma metódica de diez en diez mientras presionas suavemente el botón de apertura, recorrerás toda la secuencia en menos de veinte minutos mientras ves una serie.",
+        "En algunos candados económicos de tolerancias amplias, iluminar con una linterna del móvil la ranura lateral bajo cada rueda permite observar una pequeña muesca o cambio de plano cuando el dígito coincide con la posición correcta. Si el candado está enganchado a la cremallera de la maleta y vas con el tiempo justo hacia el aeropuerto, corta directamente el cable fino o el arco con unos alicates de corte diagonal sin dañar el tirador de la maleta."
+      ],
+      "bullets": [
+        "Empieza probando variantes +/-1 en cada dígito alrededor de tu número pensado: el 80 % de errores tras programar son un desvío de una sola cifra.",
+        "Prueba primero de 000 a 999 en orden estricto si el modelo es de 3 ruedas; lleva entre 12 y 20 minutos.",
+        "Nunca fuerces el dial con alicates o destornilladores: romperás los engranajes plásticos internos y dejarás el candado inservible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un candado TSA cómodo y fiable para tus viajes",
+    "paragraphs": [
+      "Decídete por un candado TSA con cable de acero trenzado si alternas entre maletas blandas, mochilas y bolsas de lona, ya que el cable flexible entra en cualquier ojal estrecho y no se parte cuando las maletas reciben golpes apiladas en la bodega del avión. Si utilizas exclusivamente maletas rígidas con cierre ancho, un arco metálico corto de 3–4 mm funciona con total rigidez.",
+      "Valora modelos con cuerpo de aleación de zinc, cuatro diales en lugar de tres si viajas con equipo valioso, y un botón de reseteo empotrado que requiera un bolígrafo para accionarse. Ese pequeño detalle de diseño evita para siempre los cambios accidentales de clave durante el viaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no viene la llave TSA dentro de la caja cuando compro el candado?",
+      "answer": "La cerradura TSA007 es exclusiva para las llaves maestras de los inspectores de aduanas y seguridad en aeropuertos. El usuario utiliza únicamente la combinación numérica para abrir y cerrar el candado en su día a día."
+    },
+    {
+      "question": "¿Puedo usar un candado TSA para el casillero o taquilla del gimnasio?",
+      "answer": "No es lo más recomendable. Su cable o arco de 3–4 mm se corta fácilmente con un alicate pequeño y sus llaves maestras TSA están muy extendidas. Para el gimnasio o taquillas es preferible un candado de combinación de 4 diales con arco de acero de 6 mm."
+    },
+    {
+      "question": "¿Qué hago si mi maleta tiene el candado TSA integrado de fábrica y no veo botón de reseteo?",
+      "answer": "En cerraduras integradas en el lateral de la maleta, busca un orificio circular minúsculo de 1 mm junto a las ruedas numéricas. Con el código actual puesto (habitualmente 0-0-0) y las cremalleras desconectadas, presiona dentro del orificio con un clip hasta oír un clic, marca la nueva combinación y pulsa el botón grande de apertura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-tsa-maletas-viaje",
+    "mejores-candados-mochilas-equipaje-estuches",
+    "candado-tsa-forge-cable-acero",
+    "forge-tsa-arco-rigido-alert-analisis"
+  ]
+}

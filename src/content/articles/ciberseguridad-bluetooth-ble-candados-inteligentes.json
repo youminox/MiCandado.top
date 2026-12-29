@@ -1,0 +1,191 @@
+{
+  "id": 188,
+  "slug": "ciberseguridad-bluetooth-ble-candados-inteligentes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-inteligentes-biometricos",
+  "title": "Cifrado AES-128 y Seguridad Bluetooth en Candados Smart",
+  "metaDescription": "Guía práctica sobre seguridad bluetooth ble candados inteligentes: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "seguridad bluetooth ble candados inteligentes",
+  "secondaryKeywords": [
+    "seguridad bluetooth ble candados inteligentes",
+    "guia candados",
+    "seguridad fisica",
+    "igloohome smart padlock 2"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre seguridad bluetooth ble candados inteligentes",
+  "amazonBrandsModels": [
+    "Igloohome Smart Padlock 2"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "8–10 mm",
+    "materialAlloy": "Aleación de zinc / Acero cementado",
+    "securityRating": "AES-128 BLE / Grado físico medio-alto",
+    "weatherRating": "IP66–IP67 (sellado exterior)",
+    "mechanismType": "Motorizado BLE + PIN offline / Biométrico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1429,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La seguridad bluetooth ble candados inteligentes depende de combinar cifrado AES-128 de extremo a extremo con números aleatorios de sesión (nonces) que bloqueen ataques de repetición, además de almacenar las claves fuera del alcance físico fácil. Sin embargo, el eslabón más débil suele ser la resistencia mecánica del arco o la ausencia de protección en el circuito del motor.",
+  "comparisonTable": {
+    "caption": "Capas de seguridad digital y física en candados inteligentes Bluetooth (BLE)",
+    "headers": [
+      "Capa evaluada",
+      "Candado smart económico genérico",
+      "Candado smart con arquitectura robusta",
+      "Riesgo si está mal implementado"
+    ],
+    "rows": [
+      [
+        "Cifrado BLE",
+        "Sin cifrado real o clave fija compartida",
+        "AES-128 / TLS sobre BLE con desafío-respuesta",
+        "Interceptación y clonación de paquetes"
+      ],
+      [
+        "Protección anti-replay",
+        "Inexistente (mismo payload abre siempre)",
+        "Nonce dinámico / contador incremental de sesión",
+        "Ataque de repetición con sniffer BLE"
+      ],
+      [
+        "Gestión de accesos offline",
+        "Requiere móvil emparejado cerca",
+        "Algoritmo criptográfico temporal (algoPIN) o llaves firmadas",
+        "Bloqueo si falla la app o nube"
+      ],
+      [
+        "Resistencia física y eléctrica",
+        "Cuerpo fino, motor accesible con imán o descarga",
+        "Doble bloqueo mecánico, cuerpo IP66+, aislamiento del solenoide",
+        "Apertura con imán potente o cortocircuito"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Igloohome Smart Padlock 2",
+      "badge": "Referencia Offline + BLE",
+      "bestFor": "Alquileres vacacionales, obras, portones sin WiFi y flotas compartidas",
+      "shackleSpec": "Arco de acero cementado de 8 mm (intercambiable por arco largo opcional)",
+      "securitySpec": "Cifrado BLE + tecnología algoPIN offline / Certificación IP67",
+      "priceRange": "135 € – 170 €",
+      "keySpecs": [
+        "Generación de códigos PIN temporales sin conexión WiFi en el candado",
+        "Comunicación Bluetooth Low Energy cifrada y registro de accesos",
+        "Resistencia al agua y polvo IP67 para intemperie directa",
+        "Batería CR2 reemplazable con puerto USB-C exterior de arranque de emergencia"
+      ],
+      "pros": [
+        "Permite otorgar accesos remotos por horas o días sin depender de internet en el lugar",
+        "Sellado IP67 superior a la media de candados inteligentes",
+        "Teclado físico de respaldo que evita quedar fuera si te quedas sin móvil"
+      ],
+      "cons": [
+        "Su arco de 8 mm es resistente a corte ligero pero inferior al de un CEN 5 macizo",
+        "Precio elevado frente a candados mecánicos puros de seguridad equivalente"
+      ],
+      "analysis": "El Igloohome Smart Padlock 2 resuelve el principal problema de los candados conectados en exteriores sin cobertura: combina llaves Bluetooth cifradas con códigos PIN sincronizados criptográficamente de forma offline. Su chasis sellado IP67 y toma USB-C de emergencia lo hacen práctico en portones y alojamientos turísticos.",
+      "queryES": "Igloohome Smart Padlock 2 candado inteligente",
+      "queryUS": "Igloohome Smart Padlock 2 bluetooth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cifrado-aes-128-en-ble",
+      "heading": "Cómo funciona el cifrado AES-128 y el protocolo desafío-respuesta en BLE",
+      "level": 2,
+      "paragraphs": [
+        "Bluetooth Low Energy (BLE) nació optimizado para consumir miliamperios durante años con una pila de botón o litio, pero sus capas básicas sin seguridad de aplicación dejan expuestas las tramas de radio en un radio de 10 a 30 metros. En un candado inteligente serio, el fabricante añade cifrado AES-128 (Advanced Encryption Standard de 128 bits) en la capa de aplicación, respaldado por un intercambio de claves único en el emparejamiento inicial.",
+        "Para que la orden de apertura no sea estática, el proceso debe seguir un esquema de desafío-respuesta (challenge-response). Cada vez que el teléfono solicita abrir, el candado genera un número aleatorio único (nonce) válido para esa única transacción; la aplicación lo cifra con la clave secreta compartida y devuelve el token resultante. Así, aunque un atacante capture la señal aérea con un adaptador BLE, el paquete capturado queda inservible un segundo después."
+      ],
+      "bullets": [
+        "Evita dispositivos que envíen la contraseña en texto plano o con una clave maestra hardcoded en el firmware.",
+        "Exige cifrado por sesión (nonce dinámico) para neutralizar ataques de repetición (replay attacks).",
+        "Comprueba que las actualizaciones OTA del firmware vengan firmadas criptográficamente para impedir inyección de código."
+      ]
+    },
+    {
+      "id": "ataques-reales-bluetooth-replay-y-nube",
+      "heading": "Vulnerabilidades reales en candados smart baratos: sniffing, nube y PINs débiles",
+      "level": 2,
+      "paragraphs": [
+        "Al estudiar la seguridad bluetooth ble candados inteligentes en auditorías independientes, la mayoría de fallos graves no se produce rompiendo matemáticamente AES-128 —computacionalmente inviable a corto plazo—, sino por atajos de ingeniería en modelos genéricos sin marca ni historial de parches.",
+        "Algunos candados económicos transmiten la dirección MAC junto a un identificador estático o calculan la clave de cifrado directamente a partir de la dirección MAC pública del chip Bluetooth. Con un receptor barato, cualquiera puede deducir la clave tras observar un solo desbloqueo legítimo. Otros trasladan el fallo a la API en la nube, permitiendo que cualquier usuario autenticado consulte llaves o cambie permisos de un candado ajeno mediante identificadores secuenciales (IDOR)."
+      ],
+      "bullets": [
+        "Derivación predecible de claves: usar la dirección MAC o el número de serie impreso en la caja como semilla criptográfica.",
+        "App abandonada: fabricantes sin soporte que dejan de actualizar la aplicación ante cambios de permisos Bluetooth en iOS o Android.",
+        "Fugas en cuentas compartidas: no revocar tokens de antiguos inquilinos o empleados tras finalizar el acceso."
+      ],
+      "callout": {
+        "label": "Advertencia sobre Puertos USB-C",
+        "text": "En candados inteligentes con toma exterior USB-C de emergencia, verifica que el puerto sirva exclusivamente para alimentar la batería agotada (pines de corriente) y no exponga líneas de datos hacia el microcontrolador ni permita reiniciar el sistema a valores de fábrica desde fuera."
+      }
+    },
+    {
+      "id": "fisica-del-candado-motor-imanes-y-descargas",
+      "heading": "Seguridad física olvidada: solenoide, ataques magnéticos y arcos débiles",
+      "level": 2,
+      "paragraphs": [
+        "Un firmware impecable con cifrado AES-128 queda en nada si el atacante abre el candado sin tocar el teléfono. En diseños mal aislados, un imán de neodimio potente aplicado contra la carcasa desplaza directamente el pequeño motor paso a paso o el vástago del solenoide encargado de liberar la lengüeta.",
+        "También existen fallos por descarga eléctrica sobre contactos expuestos o extracción de tornillos tras tapas de goma que exponen la placa base y los cables del motor. Por ello, los modelos bien diseñados aíslan mecánicamente el actuador —usando engranajes sin retorno o bloqueo por bolas accionado por leva— y montan arcos de acero cementado de al menos 8 a 10 mm con sellado IP66 o IP67."
+      ],
+      "bullets": [
+        "Blindaje antimagnético o leva rotativa: impide que un campo magnético externo retraiga el pestillo.",
+        "Doble retención del arco: evita apertura silenciosa mediante cuñas metálicas finas.",
+        "Tornillería oculta tras el arco cerrado: resulta imposible desmontar la tapa trasera sin haber desbloqueado previamente el candado."
+      ]
+    },
+    {
+      "id": "algoritmos-offline-vs-wifi-y-gestion-bateria",
+      "heading": "Claves offline por algoritmo vs puentes WiFi y gestión de batería en exterior",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los grandes dilemas al instalar un candado inteligente en un trastero, una obra o una cancela de alquiler vacacional es la conectividad. Los puentes WiFi permiten abrir en remoto en tiempo real, pero dependen de un router encendido y buena señal; si cae la red, la gestión remota se detiene.",
+        "La alternativa criptográfica consiste en algoritmos locales sincronizados por reloj interno (como algoPIN en Igloohome), donde la nube genera un código válido solo para una ventana horaria concreta que el candado valida localmente sin internet. Eso sí, requiere vigilar la salud de la pila —las bajas temperaturas reducen drásticamente el voltaje en invierno— y contar siempre con toma exterior de energía de respaldo."
+      ],
+      "bullets": [
+        "Para puertas sin cobertura eléctrica ni WiFi: prioriza PIN temporal algorítmico más Bluetooth local.",
+        "En climas bajo cero: elige pilas de litio (como CR2) en lugar de baterías recargables genéricas que pierden carga rápida con heladas.",
+        "Registra siempre las alertas de batería baja en la app antes de que baje del 20 %."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave para comprar un candado inteligente sin brechas",
+    "paragraphs": [
+      "Nunca compres un candado Bluetooth pensando únicamente en la comodidad de la app. Exige documentación clara del cifrado (AES-128 o superior con protección contra repetición), historial activo de actualizaciones de seguridad del fabricante y un método de apertura de respaldo offline, ya sea teclado numérico o llave física de emergencia.",
+      "Evalúa después el apartado mecánico como en cualquier candado tradicional: busca grado mínimo IP65/IP67 si va a la lluvia, arco endurecido de al menos 8 a 10 mm y ausencia de tornillos accesibles en el exterior. Si el bien protegido tiene un valor muy alto en vía pública sin vigilancia, un candado mecánico certificado CEN 5 con cilindro de discos sigue ofreciendo mayor resistencia bruta al corte y apalancamiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pueden hackearme un candado Bluetooth desde la calle con el móvil?",
+      "answer": "En modelos genéricos sin cifrado ni protección anti-replay, sí es posible capturar o deducir paquetes BLE a pocos metros de distancia. En candados de marcas consolidadas con AES-128 y desafíos aleatorios de sesión, la intercepción por radio resulta impracticable y el riesgo real pasa a ser el ataque físico o una contraseña débil."
+    },
+    {
+      "question": "¿Qué pasa si el candado inteligente se queda sin batería estando cerrado?",
+      "answer": "Los modelos bien diseñados incorporan dos terminales externos o un puerto USB-C protegido bajo un tapón de goma para conectar un power bank o pila de 9V de forma temporal, permitiendo energizar la electrónica el tiempo justo para abrirlo con el móvil o el PIN."
+    },
+    {
+      "question": "¿Un candado smart sustituye a uno de alta seguridad CEN 5 en una persiana comercial?",
+      "answer": "Por lo general no. La mayoría de candados inteligentes priorizan el control de accesos y suelen montar arcos de 7 a 9 mm en cuerpos de aleación de zinc para alojar electrónica y baterías. En persianas de calle o mercancía crítica conviene mantener un candado mecánico CEN 4–6 o usarlo como complemento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-huella-dactilar-biometricos",
+    "mejores-candados-inteligentes-bluetooth-app",
+    "abus-touch-57-45",
+    "candados-elinksmart-modelos-gamas"
+  ]
+}

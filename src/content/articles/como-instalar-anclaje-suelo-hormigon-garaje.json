@@ -1,0 +1,195 @@
+{
+  "id": 80,
+  "slug": "como-instalar-anclaje-suelo-hormigon-garaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-portacandados-cadenas-mantenimiento",
+  "title": "Cómo Instalar un Anclaje de Suelo en Hormigón Paso a Paso",
+  "metaDescription": "Guía práctica sobre como instalar anclaje suelo hormigon garaje: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "como instalar anclaje suelo hormigon garaje",
+  "secondaryKeywords": [
+    "como instalar anclaje suelo hormigon garaje",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit wba 100"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como instalar anclaje suelo hormigon garaje",
+  "amazonBrandsModels": [
+    "ABUS Granit WBA 100"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "14 - 16 mm",
+    "materialAlloy": "Acero cementado especial con placa base",
+    "securityRating": "Sold Secure Gold / Nivel 20 ABUS / SRA",
+    "weatherRating": "Apto para exterior e interior (carcasa PP)",
+    "mechanismType": "Tacos expansivos M10-M12 + bolas antitaladro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1583,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar un anclaje de suelo en hormigón necesitas localizar una solera firme de al menos 10 cm, perforar con taladro percutor SDS-Plus y broca de carburo exacta (habitualmente 14 o 16 mm), soplar y cepillar a fondo el polvo del taladro, apretar los tacos expansivos al par indicado y rematar con las bolas de acero antidesmontaje en los cabezales Allen.",
+  "comparisonTable": {
+    "caption": "Especificaciones de fijación habitual para anclajes de suelo en garaje",
+    "headers": [
+      "Tipo de fijación",
+      "Broca requerida",
+      "Profundidad mínima",
+      "Carga / Resistencia",
+      "Uso recomendado",
+      "Coste orientativo"
+    ],
+    "rows": [
+      [
+        "Taco metálico expansivo M10/M12 (incluido)",
+        "14 - 16 mm SDS",
+        "75 - 95 mm en hormigón",
+        "Muy alta por expansión mecánica",
+        "Solera de hormigón macizo sin grietas",
+        "Incluido (kit 60 € - 105 €)"
+      ],
+      [
+        "Anclaje químico epoxi + varilla M12",
+        "14 mm SDS",
+        "90 - 110 mm",
+        "Máxima sin tensiones laterales",
+        "Hormigón envejecido, bordes o suelo dudoso",
+        "+18 € - 30 € resina"
+      ],
+      [
+        "Fijación en pared de ladrillo hueco",
+        "No recomendada",
+        "N/A",
+        "Muy baja (arranque con palanca)",
+        "Solo ladrillo macizo con tamiz químico",
+        "Evitar si hay solera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit WBA 100",
+      "badge": "Referencia pisable para garaje",
+      "bestFor": "Garajes comunitarios, plazas de coche compartidas con moto o bicicleta y trasteros con paso de vehículos",
+      "shackleSpec": "Anilla abatible de acero especial endurecido de 16 mm de diámetro",
+      "securitySpec": "Nivel 20 ABUS / Sold Secure Gold / Homologación SRA con tacos blindados de 16 mm",
+      "priceRange": "75 € - 98 €",
+      "keySpecs": [
+        "Arco de 16 mm abatible que queda plano bajo una carcasa de plástico resistente",
+        "Soporta el paso directo de ruedas de automóvil cuando está abatido",
+        "Ojo interior amplio apto para cadenas cementadas de hasta 14-16 mm",
+        "Incluye tacos expansivos de alta carga y bolas de acero para sellar los tornillos"
+      ],
+      "pros": [
+        "Permite pasar el coche por encima sin dañar neumáticos ni tropiezos al caminar",
+        "Resistencia extrema frente a cizalla, maza y arranque por palanca sobre hormigón",
+        "Bolas ciegas incluidas para bloquear permanentemente los cabezales Allen"
+      ],
+      "cons": [
+        "Exige broca de 16 mm y taladro percutor SDS potente para perforar hormigón armado",
+        "Una vez insertadas las bolas de seguridad, su desmontaje requiere taladrar acero endurecido"
+      ],
+      "analysis": "El ABUS Granit WBA 100 es el estándar de referencia cuando buscas transformar una plaza de garaje en un punto fijo de alta seguridad sin inutilizar el espacio para aparcar el coche. Su diseño plano integra una anilla de acero especial endurecido de 16 mm que se abate por completo dentro de una carcasa técnica capaz de soportar el peso de un turismo pasando por encima. Al levantarse, deja hueco suficiente para pasar eslabones gruesos de cadenas homologadas SRA o arcos en U de gran calibre. Su instalación se realiza mediante pernos de expansión de gran diámetro cuyos tornillos hexagonales quedan inutilizados tras golpear unas bolas de acero endurecido dentro del hueco Allen, impidiendo que un ladrón desatornille la base en silencio con una llave convencional.",
+      "queryES": "ABUS Granit WBA 100 anclaje suelo garaje",
+      "queryUS": "ABUS Granit WBA 100 floor anchor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evaluacion-previa-del-hormigon-y-herramientas",
+      "heading": "Preparación: comprobar la solera y reunir la herramienta adecuada",
+      "level": 2,
+      "paragraphs": [
+        "La resistencia real de cualquier anclaje de suelo nunca supera la del hormigón que lo sostiene. Antes de taladrar la plaza de garaje (y tras pedir permiso a la comunidad de propietarios si se trata de un elemento común en garaje comunitario), confirma que estás perforando sobre una losa de hormigón estructural de al menos 10 a 12 cm de espesor, no sobre una simple capa de mortero de nivelación, baldosa hueca o asfalto blando.",
+        "Un error muy extendido es intentar abrir agujeros de 14 o 16 mm con un taladro doméstico de percusión convencional y brocas económicas de albañilería: además de quemar el motor, el agujero suele quedar ovalado o cónico, haciendo que el casquillo expansivo gire loco al apretar. Necesitarás un martillo perforador SDS-Plus (alquilable por horas si no tienes uno), una broca de cuatro aristas para hormigón armado, aspirador o bomba sopladora, cepillo cilíndrico de alambre, llave dinamométrica o carraca larga y martillo."
+      ],
+      "bullets": [
+        "Taladro martillo SDS-Plus con broca nueva del diámetro exacto especificado por el fabricante (14 o 16 mm).",
+        "Aléjate al menos 15-20 cm de juntas de dilatación, grietas visibles o bordes de pilares para evitar que el hormigón fisure al expandir el taco.",
+        "Localiza la posición ideal para que la cadena quede elevada del suelo cuando esté tensa entre la anilla y el chasis de la moto o bici."
+      ],
+      "callout": {
+        "label": "Precaución antes de perforar",
+        "text": "Comprueba con el plano del edificio o detector de metales/tensión que bajo el punto elegido no discurren tuberías de saneamiento, suelo radiante ni canalizaciones eléctricas enterradas en la solera."
+      }
+    },
+    {
+      "id": "paso-a-paso-perforacion-y-limpieza",
+      "heading": "Perforación, limpieza del taladro y fijación mecánica",
+      "level": 2,
+      "paragraphs": [
+        "Presenta la base metálica del anclaje sobre el hormigón limpio, nivélala y marca el centro exacto de los dos o cuatro orificios con un rotulador permanente. Retira la base y comienza perforando primero con una broca piloto más fina (por ejemplo, 6 u 8 mm) hasta la profundidad marcada con cinta aislante en la broca definitiva; este paso previo mantiene el centro exacto sin que la broca gruesa patine sobre el acabado pulido del garaje.",
+        "Una vez realizados los orificios finales con la broca de 14 o 16 mm, viene el paso que el 80 % de aficionados omite y el que decide si el anclaje aguantará una palanca: la limpieza del polvo fino de sílice. Si dejas harina de hormigón en el fondo y las paredes del agujero, los dientes del taco expansivo patinarán sobre el polvo en vez de morder la piedra. Alterna tres ciclos de aspirado o soplado con bomba manual y cepillado con escobilla de nylon o acero antes de introducir los tacos."
+      ],
+      "bullets": [
+        "Marca la profundidad exacta (longitud del taco + 10 mm extra) con cinta en la broca para no quedarte corto.",
+        "Usa gafas protectoras y mascarilla FFP2/N95: el polvo de hormigón contiene sílice cristalina.",
+        "Introduce los casquillos a ras del suelo sin golpear la rosca, coloca la placa base y aprieta alternando los tornillos progresivamente."
+      ]
+    },
+    {
+      "id": "sellado-antidesmontaje-y-anclaje-quimico",
+      "heading": "Sellado de cabezales con bolas ciegas y alternativa química",
+      "level": 2,
+      "paragraphs": [
+        "Tras verificar que la base queda completamente inmóvil y sin holgura alguna, llega el momento de blindar los cabezales de los tornillos. Modelos de alta seguridad como el ABUS Granit WBA 100 suministran dos o cuatro bolas de acero endurecido calibradas exactamente para el hueco hexagonal (Allen) de cada perno. Al golpearlas con un botador y martillo hasta el fondo, quedan encajadas a presión e impiden introducir cualquier llave.",
+        "Si durante la perforación notas que el hormigón de tu garaje es poroso, antiguo o has rozado una coquera interna, no confíes solo en la expansión mecánica. Puedes sustituir o complementar el sistema mediante anclaje químico epoxi bicomponente (junto a varilla roscada calidad 8.8 o 10.9 y tuercas ciegas soldadas o redondeadas), que rellena el poro sin generar tensiones de rotura laterales."
+      ],
+      "bullets": [
+        "No insertes las bolas antitaladro hasta estar 100 % seguro del apriete final y de la ubicación definitiva del anclaje.",
+        "Si preves mudarte de plaza alquilada, consulta si existen anclajes que permitan desmontar la placa únicamente cuando la anilla está abierta con el candado retirado, o usa tapones reversibles."
+      ]
+    },
+    {
+      "id": "altura-de-cadena-y-prevencion-de-palancas",
+      "heading": "Cómo usar el anclaje para anular la radial y la cizalla",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico en garajes bien equipados consiste en instalar un anclaje de 16 mm excelente y después dejar una cadena larga tirada en el suelo formando un bucle holgado. Un ladrón que encuentra la cadena apoyada en el hormigón puede apoyar un brazo de una cizalla gigante o usar el suelo como apoyo firme para atacar con amoladora.",
+        "Ajusta la longitud de la cadena (habitualmente 100 a 150 cm) para que pase por el basculante o el chasis de la motocicleta —o el triángulo trasero de la bicicleta— y vuelva al anclaje quedando suspendida en el aire a media altura. Cuando la cadena y el candado cuelgan tensos lejos del pavimento, cualquier intento de corte obliga a sujetar la pieza en el aire, multiplicando la dificultad y el riesgo de atasco del disco."
+      ],
+      "bullets": [
+        "Combina el anclaje de suelo con una cadena cementada de mínimo 12-14 mm (o 16 mm en motos de alto valor).",
+        "Instala un candado de arco corto o cierre monobloque tipo U-lock cerrado en la unión para no dejar espacio a palancas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar e instalar tu anclaje",
+    "paragraphs": [
+      "Asegúrate de que el ojo interior del anclaje tenga holgura suficiente para pasar el eslabón más grueso de tu cadena o dos brazos de cierre si planeas sujetar dos bicicletas a la vez.",
+      "Verifica si tu plaza requiere un modelo abatible y pisable (imprescindible cuando el coche pasa por encima de la zona donde queda el anclaje) o si puedes fijar un puente fijo junto a la pared o pilar sin invadir la zona de rodadura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito permiso de la comunidad de propietarios para instalar un anclaje en mi plaza de garaje?",
+      "answer": "En la mayoría de garajes comunitarios en España y Latinoamérica el pavimento forma parte de los elementos comunes del edificio, aunque tengas el uso privativo de la plaza. Es muy recomendable solicitar autorización por escrito a la junta o administrador para evitar conflictos."
+    },
+    {
+      "question": "¿Se puede quitar un anclaje después de meter las bolas de acero en los tornillos?",
+      "answer": "No de forma sencilla. Para retirarlo tras una mudanza tendrás que desgastar la cabeza del tornillo con taladro y broca de cobalto o cortarla con radial/amoladora, y rellenar después los orificios con mortero de reparación."
+    },
+    {
+      "question": "¿Es mejor instalar el anclaje en el suelo o en la pared del garaje?",
+      "answer": "Siempre que tengas solera de hormigón macizo, el suelo ofrece mayor resistencia al arranque. Muchas paredes divisorias de garajes están construidas con ladrillo hueco o bloque ligero, donde un taco expansivo cede con facilidad ante una palanca."
+    },
+    {
+      "question": "¿Qué diámetro de cadena cabe dentro del ABUS Granit WBA 100?",
+      "answer": "Su abertura interior admite cómodamente cadenas cementadas de hasta 14 mm e incluso modelos de 16 mm dependiendo del grosor de la funda textil en el extremo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-suelo-pared-moto-bicicleta",
+    "mejores-portacandados-aldabas-anticizalla-cadenas",
+    "abus-granit-wba-100-anclaje-analisis",
+    "urban-security-ur55-anclaje-analisis"
+  ]
+}

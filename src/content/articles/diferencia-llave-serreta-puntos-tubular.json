@@ -1,0 +1,196 @@
+{
+  "id": 185,
+  "slug": "diferencia-llave-serreta-puntos-tubular",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-alta-seguridad-exteriores",
+  "title": "Llave Serreta, de Puntos o Tubular: Diferencias de Seguridad",
+  "metaDescription": "Guía práctica sobre diferencia llave serreta puntos tubular candado: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "diferencia llave serreta puntos tubular candado",
+  "secondaryKeywords": [
+    "diferencia llave serreta puntos tubular candado",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit 37/55"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre diferencia llave serreta puntos tubular candado",
+  "amazonBrandsModels": [
+    "ABUS Granit 37/55"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6–14 mm",
+    "materialAlloy": "Latón / Acero cementado / Carburo de boro",
+    "securityRating": "UNE-EN 12320 CEN 1–6",
+    "weatherRating": "IP54–IP67 (según cilindro)",
+    "mechanismType": "Serreta, multipunto, tubular y discos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1436,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia llave serreta puntos tubular candado radica en la geometría de sus pitones y su resistencia a la manipulación. La llave serreta usa una única fila vertical vulnerable al bumping; la de puntos añade pitones laterales o telescópicos más densos; la tubular dispone pitones en corona circular atacables con herramientas específicas, mientras los cilindros de discos eliminan muelles y elevan el estándar antitaladro.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de cilindros y llaves en candados de seguridad",
+    "headers": [
+      "Tipo de llave",
+      "Disposición interna",
+      "Resistencia al ganzuado y bumping",
+      "Comportamiento en exterior",
+      "Nivel UNE-EN 12320 habitual"
+    ],
+    "rows": [
+      [
+        "Serreta tradicional",
+        "4–6 pitones en una fila con muelles",
+        "Baja–Media (vulnerable a bumping y rastrillado)",
+        "Bueno en latón, pero muelles sensibles al óxido",
+        "CEN 1 a CEN 3"
+      ],
+      [
+        "De puntos (multipunto)",
+        "6–12 pitones en 2 o 3 ejes",
+        "Media–Alta con contrapitones antiganzúa",
+        "Media (canales estrechos acumulan polvo)",
+        "CEN 3 a CEN 5"
+      ],
+      [
+        "Tubular (7–8 pines)",
+        "Corona circular de pitones axiales",
+        "Baja–Media (vulnerable a ganzúa tubular)",
+        "Aceptable, pero boca ancha expuesta",
+        "CEN 2 a CEN 3"
+      ],
+      [
+        "Discos giratorios (ABUS-Plus / XPlus)",
+        "Discos rotativos sin muelles",
+        "Muy Alta (inmune a bumping y rastrillado)",
+        "Excelente (sin resortes oxidables, IP65+)",
+        "CEN 4 a CEN 6"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit 37/55",
+      "badge": "Estándar CEN 5 en discos",
+      "bestFor": "Portones, trasteros, persianas y zonas húmedas de exterior",
+      "shackleSpec": "Arco de acero cementado de 11 mm con doble bloqueo por bolas",
+      "securitySpec": "UNE-EN 12320 CEN 5 / Sold Secure Gold",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Cilindro de discos ABUS-Plus sin muelles",
+        "Hasta 250.000 combinaciones de llave diferentes",
+        "Recubrimiento Black Granit anticorrosión",
+        "Placa giratoria antitaladro integrada en el bocallave"
+      ],
+      "pros": [
+        "Inmune al bumping y al ganzuado convencional por pernos",
+        "Doble bloqueo por bolas que impide apertura con cuñas",
+        "Sin muelles internos que se bloqueen por salinidad o heladas"
+      ],
+      "cons": [
+        "Peso superior a 500 g poco práctico para taquillas escolares",
+        "Copia de llaves restringida mediante tarjeta de código"
+      ],
+      "analysis": "El ABUS Granit 37/55 representa el salto tecnológico frente a las llaves de serreta, puntos y tubulares. Su cilindro ABUS-Plus sustituye los pitones con muelle por discos de latón y acero que solo rotan al introducir el perfil exacto, manteniendo protección antitaladro, doble bola templada y resistencia frente a lluvia o barro sin atascos.",
+      "queryES": "ABUS Granit 37/55 candado alta seguridad",
+      "queryUS": "ABUS Granit 37/55 high security padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "llave-serreta-mecanica-y-limites",
+      "heading": "Llave serreta: mecánica clásica, rastrillado y vulnerabilidad al bumping",
+      "level": 2,
+      "paragraphs": [
+        "La llave serreta es el perfil más reconocible en candados de latón, acero laminado o aluminio Titalium de gama básica y media. Su hoja presenta un dentado en sierra en un único canto que empuja entre cuatro y seis pitones verticales alineados contra unos muelles helicoidales hasta colocarlos en la línea de corte del rotor.",
+        "Aunque un candado de serreta con contrapitones tipo spool o serrated frena a un aficionado, su arquitectura lineal deja un canal amplio para ganzúas, rastrillos y llaves de percusión. Basta un golpe controlado sobre una llave tallada a la mínima profundidad para hacer rebotar los contrapitones por transferencia de momento cinético y girar el cilindro en segundos."
+      ],
+      "bullets": [
+        "Ventaja operativa: llaves económicas de copiar en cualquier ferretería de barrio y alta tolerancia a suciedad gruesa.",
+        "Punto débil estructural: la presencia de muelles permite técnicas de bumping, rastrillado rápido y fallo por corrosión bajo lluvia intensa.",
+        "Uso aconsejado: taquillas o casilleros de gimnasio, bloqueos industriales OSHA LOTO y trasteros interiores de riesgo bajo."
+      ]
+    },
+    {
+      "id": "llave-de-puntos-regata-y-proteccion",
+      "heading": "Llave de puntos o seguridad: fresado plano y pitones en múltiples ejes",
+      "level": 2,
+      "paragraphs": [
+        "Frente a la serreta convencional, la llave de puntos —también llamada multipunto o reversible— abandona el dentado lateral y utiliza una hoja plana maciza con perforaciones cónicas de distinta profundidad en ambas caras y, en modelos avanzados, en los cantos. Esto permite alojar entre ocho y dieciséis pitones activos dispuestos en dos o tres filas perpendiculares.",
+        "Desde el punto de vista de la cerrajería física, duplicar la densidad de pernos reduce el espacio útil dentro del bocallave para maniobrar con herramientas manuales. Además, los modelos de gama alta combinan los puntos con placas laterales antitaladro de acero templado o barras pasivas (sidebars) que exigen alinear simultáneamente la regata lateral y los hoyuelos planos."
+      ],
+      "bullets": [
+        "Resistencia al bumping: muy superior a la serreta si incorpora pitones telescópicos o pernos flotantes sin línea de corte simple.",
+        "Limitación en exterior: las cavidades diminutas de la llave y los conductos estrechos del rotor retienen polvo fino o grasa solidificada.",
+        "Aplicaciones reales: candados monobloque de persiana o cortina metálica y portones donde se busca buena seguridad frente a copia no autorizada."
+      ],
+      "callout": {
+        "label": "Dato de Cerrajería",
+        "text": "Que una llave sea plana con agujeros no garantiza alta seguridad automática. Muchos candados baratos de puntos solo tienen 5 pitones blandos en una fila y se abren más rápido por rastrillado que un buen cilindro de serreta con contrapitones antiganzúa."
+      }
+    },
+    {
+      "id": "llave-tubular-funcionamiento-y-riesgos",
+      "heading": "Llave tubular: por qué triunfó en máquinas y por qué decayó en candados",
+      "level": 2,
+      "paragraphs": [
+        "La llave tubular presenta un vástago cilíndrico hueco con siete u ocho muescas fresadas en el borde frontal. En el interior del candado, los pitones y sus resortes no se sitúan en línea recta, sino dispuestos en una corona circular paralela al eje de giro, de modo que la llave empuja axialmente todo el anillo a la vez.",
+        "Durante décadas se asoció con máquinas expendedoras, ordenadores antiguos, cepos de bici y algunos candados de acero inoxidable para exterior porque resulta muy difícil introducir una ganzúa plana convencional. Sin embargo, su estandarización trajo el desarrollo de ganzúas tubulares autoajustables con siete agujas de fricción que copian la combinación en cuestión de segundos al ejercer una leve rotación."
+      ],
+      "bullets": [
+        "Resistencia al taladro moderada: el pasador central endurecido dificulta el taladrado directo si gira libremente.",
+        "Fragilidad ante ganzúa tubular comercial: herramientas económicas de 7 pines leen todas las alturas simultáneamente sin requerir destreza avanzada.",
+        "Desgaste del vástago: la pestaña guía exterior puede doblarse si la llave cae al suelo o sufre torsión en cerraduras agarrotadas."
+      ]
+    },
+    {
+      "id": "cilindros-de-discos-evolucion-alta-seguridad",
+      "heading": "Cilindros de discos giratorios: el estándar real en CEN 4, 5 y 6",
+      "level": 2,
+      "paragraphs": [
+        "Al evaluar la diferencia llave serreta puntos tubular candado para proteger bienes de alto valor a la intemperie, los fabricantes líderes como ABUS o Abloy optan por un cuarto sistema: el cilindro de discos giratorios. En lugar de pitones empujados por muelles, el rotor contiene entre siete y once discos metálicos perforados con muescas periféricas que deben alinearse mediante cortes angulares en la llave.",
+        "Al eliminar por completo los resortes dentro del mecanismo de lectura, este sistema es físicamente inmune al bumping, al ataque por vibración y al congelamiento o atasco por oxidación de muelles. En candados certificados UNE-EN 12320 CEN 5, Sold Secure Gold o Diamond, SRA y ART, este cilindro suele acompañarse de arcos de acero cementado o aleación de carburo de boro y doble bloqueo por bolas."
+      ],
+      "bullets": [
+        "Protección climática extrema: combina a la perfección con cuerpos sellados IP65 o IP67 y acero inoxidable AISI 316.",
+        "Barrera antitaladro frontal: el primer disco suele ser de acero endurecido libre de giro para desviar la broca.",
+        "Mantenimiento mínimo: basta una gota de lubricante seco de grafito líquido o PTFE sin resinas una vez al año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el tipo de llave adecuado según el nivel de riesgo",
+    "paragraphs": [
+      "Para taquillas de gimnasio, equipaje TSA007 o consignas vigiladas, un candado de serreta o combinación de calidad resulta suficiente y cómodo. Si vas a asegurar una persiana o cortina metálica de comercio, un trastero comunitario o un furgón de reparto, descarta la serreta básica y la llave tubular de 7 pines estándar: prioriza un buen cilindro multipunto con barra lateral o, idealmente, un cilindro de discos giratorios.",
+      "Verifica siempre el conjunto completo más allá del bocallave. El mejor cilindro de puntos o discos pierde utilidad si va montado sobre un cuerpo estrecho con lengüeta de muelle o un arco fino cortable con cizalla manual. Exige doble bloqueo por bolas, arco mínimo de 10 a 12 mm endurecido y retención de llave."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una llave de puntos es siempre más segura que una de serreta?",
+      "answer": "No automáticamente. Un cilindro de puntos económico con tolerancias holgadas y pitones rectos ofrece menos resistencia que una buena llave de serreta con cinco o seis contrapitones antiganzúa tipo spool. La ventaja real de la llave de puntos aparece en gamas medias y altas con múltiples filas de pitones, pernos telescópicos y elementos móviles."
+    },
+    {
+      "question": "¿Por qué ya casi no se ven candados de alta seguridad con llave tubular?",
+      "answer": "Porque la estandarización en 7 u 8 pitones circulares facilitó la fabricación masiva de ganzúas tubulares autoajustables que decodifican el cilindro con un simple movimiento oscilante. Por ello, las certificaciones exigentes como Sold Secure Gold o UNE-EN 12320 CEN 5 priorizan cilindros de discos o multipunto de alta precisión."
+    },
+    {
+      "question": "¿Qué llave aguanta mejor la lluvia, el polvo y la salinidad marina?",
+      "answer": "La llave de cilindro de discos giratorios, seguida por la de serreta con muelles inoxidables y tapa guardapolvo. Como los discos no dependen de resortes diminutos para regresar a su posición, resisten mucho mejor el salitre, el hielo y la humedad que los conductos estrechos de una cerradura multipunto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-alta-seguridad-exterior",
+    "mejores-candados-impermeables-lluvia-antioxido",
+    "abus-granit-37-55",
+    "candados-master-lock-modelos-gamas"
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": 32,
+  "slug": "candados-ifam-modelos-gamas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "candados-anticizalla-negocios-persianas",
+  "title": "Mejores Candados IFAM: Gamas y Modelos en Amazon",
+  "metaDescription": "Guía completa de candados IFAM: comparamos IFAM H80 Monoblock, IFAM H60 Monoblock y sus gamas reales en Amazon para acertar en tu compra.",
+  "primaryKeyword": "mejores candados ifam modelos",
+  "secondaryKeywords": [
+    "candados ifam",
+    "ifam amazon",
+    "ifam h80 monoblock",
+    "ifam h60 monoblock",
+    "ifam serie k50"
+  ],
+  "searchIntentSummary": "Guía comercial de catálogo, gamas y mejores modelos de la marca IFAM en Amazon",
+  "amazonBrandsModels": [
+    "IFAM H80 Monoblock",
+    "IFAM H60 Monoblock",
+    "IFAM Serie K50",
+    "IFAM Armoured"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "8 - 12 mm",
+    "materialAlloy": "Acero cementado / Latón acorazado / Latón macizo",
+    "securityRating": "Alta seguridad comercial / Anticizalla y antitaladro",
+    "weatherRating": "Cromado / Niquelado anticorrosión",
+    "mechanismType": "Pasador giratorio horizontal, pines de seguridad y llave reversible"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "12 min de lectura",
+  "wordCount": 2346,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El IFAM H80 Monoblock lidera el catálogo de IFAM para persianas y cortinas metálicas gracias a su bloque macizo de acero cementado de 80 mm y pasador giratorio anticorte de 12 mm. Para cierres estrechos encaja mejor el IFAM H60 Monoblock; la gama IFAM Armoured blinda portones con cadena y la IFAM Serie K50 cubre usos diarios en latón macizo.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales gamas y modelos IFAM en Amazon",
+    "headers": [
+      "Modelo",
+      "Arco / Pasador",
+      "Cuerpo",
+      "Protección clave",
+      "Uso ideal",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "IFAM H80 Monoblock",
+        "12 mm giratorio",
+        "Acero cementado 80 mm",
+        "Anticizalla y placa antitaladro",
+        "Persianas comerciales",
+        "42-58 €"
+      ],
+      [
+        "IFAM H60 Monoblock",
+        "10 mm giratorio",
+        "Acero cementado 60 mm",
+        "Formato compacto blindado",
+        "Cierres estrechos y rejas",
+        "32-44 €"
+      ],
+      [
+        "IFAM Armoured",
+        "10-12 mm giratorio",
+        "Latón + coraza cementada",
+        "Doble defensa taladro y corte",
+        "Furgonetas y cadenas",
+        "28-40 €"
+      ],
+      [
+        "IFAM Serie K50",
+        "8 mm cementado",
+        "Latón macizo 50 mm",
+        "Doble enganche y 5 pines",
+        "Taquillas, verjas y trasteros",
+        "10-16 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "IFAM H80 Monoblock",
+      "badge": "Estándar para Persianas",
+      "bestFor": "Persianas comerciales y naves industriales",
+      "shackleSpec": "12 mm pasador horizontal giratorio de acero cementado",
+      "securitySpec": "Cuerpo monobloque anticizalla · Cilindro con disco antitaladro",
+      "priceRange": "42 - 58 €",
+      "keySpecs": [
+        "Bloque macizo de acero cementado de 80 mm",
+        "Pasador recto giratorio antisierra de 12 mm",
+        "Llave de seguridad reversible y disco antitaladro"
+      ],
+      "pros": [
+        "Prácticamente inaccesible para mordazas de cizalla",
+        "Pasador giratorio que gira sobre la hoja de sierra",
+        "Llave retenida en posición abierta en usos comerciales"
+      ],
+      "cons": [
+        "Peso elevado cercano a 1 kg",
+        "Requiere hueco de anclaje ancho para 80 mm"
+      ],
+      "analysis": "El IFAM H80 Monoblock es uno de los candados más instalados en comercios a pie de calle en España y Latinoamérica por su combinación de masa metálica y geometría anticizalla. Su cuerpo rectangular de 80 mm está mecanizado en un bloque macizo de acero cementado con acabado niquelado resistente a la intemperie, dejando únicamente un canal inferior estrecho por donde atraviesa la argolla o el anclaje de suelo de la persiana metálica. En lugar de un grillete curvo expuesto, cierra mediante un pasador recto de acero endurecido de 12 mm que gira libremente sobre su eje: si un intruso intenta atacarlo con sierra manual, el cilindro rota con el movimiento de la hoja impidiendo el avance del corte. Incorpora cilindro de llave plana de puntos protegido frontalmente por un disco giratorio antitaladro y cinco llaves de serie. Es la opción recomendada cuando la cortina metálica dispone de cajetín o anclaje amplio y necesitas disuasión física inmediata ante herramientas manuales y ataques nocturnos por apalancamiento.",
+      "queryES": "IFAM H80 Monoblock candado persiana",
+      "queryUS": "IFAM H80 Monoblock padlock"
+    },
+    {
+      "name": "IFAM H60 Monoblock",
+      "badge": "Mejor Monoblock Compacto",
+      "bestFor": "Cierres estrechos, puertas enrollables y furgonetas",
+      "shackleSpec": "10 mm pasador recto giratorio de acero endurecido",
+      "securitySpec": "Cuerpo acero cementado 60 mm · Antitaladro",
+      "priceRange": "32 - 44 €",
+      "keySpecs": [
+        "Ancho reducido de 60 mm para pletinas ajustadas",
+        "Pasador anticorte de 10 mm endurecido",
+        "Protección frontal frente a brocas"
+      ],
+      "pros": [
+        "Cabe en anclajes de suelo donde el H80 choca",
+        "Mantiene arquitectura monobloque anticizalla",
+        "Manejo más ágil y ligero en aperturas frecuentes"
+      ],
+      "cons": [
+        "Menor masa frente a radial que la versión de 80 mm",
+        "Pasador de 10 mm algo más fino que en el H80"
+      ],
+      "analysis": "Cuando el anclaje de una persiana metálica, un portón abatible o una caja de cerradura en furgoneta no deja espacio lateral para un bloque de 80 mm, el IFAM H60 Monoblock traslada la misma filosofía constructiva a una talla compacta de 60 mm. Mantiene el cuerpo macizo de acero cementado con tratamiento anticorrosión y el cierre horizontal mediante barra giratoria de 10 mm en acero endurecido, evitando dejar arcos sobresalientes que puedan ser atrapados por una cizalla o apalancados con barra de uña. El acceso al rotor incorpora igualmente defensa antitaladro y llaves reversibles cómodas de manipular incluso con poca iluminación en horario de apertura o cierre comercial. Su menor peso también reduce los golpes secos sobre la chapa de la cortina al subir o bajar el paño metálico. Frente a un candado tradicional de arco descubierto en el mismo rango de precio, el H60 multiplica la protección en puntos de anclaje estrechos y cierres abatibles con poco margen lateral.",
+      "queryES": "IFAM H60 Monoblock candado",
+      "queryUS": "IFAM H60 Monoblock padlock"
+    },
+    {
+      "name": "IFAM Armoured",
+      "badge": "Mejor Blindado Versátil",
+      "bestFor": "Cadenas gruesas, contenedores y portones",
+      "shackleSpec": "10 a 12 mm pasador giratorio acero cementado",
+      "securitySpec": "Núcleo latón acorazado en acero cementado",
+      "priceRange": "28 - 40 €",
+      "keySpecs": [
+        "Doble capa: núcleo de latón y blindaje exterior de acero",
+        "Disponible en tallas de 60, 70, 80 y 90 mm",
+        "Pasador horizontal giratorio anticorte"
+      ],
+      "pros": [
+        "Excelente equilibrio entre precio y blindaje",
+        "Núcleo de latón resistente al agarrotamiento",
+        "Apto para abrazar eslabones de cadena cementada"
+      ],
+      "cons": [
+        "Menor dureza integral que la serie H maciza",
+        "Acabado cromado requiere secado en costa extrema"
+      ],
+      "analysis": "La serie IFAM Armoured (habitualmente conocida como gama acorazada o blindada en tallas de 60 a 90 mm) ocupa el escalón intermedio perfecto entre un candado clásico de latón y un monobloque macizo de acero puro. Su ingeniería combina un cuerpo interno de latón macizo —apreciado por su estabilidad mecánica y suavidad de deslizamiento sin gripajes— envuelto por una camisa o coraza exterior de acero cementado de alto espesor que absorbe golpes de martillo, intentos de corte y taladrado lateral. El cierre horizontal emplea un pasador recto giratorio de acero endurecido protegido por los hombros laterales de la armadura, lo que lo hace muy polivalente tanto para persianas comerciales de riesgo medio como para unir cadenas cementadas en almacenes, motos, remolques o contenedores de obra. Además, protege el bombín mediante placa antitaladro y ofrece una alternativa más asequible y manejable cuando necesitas equipar varias persianas o portones simultáneamente sin sacrificar protección frontal frente a ataques directos.",
+      "queryES": "IFAM Armoured candado acorazado",
+      "queryUS": "IFAM Armoured padlock"
+    },
+    {
+      "name": "IFAM Serie K50",
+      "badge": "Clásico Diario en Latón",
+      "bestFor": "Taquillas, cuadros técnicos y trasteros interiores",
+      "shackleSpec": "8 mm acero cementado doble enganche",
+      "securitySpec": "Cuerpo latón macizo 50 mm · 5 pitones",
+      "priceRange": "10 - 16 €",
+      "keySpecs": [
+        "Cuerpo extruido de latón macizo con aristas biseladas",
+        "Arco de acero cementado de 8 mm con doble retención",
+        "Cilindro de 5 pitones y muelles inoxidables"
+      ],
+      "pros": [
+        "Precio muy económico con calidad de fabricación fiable",
+        "Latón resistente a humedad moderada sin descascarillarse",
+        "Disponible en versiones de arco largo e igualamiento"
+      ],
+      "cons": [
+        "Grillete expuesto vulnerable a cizallas medianas",
+        "Sin escudo antitaladro de gama alta"
+      ],
+      "analysis": "La Serie K de IFAM es la línea tradicional de latón macizo más reconocible del fabricante vasco en ferreterías y catálogos profesionales, siendo el IFAM Serie K50 la talla más equilibrada para uso polivalente. Su cuerpo de 50 mm está extruido en latón macizo resistente al desgaste, mientras el arco de acero cementado de 8 mm bloquea por ambos lados para resistir tirones superiores a los de candados básicos con lengüeta simple de muelle. Internamente equipa un cilindro de 5 pitones con muelles de acero inoxidable, detalle clave para evitar que el rotor quede trabado tras meses de servicio en vestuarios húmedos, cuartos de contadores o cobertizos protegidos. Aunque no debe emplearse en persianas exteriores expuestas a cizalla o radial (amoladora), su versión estándar y sus variantes de arco largo o llave igualada funcionan con enorme fiabilidad en taquillas, casilleros industriales, cajas eléctricas, armarios de comunidad y trasteros interiores bien iluminados.",
+      "queryES": "IFAM Serie K50 candado laton",
+      "queryUS": "IFAM K50 brass padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gamas-principales-ifam",
+      "heading": "Estructura del catálogo IFAM: serie H, Armoured, Serie K y candados especiales",
+      "level": 2,
+      "paragraphs": [
+        "El fabricante español IFAM ha consolidado su catálogo en torno a aplicaciones muy concretas de cerrajería comercial y residencial. Mientras las líneas Serie K y Serie TF cubren las necesidades cotidianas en latón extruido o acero laminado, el peso específico de la marca en seguridad física recae sobre los candados rectangulares horizontales de las gamas Armoured y Serie H Monoblock.",
+        "Comprender esta jerarquía ayuda a evitar fallos habituales en la compra: un local con persiana o cortina metálica a pie de calle exige siempre un pasador recto oculto tipo H80 o H60, nunca un candado de latón de arco visto aunque tenga cuerpo de 50 o 60 mm. Del mismo modo, IFAM comercializa líneas específicas con código TSA007 para equipaje aéreo y modelos dieléctricos no conductores para consignación industrial OSHA LOTO, que cumplen normativas distintas a la protección antirrobo."
+      ],
+      "bullets": [
+        "Serie H Monoblock (H60, H70, H80, H90): bloques macizos de acero cementado con pasador giratorio de 10 a 12 mm.",
+        "Serie Armoured: núcleo de latón revestido con blindaje exterior de acero endurecido para equilibrio coste-resistencia.",
+        "Serie K (K20 a K60): latón macizo con arco cementado y muelles inoxidables para interiores, taquillas y verjas suaves.",
+        "Líneas técnicas auxiliares: candados marinos inoxidables, combinación numérica, TSA007 y bloqueo de seguridad laboral OSHA LOTO."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "En persianas comerciales con anclaje al suelo, verifica siempre la distancia libre de la cazoleta antes de elegir entre IFAM H80 e IFAM H60: muchos cajetines antiguos solo admiten cuerpos de hasta 65 mm de anchura."
+      }
+    },
+    {
+      "id": "arquitectura-monoblock-vs-arco",
+      "heading": "Por qué el pasador giratorio de IFAM frena cizallas y sierras mejor que un arco curvo",
+      "level": 2,
+      "paragraphs": [
+        "La principal ventaja táctica de los modelos IFAM H80, H60 y Armoured frente a un candado tradicional radica en la ausencia de cuello curvo libre. Al quedar el pasador horizontal alojado entre dos hombros macizos de acero cementado, la abertura útil se reduce a la anchura justa de la pletina o del eslabón de la cadena, bloqueando el acceso a las mandíbulas de una cizalla de 600 o 900 mm.",
+        "Además, el pasador recto está templado para ofrecer alta dureza superficial y montado de forma flotante para girar sobre su eje longitudinal. Si se intenta atacar con una sierra para metales, la fricción hace rotar la barra cilíndrica e impide profundizar el corte, obligando al atacante a recurrir a una radial o amoladora ruidosa que dispara las alarmas acústicas del vecindario."
+      ],
+      "bullets": [
+        "Mínima exposición del elemento de cierre dentro del canal inferior del cuerpo.",
+        "Rotación libre del pasador de 10 a 12 mm para neutralizar sierras de arco manuales.",
+        "Discos frontales libres sobre el bocallave que giran al contacto con brocas de acero rápido.",
+        "Retención de llave en apertura disponible en configuraciones comerciales para impedir olvidos al cerrar."
+      ]
+    },
+    {
+      "id": "resistencia-corrosion-y-normativas",
+      "heading": "Acabados, corrosión en exterior y homologaciones de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar candados en fachadas comerciales expuestas al tráfico urbano, la lluvia o la humedad nocturna del pavimento, la corrosión del cilindro es tan crítica como la resistencia al corte. IFAM emplea baños niquelados y cromados sobre sus bloques de acero cementado para retardar la oxidación superficial, combinados con mecanismos interiores protegidos frente al agarrotamiento.",
+        "Cuando necesites respaldar la instalación ante un seguro comercial, revisa siempre que el conjunto completo —candado, anclaje al suelo y pletina soldada— cumpla con los requisitos exigidos en tu póliza, habitualmente alineados con grados 3 o 4 de la norma UNE-EN 12320 o equivalentes en resistencia mecánica. En zonas costeras muy salinas conviene complementar el blindaje con limpieza semestral y tapas abatibles en los cajetines del suelo para evitar charcos permanentes."
+      ],
+      "bullets": [
+        "Baño niquelado de alta adherencia en cuerpos Monoblock H60 y H80.",
+        "Latón extruido y muelles inoxidables en la Serie K50 para ambientes húmedos no salinos.",
+        "Compatibilidad con amaestramientos e igualamientos de llave para cadenas de tiendas con múltiples persianas.",
+        "Evita instalar un monobloque directamente sobre el asfalto sin drenaje: el barro bloquea el disco antitaladro."
+      ]
+    },
+    {
+      "id": "instalacion-anclajes-persianas",
+      "heading": "Errores frecuentes al montar un candado IFAM en persianas y furgonetas",
+      "level": 2,
+      "paragraphs": [
+        "De poco sirve invertir en un IFAM H80 Monoblock si la orejeta soldada a la lama inferior de la persiana metálica es chapa fina de 3 mm o si el anclaje al suelo está fijado con tacos de plástico sobre baldosa hueca. En muchos robos rápidos, los atacantes ignoran el cuerpo del candado y arrancan la hembrilla con una pata de cabra aprovechando holguras excesivas.",
+        "Para obtener el máximo rendimiento del catálogo IFAM, acompaña siempre el candado con una pletina de acero macizo de al menos 8 mm de espesor o un anclaje empotrado de acero cementado con cazoleta protectora. Si proteges una furgoneta de reparto, instala el H60 o Armoured sobre una cerradura tipo cerrojo de placa fija con tornillería pasante interior."
+      ],
+      "bullets": [
+        "Comprueba el diámetro de paso: 12 mm en el H80 exige orificio de al menos 13 a 14 mm para cierre suave.",
+        "Instala doble punto de cierre (izquierda y derecha) en cortinas metálicas anchas de más de 2,5 metros.",
+        "Asegura una holgura inferior a 3 mm entre el canal del candado y la pletina para impedir cuñas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir el candado IFAM adecuado en Amazon",
+    "paragraphs": [
+      "El primer filtro para acertar con IFAM es el tipo de soporte. Si vas a proteger la persiana metálica de un local, un almacén o un garaje comercial a pie de calle, descarta los candados de arco visto y ve directo a la arquitectura monobloque horizontal: elige el IFAM H80 Monoblock si el anclaje permite 80 mm de anchura y requiere un pasador de 12 mm, o baja al IFAM H60 Monoblock cuando el cajetín de suelo o el herraje de la puerta sea estrecho.",
+      "Para unir cadenas cementadas en verjas, motocicletas o portones metálicos con presupuesto ajustado, la gama IFAM Armoured ofrece una defensa muy competitiva gracias a su camisa de acero cementado sobre núcleo de latón, resistiendo mucho mejor los golpes y cortes que un candado de latón desnudo. En cambio, reserva el IFAM Serie K50 para taquillas, casilleros, cajas de herramientas y accesos interiores de riesgo bajo o medio.",
+      "Antes de confirmar el pedido en Amazon, revisa si necesitas varios candados con la misma llave (llave igualada) para no cargar con un manojo pesado al abrir el negocio cada mañana, comprueba las medidas exactas del cajetín de suelo y aplica lubricante seco de PTFE en el bocallave dos veces al año para garantizar una vida útil prolongada sin atascos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre IFAM H80 Monoblock e IFAM Armoured?",
+      "answer": "El IFAM H80 está mecanizado íntegramente en un bloque macizo de acero cementado con pasador de 12 mm, ofreciendo mayor masa y tenacidad frente a palancas y corte; el IFAM Armoured utiliza un núcleo interno de latón envuelto por una coraza exterior de acero endurecido, resultando más ligero y económico."
+    },
+    {
+      "question": "¿Cabe el IFAM H80 Monoblock en cualquier anclaje de persiana metálica?",
+      "answer": "No siempre. Necesitas comprobar tanto el ancho libre del cajetín (mínimo 82-85 mm) como el diámetro del orificio de la orejeta (mínimo 13 mm para el pasador de 12 mm). Si el espacio es menor, la alternativa directa es el IFAM H60 Monoblock."
+    },
+    {
+      "question": "¿Los candados IFAM incluyen copias de llaves?",
+      "answer": "Sí. Las series H80, H60 y Armoured suelen entregarse con entre 3 y 5 llaves de seguridad reversibles según lote y distribuidor, mientras la Serie K50 incluye normalmente 2 o 3 llaves estándar de serreta."
+    },
+    {
+      "question": "¿Puedo usar el IFAM Serie K50 en un trastero exterior bajo lluvia directa?",
+      "answer": "Resiste humedad moderada gracias a su cuerpo de latón y muelles inoxidables, pero su arco de 8 mm descubierto es vulnerable a cizallas medianas y el bocallave sin tapa puede acumular suciedad. En exteriores expuestos de riesgo alto es mejor optar por un monobloque o un candado estanco de arco protegido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-anticizalla-persianas-comerciales",
+    "mejores-candados-furgonetas-reparto-arco-oculto",
+    "candado-monoblock-vs-diskus-persianas",
+    "como-proteger-persiana-metalica-local-comercial"
+  ]
+}

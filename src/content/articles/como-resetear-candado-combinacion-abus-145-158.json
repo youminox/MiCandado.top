@@ -1,0 +1,198 @@
+{
+  "id": 219,
+  "slug": "como-resetear-candado-combinacion-abus-145-158",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Cómo Programar la Clave de Candados ABUS 145 y 158",
+  "metaDescription": "Guía práctica sobre como cambiar combinacion candado abus 145 158: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "como cambiar combinacion candado abus 145 158",
+  "secondaryKeywords": [
+    "como cambiar combinacion candado abus 145 158",
+    "guia candados",
+    "seguridad fisica",
+    "abus 158/50"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como cambiar combinacion candado abus 145 158",
+  "amazonBrandsModels": [
+    "ABUS 158/50"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6 mm (145/40) / 8 mm (158/50)",
+    "materialAlloy": "Aluminio anodizado (145) / Zinc fundido (158)",
+    "securityRating": "Nivel ABUS 4/10 (145) y 5/10 (158)",
+    "weatherRating": "Interior vestuario (145) / Exterior cubierto (158)",
+    "mechanismType": "4 diales reprogramables (arco vs tornillo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1620,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque parecen hermanos, el procedimiento para cambiar combinación candado ABUS 145 y 158 es distinto: en el ABUS 145 se gira el arco abierto 180° y se presiona hacia abajo mientras marcas los diales; en el ABUS 158 debes girar 90° un tornillo lateral o inferior de reseteo con una moneda o destornillador plano.",
+  "comparisonTable": {
+    "caption": "Comparativa mecánica y método de programación entre la serie ABUS 145 y la serie ABUS 158",
+    "headers": [
+      "Característica técnica",
+      "ABUS 145 (ej. 145/30 y 145/40)",
+      "ABUS 158 (ej. 158/40 y 158/50)",
+      "ABUS 158KC (con llave maestra)"
+    ],
+    "rows": [
+      [
+        "Material del cuerpo",
+        "Aluminio anodizado ligero",
+        "Zinc fundido macizo (Zamak)",
+        "Zinc fundido macizo (Zamak)"
+      ],
+      [
+        "Diámetro del arco",
+        "5 mm (145/30) / 6 mm (145/40)",
+        "6 mm (158/40) / 8 mm (158/50)",
+        "8 mm acero endurecido"
+      ],
+      [
+        "Sistema de bloqueo",
+        "Lengüeta simple con muelle",
+        "Doble enganche en acero templado",
+        "Doble enganche en acero templado"
+      ],
+      [
+        "Método de reseteo",
+        "Giro de arco 180° + presión vertical",
+        "Tornillo de reseteo 90° con herramienta",
+        "Tornillo 90° o llave maestra KC"
+      ],
+      [
+        "Uso recomendado",
+        "Taquillas de gimnasio y mochilas",
+        "Cobertizos ligeros, vestuarios y cajas",
+        "Colegios, empresas y flotas de casilleros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS 158/50",
+      "badge": "Combinación Reforzada",
+      "bestFor": "Casilleros metálicos amplios, cajas de herramientas, trasteros interiores y cancelas bajo techo",
+      "shackleSpec": "Arco de acero cementado de 8 mm (luz horizontal 25–26 mm, vertical 33–34 mm)",
+      "securitySpec": "Nivel ABUS 5/10 / Doble enganche / 4 diales reprogramables (10.000 códigos)",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Cuerpo sólido de zinc inyectado de 52 mm de ancho resistente a golpes",
+        "Arco de acero endurecido de 8 mm con doble bloqueo mecánico frente a tracción y cuñas",
+        "Cambio de combinación seguro mediante ranura de reseteo accionada con destornillador o moneda",
+        "Disponible también en variante arco alto (HB) y arco protegido (158CS/50)"
+      ],
+      "pros": [
+        "Evita reseteos accidentales porque requiere girar explícitamente el tornillo inferior",
+        "El doble enganche y los 8 mm de arco superan ampliamente a los candados de aluminio de taquilla",
+        "Ruedas numéricas anchas con clics precisos fáciles de leer incluso con poca luz"
+      ],
+      "cons": [
+        "Con arco de 8 mm no cabe en los ojales estrechos de muchas taquillas estándar de gimnasio",
+        "Necesitas una moneda o destornillador plano para reprogramar la clave"
+      ],
+      "analysis": "El ABUS 158/50 resuelve una de las mayores frustraciones al buscar como cambiar combinacion candado abus 145 158: la fragilidad del reseteo accidental. Mientras los modelos ligeros pueden desprogramarse si alguien aprieta y gira el arco sin querer estando abierto, el 158/50 aísla la programación detrás de un tornillo oculto en la base del cuerpo que gira 90 grados con ayuda de una moneda. Sumado a su cuerpo de zinc fundido de 52 mm y a su arco de 8 mm con doble bloqueo, es el salto lógico cuando una taquilla o un cobertizo necesita más resistencia física sin depender de llaves.",
+      "queryES": "ABUS 158/50 candado combinacion",
+      "queryUS": "ABUS 158/50 combination padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-abus-145",
+      "heading": "Procedimiento exacto para programar el ABUS 145 (sin herramientas)",
+      "level": 2,
+      "paragraphs": [
+        "La gama ABUS 145 (tallas 145/20, 145/30 y 145/40, con 3 o 4 diales de colores anodizados) utiliza el propio arco como llave mecánica de programación. De fábrica llega configurado en 0-0-0 o 0-0-0-0 alineado con la muesca lateral de la carcasa. Antes de tocar nada, comprueba con el pulgar que las cifras están perfectamente centradas en la línea de lectura y tira del arco hacia arriba para abrirlo.",
+        "Con el candado abierto, gira el arco 180 grados (en algunos lotes antiguos el tope está a 90 grados) hasta que la pestaña corta del grillete coincida con la hendidura de la parte superior del cuerpo. Presiona el arco firmemente hacia abajo y mantenlo hundido sin soltarlo mientras giras las ruedas una a una hasta tu nueva combinación. Solo cuando todas las cifras estén bien alineadas, suelta el arco para que vuelva por su muelle, gíralo a su posición normal y cierra el candado."
+      ],
+      "bullets": [
+        "Paso 1: Marca la clave actual (0000 de fábrica) y tira del arco para abrir.",
+        "Paso 2: Gira el arco 180° hasta alinear el rebaje del cuerpo y empújalo hacia abajo hasta el fondo.",
+        "Paso 3: Manteniendo la presión constante hacia abajo, selecciona los 3 o 4 dígitos nuevos.",
+        "Paso 4: Suelta el arco, devuélvelo a su orientación original y comprueba la apertura dos veces antes de colgarlo."
+      ]
+    },
+    {
+      "id": "paso-a-paso-abus-158",
+      "heading": "Cómo cambiar la combinación en el ABUS 158 (mecanismo por tornillo)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del 145, intentar presionar el arco girado en un ABUS 158/40 o 158/50 no sirve de nada y puede forzar los muelles internos. En esta serie de cuerpo pesado de zinc fundido, la leva de reprogramación se encuentra en la cara inferior o en un lateral del cuerpo bajo forma de ranura metálica ranurada para destornillador plano o moneda fina.",
+        "Abre el candado con su combinación vigente (0-0-0-0 de serie en los modelos de 4 ruedas o cinco ceros en el 158/65). Manteniendo el arco abierto, introduce la punta de un destornillador plano en la ranura de reseteo y gírala 90 grados en el sentido indicado por la flecha (habitualmente sentido horario) hasta hacer tope suave. Con la ranura bloqueada en posición de programación, ajusta los diales a tu nuevo código y, por último, devuelve el tornillo otros 90 grados a su posición inicial para fijar las muescas internas."
+      ],
+      "bullets": [
+        "Si el tornillo ofrece resistencia al intentar girarlo 90°, comprueba que el código actual está bien centrado y el arco completamente levantado.",
+        "Asegúrate de girar el tornillo hasta el tope completo de 90° antes de mover las ruedas; un giro incompleto puede desplazar un dial.",
+        "Devuelve la ranura a su ángulo original antes de bajar el arco."
+      ],
+      "callout": {
+        "label": "Regla de Oro Antes de Cerrar",
+        "text": "Prueba siempre tu nueva clave con el candado en la mano, abierto y descolgado: cierra el arco en vacío, desordena todas las ruedas, vuelve a marcar el código nuevo y verifica que abre suavemente antes de ponerlo en tu taquilla o casillero."
+      }
+    },
+    {
+      "id": "errores-que-bloquean-el-candado",
+      "heading": "Los tres fallos que dejan el candado bloqueado con una clave desconocida",
+      "level": 2,
+      "paragraphs": [
+        "El incidente número uno al buscar como cambiar combinacion candado abus 145 158 ocurre por soltar la presión del arco en el ABUS 145 mientras se gira la última rueda. Al relajarse el muelle a mitad del proceso, los discos internos enganchan una cifra adyacente (por ejemplo, un 4 en lugar de un 5, o un 9 en lugar de un 0) sin que el usuario lo note hasta que cierra el candado en la taquilla del gimnasio.",
+        "El segundo error consiste en no alinear visualmente la línea de referencia del chasis al marcar la clave nueva. Muchas personas leen los números desde arriba en diagonal y dejan la cifra desplazada medio paso. El tercer fallo afecta al ABUS 158 cuando se intenta forzar el cierre del arco sin haber devuelto el tornillo de reseteo a su posición de reposo."
+      ],
+      "bullets": [
+        "Si fallaste al programar un ABUS 145, prueba primero variaciones de ±1 dígito en cada rueda (especialmente en la última que tocaste).",
+        "Evita claves evidentes como 1234, 1111 o años de nacimiento (1980–2010), que son las primeras que se prueban al tacto.",
+        "No cierres nunca el candado con un código recién programado sin haberlo abierto de nuevo al aire libre."
+      ]
+    },
+    {
+      "id": "recuperacion-y-version-llave-maestra",
+      "heading": "¿Se puede recuperar la combinación si la olvidaste? El caso del ABUS 158KC",
+      "level": 2,
+      "paragraphs": [
+        "En los modelos estándar ABUS 145 y ABUS 158 sin bocallave no existe botón secreto de fábrica ni código maestro universal para recuperar una clave olvidada. Si el candado quedó cerrado fuera del casillero, puedes recorrer de forma metódica las combinaciones posibles (en un 3 diales toma unos 15 minutos; en un 4 diales de 10.000 combinaciones resulta mucho más lento salvo que recuerdes dos o tres cifras aproximadas).",
+        "Para colegios, gimnasios corporativos o instalaciones con decenas de taquillas asignadas a usuarios cambiantes, ABUS fabrica la variante específica 158KC (Key Control). Este modelo incorpora en la parte posterior o inferior una cerradura de llave maestra administrativa: si un socio o alumno olvida su clave, el responsable inserta la llave maestra, gira el bombillo para abrir el candado y lee la combinación vigente mediante los pines traseros sin necesidad de cortar el arco con cizalla."
+      ],
+      "bullets": [
+        "Guarda la combinación nueva en una nota cifrada del móvil en el mismo instante en que termines de programarla.",
+        "Si gestionas vestuarios colectivos, exige versiones KC con llave de control para evitar destruir candados cada trimestre.",
+        "Comprueba el diámetro del pasador de tu taquilla: usa el 145/40 (6 mm) para casilleros estrechos y reserva el 158/50 (8 mm) para herrajes más gruesos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo elegir: ABUS 145 o ABUS 158",
+    "paragraphs": [
+      "Elige la serie ABUS 145 (en especial el 145/40 de 4 diales) si buscas un candado ligero en aluminio anodizado para llevar cada día en la mochila al gimnasio o a la piscina, donde el arco de 6 mm entra sin rozar en cualquier taquilla estándar y valoras no depender de herramientas para cambiar la clave.",
+      "Da el salto al ABUS 158/50 si el candado va a permanecer fijo en un armario metálico de trabajo, una caja de herramientas o un cobertizo cubierto. Su cuerpo macizo de zinc, su doble enganche y su sistema de reseteo por tornillo aportan mayor robustez mecánica y blindaje frente a manipulaciones accidentales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no gira el arco de mi ABUS 145 para poder cambiar el código?",
+      "answer": "Comprueba que estás marcando exactamente la combinación actual (0000 si es nuevo), tira completamente del arco hacia arriba y asegúrate de girarlo en el sentido correcto (180 grados en la mayoría de versiones actuales, aunque algunos lotes giran 90 grados) hasta que la punta corte con la ranura del chasis."
+    },
+    {
+      "question": "¿Puedo usar el ABUS 158/50 en la intemperie bajo lluvia directa?",
+      "answer": "El cuerpo de zinc fundido y el arco endurecido resisten mejor que un aluminio básico, pero los diales numéricos no son estancos ni llevan tapa guardapolvo. Funciona bien en exteriores bajo techado o porches; bajo lluvia directa y heladas conviene un candado específico impermeable."
+    },
+    {
+      "question": "¿Cuántas combinaciones reales tienen el ABUS 145/40 y el ABUS 158/50?",
+      "answer": "Al contar con 4 ruedas numeradas del 0 al 9, ambos modelos ofrecen exactamente 10.000 combinaciones distintas (del 0000 al 9999), diez veces más que los candados económicos de 3 ruedas (1.000 combinaciones)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

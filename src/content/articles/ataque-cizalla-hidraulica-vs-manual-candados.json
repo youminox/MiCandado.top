@@ -1,0 +1,204 @@
+{
+  "id": 154,
+  "slug": "ataque-cizalla-hidraulica-vs-manual-candados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-anticizalla-negocios-persianas",
+  "title": "Cómo Resisten los Candados Cizallas Manuales e Hidráulicas",
+  "metaDescription": "Guía práctica sobre ataque cizalla hidraulica vs manual candados: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "ataque cizalla hidraulica vs manual candados",
+  "secondaryKeywords": [
+    "ataque cizalla hidraulica vs manual candados",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit 37rk/70"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre ataque cizalla hidraulica vs manual candados",
+  "amazonBrandsModels": [
+    "ABUS Granit 37RK/70"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "12 - 16 mm (arco protegido)",
+    "materialAlloy": "Acero aleado cementado / Carburo de boro",
+    "securityRating": "UNE-EN 12320 CEN 4 - 6 / Sold Secure",
+    "weatherRating": "Black Granit / Electroforético industrial",
+    "mechanismType": "Arco extraíble con hombreras + cilindro de discos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1702,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un ataque cizalla hidraulica vs manual candados, las cizallas manuales dependen de la palanca humana (600–900 mm) y fallan frente a acero cementado de 11–14 mm; las hidráulicas multiplican la fuerza hasta 8–16 toneladas en formato compacto, obligando a usar arcos de 14 mm o más con hombreras blindadas y luz mínima.",
+  "comparisonTable": {
+    "caption": "Comportamiento real de los candados frente a cizallas manuales y cizallas hidráulicas",
+    "headers": [
+      "Herramienta de ataque",
+      "Fuerza típica en mordaza",
+      "Apertura máxima habitual",
+      "Límite real de corte",
+      "Defensa técnica eficaz",
+      "Grado CEN objetivo"
+    ],
+    "rows": [
+      [
+        "Tenaza / Cizalla de mano (450 mm)",
+        "15 - 25 kN",
+        "8 - 10 mm",
+        "Latón y acero blando <= 8 mm",
+        "Arco >= 8 mm al boro o cementado",
+        "CEN 3"
+      ],
+      [
+        "Cizalla manual de brazo largo (900 mm)",
+        "40 - 65 kN",
+        "12 - 14 mm",
+        "Acero templado <= 10-11 mm",
+        "Acero cementado >= 12 mm + apoyo al suelo",
+        "CEN 4"
+      ],
+      [
+        "Cizalla hidráulica manual compacta",
+        "80 - 120 kN (8-12 t)",
+        "14 - 16 mm",
+        "Acero cementado hasta 12-13 mm",
+        "Arco >= 14 mm con hombreras altas",
+        "CEN 5"
+      ],
+      [
+        "Cortapernos hidráulico a batería (18V)",
+        "120 - 160 kN (12-16 t)",
+        "16 - 22 mm",
+        "Vence casi todo arco expuesto",
+        "Arco oculto / Monoblock sin luz lateral",
+        "CEN 5 - 6"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit 37RK/70",
+      "badge": "Blindaje Anticizalla CEN 5",
+      "bestFor": "Persianas metálicas comerciales, naves industriales, contenedores y cadenas de 12–14 mm",
+      "shackleSpec": "14 mm Ø acero aleado cementado · arco extraíble con hombreras",
+      "securitySpec": "UNE-EN 12320 CEN Grado 5 · ABUS Nivel 10",
+      "priceRange": "125 € – 165 €",
+      "keySpecs": [
+        "Arco extraíble de 14 mm en acero aleado cementado con doble bloqueo por bolas",
+        "Cuerpo macizo de 77 mm (~1,1 kg) con hombreras laterales que blindan el grillete",
+        "Cilindro de discos recodificable ABUS-Plus de carga superior con placa antitaladro"
+      ],
+      "pros": [
+        "Grosor de 14 mm con perfil protegido que bloquea físicamente la mordida de cizallas manuales y complica las hidráulicas pequeñas",
+        "Doble bloqueo por bolas que mantiene cerrado el arco incluso ante cortes parciales o tracción extrema",
+        "Cilindro ABUS-Plus RK recodificable para flotas y comercios sin sustituir el cuerpo de acero"
+      ],
+      "cons": [
+        "Peso superior a 1 kg y vástago de 14 mm incompatibles con portacandados domésticos finos",
+        "Inversión alta que exige acompañarlo de anclajes al suelo o cajetines de igual resistencia"
+      ],
+      "analysis": "El ABUS Granit 37RK/70 demuestra cómo se diseña un candado portátil para frustrar ataques con cizalla sin renunciar a la versatilidad de un grillete extraíble. En lugar de dejar la U expuesta al aire, su cuerpo de acero aleado cementado de 77 mm prolonga ambos flancos en forma de hombreras altas que cubren parte de los laterales del arco de 14 mm. Ese detalle geométrico es decisivo: aunque una cizalla manual de 900 mm o un cortapernos hidráulico compacto intenten posicionarse, las mandíbulas chocan contra la pared cementada del cuerpo y pierden el ángulo perpendicular limpio para morder la sección completa. Por debajo, la cementación profunda de 14 mm sitúa la resistencia de cizalladura por encima de los 100 kN que exige el grado CEN 5 de la norma UNE-EN 12320. Al abrirse, el grillete sale por completo facilitando el encaje en ojales estrechos de persianas o cortinas metálicas y cadenas macizas de 12 a 14 mm, mientras el bombín recodificable ABUS-Plus de carga superior impide extracción por tracción o ataques por bumping.",
+      "queryES": "ABUS Granit 37RK/70 candado",
+      "queryUS": "ABUS Granit 37RK/70 padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-corte-manual-vs-hidraulico",
+      "heading": "Física del corte: qué cambia entre una cizalla manual y una hidráulica",
+      "level": 2,
+      "paragraphs": [
+        "Para entender el ataque cizalla hidraulica vs manual candados hay que distinguir dos mecanismos distintos de deformación del acero. Una cizalla manual tradicional (llamada también tenaza cortafríos o napoleón en Latinoamérica) funciona como una palanca compuesta de doble articulación: el operario aplica su peso sobre mangos de 600 a 900 mm para multiplicar la fuerza en unas cuchillas de acero al cromo-vanadio. Si el arco del candado supera los 11 o 12 mm con dureza superficial por encima de 58 HRC, las cuchillas se mellan o el operario necesita apoyar un brazo contra el suelo para ganar par.",
+        "Una cizalla hidráulica sustituye la fuerza muscular limitada por un pistón de aceite impulsado por bomba manual o motor eléctrico de 18 V. Con una cabeza apenas más grande que el puño, concentra entre 8 y 16 toneladas de empuje continuo sobre un punto milimétrico, eliminando la necesidad de brazos largos o apoyos en el suelo y operando casi en silencio frente a la radial o amoladora."
+      ],
+      "bullets": [
+        "Cizalla manual: ruidosa al apoyarse, voluminosa para ocultar y limitada por la resistencia del brazo humano.",
+        "Cizalla hidráulica manual: compacta, silenciosa, capaz de generar 80–120 kN en espacios cerrados.",
+        "Límite de la mordaza: muchas cizallas hidráulicas portátiles económicas solo abren entre 14 y 18 mm entre cuchillas."
+      ]
+    },
+    {
+      "id": "como-se-defiende-un-candado-metalurgia-y-geometria",
+      "heading": "Metalurgia y geometría: por qué el diámetro no basta por sí solo",
+      "level": 2,
+      "paragraphs": [
+        "El primer error al comprar un candado anticizalla es mirar únicamente los milímetros del arco. Un grillete de 14 mm fabricado en acero de baja aleación sin cementar se aplasta y se corta con mucha menos presión que un arco de 12 mm de acero aleado cementado o carburo de boro. La norma UNE-EN 12320 mide exactamente esa resistencia real al corte aplicando cargas crecientes en laboratorio desde el grado CEN 1 hasta el CEN 6.",
+        "Sin embargo, frente a una cizalla hidráulica de 12 toneladas, incluso la mejor metalurgia de 12 mm termina cediendo si las cuchillas logran abrazar el acero en ángulo recto. Aquí entra la geometría defensiva: hombreras elevadas (shrouded shackle), cuerpos monoblock de paso recto o escudos circulares tipo Diskus eliminan el espacio libre necesario para que las mandíbulas abran y abracen el grillete."
+      ],
+      "bullets": [
+        "Hombreras blindadas: bloquean la entrada lateral de cuchillas anchas de cizalla hidráulica.",
+        "Luz mínima del arco: si al cerrar el candado apenas sobran 2 o 3 mm, no cabe la cabeza del cortapernos.",
+        "Doble bloqueo por bolas: impide que el cuerpo se abra por torsión incluso cuando una cuchilla muerde un lado."
+      ],
+      "callout": {
+        "label": "Dato Clave de Laboratorio",
+        "text": "Una cuchilla hidráulica necesita tanto espesor libre como diámetro del arco más su propia estructura de mordaza. Reducir la holgura de montaje y esconder el grillete tras hombreras o cajetines de acero frena más ataques hidráulicos que añadir dos milímetros extra a un arco largo al aire."
+      }
+    },
+    {
+      "id": "limites-de-la-cizalla-hidraulica-y-errores-instalacion",
+      "heading": "Dónde fracasan las cizallas hidráulicas y los errores al proteger persianas",
+      "level": 2,
+      "paragraphs": [
+        "Las cizallas hidráulicas tienen dos puntos débiles críticos que todo instalador debe aprovechar. El primero es la apertura máxima de su boca en C o de tijera: por encima de 14 mm de diámetro en acero muy duro, las unidades portátiles de 8 toneladas tienden a encasquillarse, deformar sus propias cuchillas o ni siquiera lograr encajar el arco entre los filos.",
+        "El segundo talón de Aquiles es el acceso físico en ángulo de 90 grados. En persianas o cortinas metálicas comerciales, instalar un anclaje al suelo con el candado colgando suelto permite al ladrón girar el candado y apoyar la boca hidráulica cómodamente. Si en su lugar se monta un cajetín protector soldado al pavimento o un candado de cuerpo cerrado embutido, la cabeza de la herramienta ni siquiera entra."
+      ],
+      "bullets": [
+        "Error 1: dejar el candado colgado al aire en cadenas flojas donde el eslabón se corta antes que el candado.",
+        "Error 2: usar portacandados planos sin cazoleta que exponen todo el arco a la boca de la cizalla.",
+        "Error 3: olvidar que el ataque silencioso con cizalla hidráulica es hoy más habitual en garajes que la radial."
+      ]
+    },
+    {
+      "id": "que-normativas-garantizan-resistencia-real",
+      "heading": "Normativas UNE-EN 12320, Sold Secure y SRA para verificar la resistencia",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier marca económica puede imprimir 'Anticizalla' o 'Heavy Duty' en un blíster sin someterse a ensayos mecánicos independientes. Para distinguir acero comercial real de marketing vacío, busca certificaciones auditadas: la norma europea UNE-EN 12320 (grados CEN 1 a 6), el sello británico Sold Secure (Silver, Gold y Diamond) o la homologación francesa SRA y holandesa ART en conjuntos antirrobo.",
+        "Un candado CEN 4 soporta fuerzas de corte muy superiores a cualquier tenaza manual de mano y resiste intentos breves con palancas largas, mientras que los grados CEN 5 y CEN 6 exigen secciones de 13 a 16 mm, diseño de arco protegido o cerrado y aceros cementados capaces de aguantar ataques sostenidos con herramientas pesadas."
+      ],
+      "bullets": [
+        "CEN 3: frena tenazas pequeñas y herramientas manuales básicas.",
+        "CEN 4: punto dulce para trasteros críticos, verjas y cadenas de 10 mm.",
+        "CEN 5 y CEN 6: estándar profesional para persianas comerciales, almacenes y contenedores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir candado anticizalla según el tipo de amenaza",
+    "paragraphs": [
+      "Para persianas comerciales a pie de calle, almacenes logísticos o naves donde el ladrón puede acudir equipado con cizalla larga o herramienta hidráulica compacta, apunta directamente a grado CEN 5 o CEN 6 con arco de 13 a 16 mm protegido por hombreras o bloque monoblock. Modelos como el ABUS Granit 37RK/70 ofrecen esa combinación junto a cilindro recodificable de discos.",
+      "Si el candado va sobre una cadena en un garaje o cancela residencial, asegúrate de que la cadena tenga al menos 12 mm de eslabón cuadrado cementado y quede tensa, lejos del suelo. Una cizalla manual necesita apoyar un mango en el pavimento para multiplicar la fuerza; mantener el cierre suspendido a media altura y sin holgura duplica su dificultad real."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puede una cizalla hidráulica cortar un candado de 14 mm de acero cementado?",
+      "answer": "Las unidades industriales pesadas de 16 toneladas con apertura suficiente pueden llegar a cizallarlo si el arco queda totalmente expuesto y logran morder en ángulo recto. Sin embargo, las cizallas hidráulicas compactas habituales de 8–10 toneladas suelen quedar bloqueadas por el diámetro de 14 mm unido a hombreras protectoras."
+    },
+    {
+      "question": "¿Es más difícil cortar un candado con radial o con cizalla hidráulica?",
+      "answer": "La radial con disco fino corta casi cualquier acero en cuestión de segundos o minutos si tiene acceso libre, pero genera un ruido estridente y chispas visibles. La cizalla hidráulica es casi silenciosa, por lo que proteger la geometría del arco contra su mordaza resulta prioritario en garajes y comercios."
+    },
+    {
+      "question": "¿Por qué los candados de arco oculto o monoblock resisten mejor la cizalla?",
+      "answer": "Porque sustituyen la clásica U expuesta por un pasador recto de acero endurecido encapsulado dentro del propio cuerpo macizo. Al no haber curva exterior ni luz libre, las cuchillas de la cizalla no encuentran punto donde agarrar."
+    },
+    {
+      "question": "¿Sirve el acero al boro frente a una cizalla hidráulica?",
+      "answer": "Ayuda mucho en diámetros medios (8 a 10 mm) frente a cizallas manuales gracias a su elevada dureza superficial, pero frente a presión hidráulica sostenida importa tanto el espesor total (13–16 mm) y la tenacidad del núcleo cementado para no partirse ni ceder."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-anticizalla-persianas-comerciales",
+    "mejores-candados-furgonetas-reparto-arco-oculto",
+    "abus-diskus-24ib-70-analisis",
+    "candados-ifam-modelos-gamas"
+  ]
+}

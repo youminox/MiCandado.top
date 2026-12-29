@@ -1,0 +1,190 @@
+{
+  "id": 73,
+  "slug": "doble-bloqueo-bolas-vs-lengueta-muelle",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-alta-seguridad-exteriores",
+  "title": "Doble Bloqueo por Bolas vs Lengüeta: Cómo Evita Cuñas",
+  "metaDescription": "Guía práctica sobre doble bloqueo bolas vs lengueta muelle candado: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "doble bloqueo bolas vs lengueta muelle candado",
+  "secondaryKeywords": [
+    "doble bloqueo bolas vs lengueta muelle candado",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit 37/55"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre doble bloqueo bolas vs lengueta muelle candado",
+  "amazonBrandsModels": [
+    "ABUS Granit 37/55"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "8–14 mm",
+    "materialAlloy": "Acero cementado / Carburo de boro",
+    "securityRating": "UNE-EN 12320 CEN 4–6",
+    "weatherRating": "IP65–IP67 (sellado)",
+    "mechanismType": "Doble bloqueo por bolas templadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El doble bloqueo por bolas usa dos esferas de acero templado empujadas por una leva sólida que encajan en ambas patas del arco, formando un cierre rígido sin muelles. Al carecer de recorrido elástico, bloquea físicamente cualquier lámina o cuña metálica e impide la apertura por impacto, mientras que la lengüeta con muelle cede al ser comprimida.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: doble bloqueo por bolas vs. lengüeta con muelle",
+    "headers": [
+      "Criterio mecánico",
+      "Doble bloqueo por bolas",
+      "Lengüeta con muelle"
+    ],
+    "rows": [
+      [
+        "Retención",
+        "2 bolas templadas (5–8 mm)",
+        "1 o 2 pestillos con resorte"
+      ],
+      [
+        "Ataque con cuñas",
+        "Inmune (sin retroceso)",
+        "Vulnerable (> 0,15 mm holgura)"
+      ],
+      [
+        "Tracción y palanca",
+        "Muy alta (ambas patas)",
+        "Baja o media"
+      ],
+      [
+        "Corte de un brazo",
+        "No pivota ni abre",
+        "Suele ceder al cortar un lado"
+      ],
+      [
+        "Cierre sin llave",
+        "Exige girar la llave",
+        "Cierre por presión"
+      ],
+      [
+        "UNE-EN 12320",
+        "CEN 4 a CEN 6",
+        "CEN 1 a CEN 3"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit 37/55",
+      "badge": "Referencia CEN 5",
+      "bestFor": "Persianas metálicas, trasteros y portones exteriores",
+      "shackleSpec": "Arco acero cementado 11 mm",
+      "securitySpec": "UNE-EN 12320 CEN 5 / Sold Secure Gold",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Doble bloqueo por bolas templadas",
+        "Cilindro ABUS Plus de discos",
+        "Recubrimiento Black Granit anticorrosión"
+      ],
+      "pros": [
+        "Inmune a cuñas e impacto",
+        "Exige doble corte de radial",
+        "Fiable bajo lluvia o salinidad"
+      ],
+      "cons": [
+        "Peso elevado (~540 g) para taquilla",
+        "Retención obligatoria de llave"
+      ],
+      "analysis": "El ABUS Granit 37/55 demuestra cómo el doble bloqueo por bolas elimina puntos débiles clásicos: su arco de 11 mm queda fijado por dos esferas sólidas accionadas por el cilindro de discos, sin recorrido elástico para cuñas.",
+      "queryES": "ABUS Granit 37/55 candado alta seguridad",
+      "queryUS": "ABUS Granit 37/55 high security padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-lengueta-con-muelle",
+      "heading": "Cómo funciona la lengüeta con muelle y por qué cede ante una cuña",
+      "level": 2,
+      "paragraphs": [
+        "En candados convencionales de latón macizo, aluminio Titalium o acero laminado, la sujeción del arco recae en una o dos lengüetas biseladas apoyadas sobre un muelle helicoidal que las mantiene dentro de la muesca del arco.",
+        "Este diseño permite cerrar el candado presionando sin llave, pues el bisel comprime el muelle al entrar. Esa misma elasticidad genera su debilidad: el pestillo retrocede sin girar el rotor."
+      ],
+      "bullets": [
+        "Ataque con lámina fina: una cuña (shim) de 0,10 a 0,20 mm desliza entre arco y cuerpo.",
+        "Apertura silenciosa: al alcanzar la muesca, la cuña empuja la lengüeta contra el muelle y libera el arco.",
+        "Golpeo por inercia (rapping): un impacto seco vence el muelle y retrae momentáneamente el pestillo."
+      ]
+    },
+    {
+      "id": "doble-bloqueo-bolas-templadas",
+      "heading": "Arquitectura del doble bloqueo por bolas: cierre rígido metal contra metal",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar la diferencia entre doble bloqueo bolas vs lengueta muelle candado, el salto cualitativo reside en la eliminación de cualquier elemento elástico en la línea de retención. En lugar de resortes, dos bolas de acero templado de entre 5 y 8 mm descansan en alojamientos semiesféricos mecanizados tanto en la punta como en el talón del arco.",
+        "Al girar la llave para cerrar, el actuador rotativo del cilindro se interpone directamente entre ambas esferas. Al quedar acuñadas entre un eje macizo central y las paredes del cuerpo de acero cementado o aleación de carburo de boro, las bolas no disponen de espacio físico hacia el cual retroceder."
+      ],
+      "bullets": [
+        "Cero recorrido compresible: si una cuña intenta bajar por la holgura del arco, choca contra acero templado macizo sin posibilidad de retracción.",
+        "Anclaje simétrico bilateral: ambas patas soportan la carga axial de tracción y evitan el giro del arco bajo torsión con palancas o cizallas.",
+        "Resistencia tras corte parcial: si un atacante corta un brazo con radial o amoladora, el extremo opuesto sigue bloqueado por su bola y no pivota."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Un doble pestillo de muelle (dual latch) no equivale a doble bloqueo por bolas. Comprueba que la ficha especifique bolas templadas (ball bearings) o haz la prueba sin llave: si el arco encaja a presión, hay muelles dentro."
+      }
+    },
+    {
+      "id": "impacto-en-certificaciones-y-ataques",
+      "heading": "Normativa UNE-EN 12320, tracción y comportamiento frente a herramientas",
+      "level": 2,
+      "paragraphs": [
+        "Las normas europeas UNE-EN 12320 (grados CEN 1 a 6) y certificaciones independientes como Sold Secure, SRA o ART someten los candados a ensayos de tracción axial, torsión, impacto en frío a -40 °C y ataque manual. A partir del grado CEN 4 y en sellos Sold Secure Gold o Diamond, el bloqueo por bolas resulta prácticamente obligatorio para superar las pruebas mecánicas.",
+        "En ensayos destructivos, un candado de lengüeta simple suele fracturar la punta de su pestillo o abrirse cuando la barra de palanca deforma ligeramente el cuerpo de latón. Por el contrario, los modelos de cuerpo cerrado con arco de acero al carburo de boro de 10 a 14 mm y doble bola obligan a romper la propia estructura del grillete antes de que ceda el mecanismo interno."
+      ]
+    },
+    {
+      "id": "errores-habituales-y-uso-exterior",
+      "heading": "Errores habituales al elegir candado para taquilla, persiana o exterior",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al proteger una persiana o cortina metálica es fijarse solo en el grosor del arco. Un grillete de 10 mm montado sobre lengüetas con muelle y tolerancias amplias puede abrirse sin herramientas usando una cuña fina.",
+        "En exterior bajo lluvia, polvo o salinidad, los muelles pequeños se oxidan y pierden tensión, trabando el pestillo. Los cierres por bolas combinados con sellado IP65, IP66 o IP67, drenajes y acero inoxidable AISI 316 evitan atascos. Solo en taquillas, casilleros o bloqueos OSHA LOTO ligeros tiene sentido la lengüeta con muelle."
+      ],
+      "bullets": [
+        "No confundir candados de cierre rápido (snap-shut) con alta seguridad: la comodidad de cerrar sin llave delata presencia de muelles.",
+        "Revisar la holgura del portacandado o pasador: un arco demasiado fino (6 mm) dentro de un herraje amplio facilita el acceso lateral.",
+        "Exigir retención de llave (key-retaining) en cierres críticos para asegurar que el actuador giró hasta bloquear completamente las bolas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué verificar antes de comprar un candado con bloqueo por bolas",
+    "paragraphs": [
+      "Para portones, trasteros, furgonetas o persianas comerciales, prioriza un arco de al menos 10 a 12 mm en acero cementado o aleación de carburo de boro, acompañado de doble bloqueo por bolas y certificación mínima CEN 4 o Sold Secure Gold. Si el punto de anclaje sufre lluvia directa, busca recubrimientos anticorrosión o acero AISI 316 con tapa guardapolvo en la bocallave.",
+      "Reserva los candados de lengüeta con muelle únicamente para taquillas de gimnasio, equipaje con estándar Travel Sentry TSA007 o consignas interiores vigiladas, donde el riesgo principal es la apertura accidental y no un ataque deliberado con cuñas o palanca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Todos los candados con doble enganche llevan bolas de acero?",
+      "answer": "No. Muchos candados económicos incorporan doble lengüeta con muelle (muescas en ambos lados del arco, pero empujadas por resortes). Aunque mejoran algo la resistencia al tirón frente a un pestillo único, siguen siendo vulnerables a la inserción de cuñas metálicas finas si el fabricante no sustituye los resortes por bolas y leva sólida."
+    },
+    {
+      "question": "¿Por qué algunos candados con bolas no cierran si no meto la llave?",
+      "answer": "Porque en el diseño de retención de llave (key-retaining), las bolas solo pueden replegarse hacia el interior del actuador cuando el cilindro está girado en posición abierta. Al introducir el arco, debes girar la llave para que la leva empuje las bolas hacia afuera y permita retirar la llave, garantizando así un bloqueo completo."
+    },
+    {
+      "question": "¿El doble bloqueo por bolas protege también frente a una radial o amoladora?",
+      "answer": "No impide que un disco abrasivo corte el metal del arco, pero sí duplica el trabajo y el tiempo del atacante. Como ambas patas quedan fijadas de forma independiente por dos bolas templadas, realizar un único corte no permite girar ni extraer el arco, obligando a efectuar dos cortes completos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-alta-seguridad-exterior",
+    "mejores-candados-impermeables-lluvia-antioxido",
+    "abus-granit-37-55",
+    "candados-master-lock-modelos-gamas"
+  ]
+}

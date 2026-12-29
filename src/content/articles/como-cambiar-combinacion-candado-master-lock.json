@@ -1,0 +1,203 @@
+{
+  "id": 47,
+  "slug": "como-cambiar-combinacion-candado-master-lock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Cómo Cambiar la Combinación de un Candado Master Lock",
+  "metaDescription": "Guía práctica sobre como cambiar combinacion candado master lock: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "como cambiar combinacion candado master lock",
+  "secondaryKeywords": [
+    "como cambiar combinacion candado master lock",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 175eurd"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como cambiar combinacion candado master lock",
+  "amazonBrandsModels": [
+    "Master Lock 175EURD"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6–8 mm (acero endurecido)",
+    "materialAlloy": "Latón macizo / Aleación de zinc",
+    "securityRating": "Uso medio (taquillas, casilleros y cobertizos)",
+    "weatherRating": "IP54 (cuerpo de latón resistente a humedad moderada)",
+    "mechanismType": "Dial de 4 ruedas reiniciable con llave de cambio lateral"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1742,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber como cambiar combinacion candado master lock debes comprobar primero si tu modelo es reiniciable. En modelos de 4 ruedas como el Master Lock 175EURD, abre el candado con el código actual (0-0-0-0 de fábrica), inserta la llave de reinicio en el orificio lateral girándola 90°, ajusta los nuevos dígitos bien alineados, retira la herramienta en sentido inverso y prueba la apertura antes de cerrarlo.",
+  "comparisonTable": {
+    "caption": "Guía rápida de cambio de código según la familia de candados de combinación Master Lock",
+    "headers": [
+      "Familia / Modelo Master Lock",
+      "Tipo de mecanismo",
+      "¿Permite cambiar código?",
+      "Método de reinicio",
+      "Código de fábrica habitual"
+    ],
+    "rows": [
+      [
+        "Master Lock 175 / 175EURD / 178",
+        "4 ruedas numéricas en cuerpo de latón",
+        "Sí (10.000 códigos)",
+        "Llave de cambio en orificio lateral (giro 90°)",
+        "0-0-0-0"
+      ],
+      [
+        "Master Lock 643D / 647D / 1530D",
+        "3 o 4 ruedas con arco giratorio",
+        "Sí (1.000–10.000 códigos)",
+        "Girar arco 90°/180° y presionar hacia abajo",
+        "0-0-0 o 0-0-0-0"
+      ],
+      [
+        "Master Lock 1500iD Speed Dial",
+        "Joystick direccional (4 direcciones)",
+        "Sí (secuencia variable)",
+        "Palanca trasera R (Reset) + secuencia nueva",
+        "Tarjeta incluida en embalaje"
+      ],
+      [
+        "Master Lock 1500D / 1525D",
+        "Dial único giratorio clásico (3 números)",
+        "No (código fijo)",
+        "Fijado de fábrica; no es reprogramable",
+        "Etiqueta trasera única"
+      ],
+      [
+        "Master Lock 1535D / 1548D",
+        "Ruedas en cuerpo compacto TSA / gimnasio",
+        "Sí",
+        "Botón lateral embutido o giro de arco",
+        "0-0-0 o 0-0-0-0"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 175EURD",
+      "badge": "Más Popular Reiniciable",
+      "bestFor": "Taquillas de trabajo, casilleros, armarios de herramientas y verjas ligeras",
+      "shackleSpec": "8 mm Ø de acero endurecido · luz interior de 25 × 25 mm",
+      "securitySpec": "Cuerpo de latón macizo de 51 mm con 10.000 combinaciones programables",
+      "priceRange": "18 € – 27 €",
+      "keySpecs": [
+        "Cuerpo sólido de latón de 51 mm altamente resistente a la corrosión ambiental",
+        "Arco de acero endurecido de 8 mm protegido frente a sierras ligeras",
+        "Sistema de cambio mediante herramienta metálica lateral que evita reinicios accidentales"
+      ],
+      "pros": [
+        "La llave lateral independiente impide que alguien cambie el código por error al usarlo",
+        "Excelente tacto de las cuatro ruedas metálicas incluso con poca luz",
+        "El latón macizo tolera vestuarios húmedos y uso exterior moderado mucho mejor que el zinc"
+      ],
+      "cons": [
+        "Si pierdes la pequeña llave de reinicio lateral no podrás cambiar el código fácilmente",
+        "Sus ruedas sin escudo lateral permiten cierto margen de tanteo manual si está mal ajustado"
+      ],
+      "analysis": "El Master Lock 175EURD es uno de los candados de combinación programable más extendidos en entornos industriales, vestuarios y cobertizos de Europa y América. A diferencia de los modelos económicos cuyo código se cambia simplemente girando el arco abierto, la serie 175 protege el mecanismo de programación mediante una pequeña llave de reinicio lateral incluida en la caja. Esa decisión de diseño elimina el clásico problema de desprogramar accidentalmente el candado al empujar el arco en una taquilla o casillero con prisa. Su cuerpo de latón macizo de 51 mm y su arco de 8 mm en acero endurecido ofrecen buena durabilidad diaria frente a humedad y tirones, aunque siempre conviene comprobar dos veces la alineación de los cuatro números antes de retirar la herramienta de cambio.",
+      "queryES": "Master Lock 175EURD candado combinacion",
+      "queryUS": "Master Lock 175D resettable combination padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-si-tu-master-lock-es-reiniciable",
+      "heading": "Antes de empezar: qué modelos Master Lock permiten cambiar la combinación y cuáles no",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al buscar como cambiar combinacion candado master lock es intentar reprogramar un candado de combinación fija. Los modelos escolares y de gimnasio de dial giratorio único frontal —como la serie clásica Master Lock 1500D, 1502 o 1525 con esfera negra numerada del 0 al 39— tienen discos internos troquelados en fábrica con tres muescas permanentes. En esos modelos no existe ningún botón ni truco mecánico para cambiar el código asignado.",
+        "Para saber si tu unidad es reprogramable, observa el cuerpo metálico tras abrir el candado: los modelos reiniciables presentan o bien cuatro ruedas independientes en la base o el frontal (serie 175, 178, 643D), una muesca específica en el cuello del arco para girarlo 90° o 180°, o bien una pequeña ranura marcada con una letra R o un icono de llave en el lateral o la parte trasera (como ocurre en el 175EURD y el Speed Dial 1500iD)."
+      ],
+      "bullets": [
+        "Dial giratorio redondo único (serie 1500): código fijo de fábrica, imposible de modificar.",
+        "Ruedas individuales de 3 o 4 dígitos: casi siempre reprogramables mediante giro de arco o llave lateral.",
+        "Joystick direccional (1500iD): totalmente reprogramable mediante la palanca trasera marcada con R."
+      ]
+    },
+    {
+      "id": "paso-a-paso-serie-175-llave-lateral",
+      "heading": "Cómo cambiar la combinación en el Master Lock 175EURD (con herramienta lateral)",
+      "level": 2,
+      "paragraphs": [
+        "El Master Lock 175 (y su versión europea 175EURD) utiliza un eje interno que solo libera los engranajes de las cuatro ruedas cuando se acciona la leva lateral con la llave metálica en L que viene dentro del blíster. El proceso debe hacerse siempre con el candado abierto y en un lugar bien iluminado para evitar desalinear un número por medio milímetro.",
+        "Comienza colocando las cuatro ruedas exactamente frente a la línea grabada en la combinación actual (0-0-0-0 si acabas de sacarlo del embalaje) y tira del arco hacia arriba para abrirlo. A continuación, introduce la punta plana de la herramienta de reinicio en el orificio circular del lateral del cuerpo hasta notar el fondo, gírala 90 grados en sentido horario (o según indique la flecha grabada en el latón) y mantenla así mientras rotas las cuatro ruedas hasta tu nuevo código personal."
+      ],
+      "bullets": [
+        "Paso 1: Abre el candado con la combinación vigente (0-0-0-0 de fábrica) y deja el arco arriba.",
+        "Paso 2: Inserta la llave de cambio en el lateral y gírala 90° para desacoplar las ruedas.",
+        "Paso 3: Selecciona los cuatro nuevos dígitos centrándolos perfectamente en la marca de lectura.",
+        "Paso 4: Devuelve la llave lateral a su posición inicial, retírala y comprueba el cierre y apertura dos veces antes de colgarlo en la taquilla."
+      ],
+      "callout": {
+        "label": "Regla de Oro Antidesconfiguración",
+        "text": "Nunca cierres el candado ni lo fijes a una puerta o casillero sin haber probado antes la nueva combinación dos veces al aire libre. Si una rueda quedó desplazada medio paso al girar la llave lateral, el candado puede quedar bloqueado con un código que desconoces."
+      }
+    },
+    {
+      "id": "cambio-por-giro-de-arco-y-speed-dial",
+      "heading": "Cómo cambiar el código en modelos de giro de arco (643D/647D) y Speed Dial (1500iD)",
+      "level": 2,
+      "paragraphs": [
+        "Otros modelos populares de Master Lock prescinden de llaves adicionales y utilizan el propio movimiento del arco como actuador de reinicio. En series compactas de 3 o 4 diales (como el 643D o 647D), abre el candado con el código vigente, gira el arco 90 grados en sentido antihorario hasta alinearlo con la muesca de la carcasa y presiónalo firmemente hacia abajo dentro del cuerpo mientras ajustas los nuevos números.",
+        "En el Master Lock 1500iD Speed Dial de palanca direccional, el procedimiento varía por completo: primero abre el candado introduciendo la secuencia de fábrica (flechas arriba, abajo, izquierda o derecha) y deja el arco abierto; luego gira el candado para deslizar la palanca trasera marcada con R hacia arriba, introduce tu nueva secuencia direccional (mínimo dos movimientos, idealmente seis u ocho) y vuelve a bajar la palanca R antes de cerrar el arco."
+      ],
+      "bullets": [
+        "En modelos de giro de arco: mantén la presión constante hacia abajo mientras giras cada rueda; si sueltas el arco a mitad, registrarás un código intermedio.",
+        "En Speed Dial 1500iD: presiona dos veces el arco hacia adentro antes de introducir cualquier secuencia para limpiar la memoria mecánica.",
+        "En candados TSA de maleta (serie 4688/4696): suelen usar un pequeño botón embutido en el lateral que se pulsa con la punta de un bolígrafo."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-recuperacion",
+      "heading": "Errores habituales al reprogramar el candado y qué hacer si se bloquea",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en cerrajería doméstica ocurre por impaciencia durante el cuarto paso: retirar la llave de reinicio o soltar el arco mientras una de las ruedas está ligeramente ladeada entre dos dígitos (por ejemplo, entre el 4 y el 5). Cuando eso sucede, el candado memoriza el número adyacente o un dígito desplazado, provocando que al girar las ruedas ya no abra con la clave esperada.",
+        "Si el candado quedó abierto y desconfigurado, estás a tiempo de solucionarlo sin romper nada: gira lentamente cada rueda dígito a dígito probando si la llave de cambio entra o el arco cierra sin forzar, o prueba las combinaciones vecinas (+/- 1 en cada dígito respecto al código que creías haber puesto). Si por el contrario el candado ya se cerró sobre una taquilla o casillero con un código erróneo de 4 ruedas, las combinaciones adyacentes (+/- 1 o +/- 2 en una rueda) resuelven la mayoría de olvidos en menos de cinco minutos."
+      ],
+      "bullets": [
+        "Prueba primero variaciones de +/- 1 en el último dígito: es la rueda que más se mueve al retirar la llave lateral.",
+        "Evita combinaciones evidentes (1234, 0000, año de nacimiento) en taquillas de gimnasios compartidos.",
+        "Lubrica suavemente las ruedas con spray seco PTFE si notas arrastre mecánico antes de reprogramar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos para elegir un candado de combinación duradero y seguro",
+    "paragraphs": [
+      "Si vas a comprar un candado de combinación nuevo para taquilla de gimnasio, casillero laboral o trastero, valora la separación entre los diales y la protección frente a la decodificación táctil. Los modelos muy económicos de cuerpo hueco permiten sentir holguras en el arco mientras giras las ruedas para adivinar los números uno a uno; elegir cuerpos macizos de latón o aleación pesada con tolerancias estrechas (como el Master Lock 175EURD o modelos con sistema antibloqueo de lectura) dificulta enormemente ese truco.",
+      "Por último, guarda una copia segura de tu código en un gestor de contraseñas cifrado y, si compras un modelo con herramienta de reinicio lateral, guarda la llave metálica en casa junto a tus llaves de repuesto en lugar de llevarla en la misma mochila del gimnasio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo cambio la combinación de un Master Lock 175 si perdí la llave de reinicio lateral?",
+      "answer": "La herramienta lateral del Master Lock 175 es una varilla plana muy simple que empuja y gira una leva interna 90°. Puedes adquirir un repuesto original económico o utilizar una llave plana rígida de dimensiones equivalentes que encaje con suavidad en la ranura sin forzar la leva, siempre con el candado ya abierto mediante su código actual."
+    },
+    {
+      "question": "¿Se puede cambiar la combinación de un candado Master Lock si he olvidado el código actual y está cerrado?",
+      "answer": "No directamente. Todos los mecanismos Master Lock reiniciables exigen que el candado esté previamente abierto con su combinación vigente para desbloquear la leva de programación. Si está cerrado y olvidaste el código, primero tendrás que abrirlo probando variaciones cercanas, usar las técnicas de descifrado si es un modelo básico o cortarlo si bloquea tu propiedad."
+    },
+    {
+      "question": "¿Qué combinación es más segura en un candado de 4 ruedas?",
+      "answer": "Evita secuencias ascendentes (1234), números repetidos (7777) o fechas personales visibles en tu taquilla. Tampoco dejes el candado con un solo dígito cambiado respecto a 0-0-0-0. Lo ideal es mezclar números distantes entre sí y recordar desordenar las cuatro ruedas al cerrar el casillero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

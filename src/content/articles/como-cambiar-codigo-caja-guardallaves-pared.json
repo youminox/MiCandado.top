@@ -1,0 +1,195 @@
+{
+  "id": 75,
+  "slug": "como-cambiar-codigo-caja-guardallaves-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-combinacion-casilleros-taquillas",
+  "title": "Cómo Cambiar el Código de una Caja Guardallaves sin Bloquearla",
+  "metaDescription": "Guía práctica sobre como cambiar codigo caja guardallaves pared: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "como cambiar codigo caja guardallaves pared",
+  "secondaryKeywords": [
+    "como cambiar codigo caja guardallaves pared",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 5401eurd select access"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como cambiar codigo caja guardallaves pared",
+  "amazonBrandsModels": [
+    "Master Lock 5401EURD Select Access"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "Fijación mural directa (4 puntos traseros) · Tapa frontal blindada",
+    "materialAlloy": "Cuerpo fundido en aleación de zinc de alta resistencia",
+    "securityRating": "Uso residencial, portales y viviendas turísticas (10.000 códigos)",
+    "weatherRating": "Puerta corredera protectora frente a lluvia y polvo",
+    "mechanismType": "4 ruedas mecánicas con palanca interna de reseteo A/B"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1706,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar el código de una caja guardallaves de pared sin bloquearla, ábrela con la combinación actual, mueve la palanca interna de reinicio de la posición A a la B, selecciona los 4 dígitos nuevos bien alineados, devuelve la palanca a la posición A y realiza siempre tres pruebas de apertura y cierre con la tapa abierta antes de volver a cerrarla.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas de programación según el mecanismo de la caja guardallaves",
+    "headers": [
+      "Tipo de Mecanismo",
+      "Método de Cambio de Código",
+      "Posición de Puerta Obligatoria",
+      "Riesgo Principal de Bloqueo",
+      "Ejemplo Representativo"
+    ],
+    "rows": [
+      [
+        "4 ruedas con palanca interna A/B",
+        "Desplazar palanca de A a B, girar diales y volver a A",
+        "Abierta y sin llaves estorbando detrás",
+        "Cerrar la tapa antes de devolver la palanca a A",
+        "Master Lock 5401EURD Select Access"
+      ],
+      [
+        "4 ruedas con botón lateral o pasador",
+        "Mantener pulsado o girado el perno lateral mientras se giran ruedas",
+        "Abierta",
+        "Soltar el pasador a mitad del giro de una rueda (desfase de 1 dígito)",
+        "Cajas guardallaves genéricas de dial metálico"
+      ],
+      [
+        "Teclado mecánico de pulsadores (10–12 teclas)",
+        "Retirar placa trasera interna y girar levas de selección 180°",
+        "Abierta y con destornillador plano",
+        "Montar la tapa trasera sin comprobar qué levas apuntan hacia dentro",
+        "Cajas con teclado de botones tipo Supra / KeySafe"
+      ],
+      [
+        "Teclado electrónico / Bluetooth",
+        "Código maestro + secuencia de programación o aplicación móvil",
+        "Indiferente (con alimentación estable)",
+        "Agotar pila durante actualización o olvidar PIN maestro",
+        "Cajas inteligentes conectadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 5401EURD Select Access",
+      "badge": "Modelo de Referencia",
+      "bestFor": "Alojamientos turísticos (Airbnb), accesos de limpieza, portales y llaves de repuesto",
+      "shackleSpec": "Montaje atornillado a pared (sin arco expuesto) · Cuerpo 105 × 83 × 36 mm",
+      "securitySpec": "Cuerpo de zinc fundido con cierre de doble leva y 10.000 combinaciones",
+      "priceRange": "28 € – 42 €",
+      "keySpecs": [
+        "Compartimento interno capaz de alojar varias llaves estándar o tarjetas de acceso",
+        "Mecanismo de 4 diales de giro suave con palanca trasera de cambio A/B protegida",
+        "Tapa frontal deslizable resistente a la intemperie que oculta los diales de la vista"
+      ],
+      "pros": [
+        "Montaje fijo directo a pared que elimina el riesgo de corte de un arco colgante",
+        "Cambio de combinación sencillo en menos de un minuto sin herramientas adicionales",
+        "Buena visibilidad de números y cubierta plástica que frena el atasco por lluvia o arena"
+      ],
+      "cons": [
+        "No admite llaves de coche modernas muy voluminosas ni mandos de garaje anchos",
+        "Si se atornilla sobre ladrillo hueco con tacos débiles, puede arrancarse con palanca"
+      ],
+      "analysis": "Al explicar como cambiar codigo caja guardallaves pared, el Master Lock 5401EURD Select Access sirve como patrón mecánico perfecto porque comparte la arquitectura interna más común en Europa y América. Su cuerpo de aleación de zinc se fija directamente al muro mediante cuatro puntos interiores inaccesibles con la puerta cerrada, mientras que la combinación de 4 ruedas ofrece 10.000 combinaciones posibles resguardadas tras una persiana protectora frontal. El cambio de clave se realiza mediante una pequeña palanca metálica situada en el interior de la propia puerta, marcada con las posiciones A y B. Cuando el usuario respeta la alineación exacta de los diales y comprueba la apertura antes de bajar la tapa, el mecanismo resulta fiable durante años de rotación entre huéspedes o empleados.",
+      "queryES": "Master Lock 5401EURD Select Access",
+      "queryUS": "Master Lock 5401D Select Access"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-mecanismo-ruedas-palanca-ab",
+      "heading": "Cómo funciona por dentro el mecanismo de diales y la palanca A/B",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar que una caja guardallaves quede inutilizada en mitad de un cambio de inquilinos conviene entender qué hace exactamente la palanca interna de programación. Cada rueda numérica que giras con el dedo está acoplada mediante un engranaje dentado a una leva circular con una muesca interior. Cuando introduces la combinación correcta, las cuatro muescas quedan perfectamente alineadas en vertical y permiten que la barra de bloqueo deslice al pulsar el botón de apertura.",
+        "Al desplazar la palanca interior desde la posición A hasta la B, desconectas temporalmente las ruedas numeradas exteriores respecto a sus levas internas, dejando estas últimas fijas en posición de apertura. En ese estado, cualquier giro de los cuatro diales redefine qué número corresponderá a la muesca cuando devuelvas la palanca a la posición A. Si la palanca no vuelve por completo hasta el fondo de A, o si una rueda quedó ligeramente entre dos números, el engranaje se acopla desfasado y la combinación que creías haber grabado no coincide con la real."
+      ],
+      "bullets": [
+        "Posición A (Operación): los diales exteriores arrastran las levas internas de cierre.",
+        "Posición B (Programación): las levas quedan retenidas para que puedas elegir dígitos nuevos.",
+        "Tolerancia crítica: un desplazamiento de medio diente en una rueda provoca el clásico desfase de +1 o -1 dígito."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-sin-riesgo-de-bloqueo",
+      "heading": "Protocolo paso a paso para cambiar el código sin bloquear la caja",
+      "level": 2,
+      "paragraphs": [
+        "Sigue esta secuencia exacta cada vez que actualices la clave en una caja de pared como el Master Lock 5401EURD Select Access o modelos equivalentes de cuatro ruedas. Empieza abriendo la puerta frontal protectora, introduce el código actual (0-0-0-0 si es nueva de fábrica) y presiona la pestaña de apertura hasta abatir completamente la tapa principal.",
+        "A continuación, retira las llaves del interior para que no presionen los mecanismos ni caigan al suelo, y localiza en la cara interior de la puerta la palanca o pestaña de reinicio. Empújala hacia arriba y a la derecha (de A hacia B) hasta notar un clic limpio. Sin mover la palanca, selecciona los cuatro dígitos de la nueva combinación asegurándote de que cada número quede centrado exactamente frente a la línea guía. Devuelve la palanca a la posición A y realiza la regla de oro de cerrajería: deja la puerta abierta, pulsa el botón de apertura, desordena los diales, vuelve a poner el código nuevo y comprueba que el pestillo se retrae suavemente al menos tres veces antes de cerrar."
+      ],
+      "bullets": [
+        "Anota y fotografía el código nuevo en tu móvil antes de desordenar los diales.",
+        "Evita claves obvias como 1234, 0000, el año en curso o el número del portal.",
+        "Si notas dureza al mover la palanca B → A, no fuerces: centra mejor cada rueda hasta que entre sin resistencia."
+      ],
+      "callout": {
+        "label": "Prueba Obligatoria con Puerta Abierta",
+        "text": "El 90 % de las cajas bloqueadas por error ocurren porque el propietario cerró la puerta justo tras mover los diales sin verificar primero el código nuevo en abierto, o dejando la palanca en B."
+      }
+    },
+    {
+      "id": "que-hacer-si-el-codigo-nuevo-falla-desfase",
+      "heading": "Qué hacer si crees que se ha bloqueado tras cambiar el código",
+      "level": 2,
+      "paragraphs": [
+        "Si cerraste la puerta y el código nuevo no abre, antes de recurrir a una radial o taladro conviene realizar una comprobación sistemática. En la mayoría de los casos no existe una avería irreversible, sino un error de alineación de una sola unidad al volver la palanca de B hacia A. Prueba primero cada rueda con el número inmediatamente superior e inferior al elegido (±1 dígito en una sola posición a la vez): por ejemplo, si elegiste 4826, prueba 5826, 3826, 4926, 4726, 4836, 4816, 4827 y 4825.",
+        "También merece la pena revisar si dejaste demasiadas llaves abultadas dentro de la caja. Cuando un llavero grueso presiona la cara interior de la puerta contra el pestillo de cierre, la fricción impide que la palanca de apertura libere la uña metálica aunque la combinación sea correcta. En ese escenario, presiona firmemente la puerta de la caja hacia la pared con una mano mientras bajas la pestaña de apertura con la otra para aliviar la tensión del pestillo."
+      ],
+      "bullets": [
+        "Comprueba variaciones ±1 dígito rueda por rueda antes de asumir bloqueo.",
+        "Empuja la puerta hacia dentro al pulsar el gatillo si el compartimento iba muy lleno.",
+        "Si cambiaste el código con la palanca mal colocada y la caja ya está cerrada, el fabricante no dispone de llave maestra; solo queda probar combinaciones cercanas o cortar la tapa."
+      ]
+    },
+    {
+      "id": "instalacion-mantenimiento-exterior-cajas-pared",
+      "heading": "Errores de montaje y mantenimiento en exterior para evitar atascos",
+      "level": 2,
+      "paragraphs": [
+        "La durabilidad de una caja guardallaves instalada en fachada o portal exterior depende tanto del anclaje como de proteger sus ruedas giratorias frente al agua y el polvo en suspensión. Fija siempre la caja sobre ladrillo macizo, hormigón o piedra usando tacos metálicos o de nylon de calidad con los cuatro tornillos pasantes; montarla sobre revestimientos huecos de pladur o madera fina permite arrancarla con un simple tirón.",
+        "Para que los diales no se agarroten con la cal del agua o el salitre costero, mantén siempre cerrada la tapa corredera frontal y aplica una vez al año una pulverización mínima de PTFE seco o spray específico de cerrajería (nunca grasa espesa ni aceite de cocina) sobre los intersticios de las ruedas y el pestillo superior."
+      ],
+      "bullets": [
+        "Instálala a una altura cómoda (1,30–1,50 m) pero discreta, evitando esquinas expuestas a golpes de carros o bicis.",
+        "No guardes etiquetas con la dirección exacta del piso pegadas a las llaves dentro de la caja.",
+        "Limpia el polvo acumulado bajo la persiana protectora cada seis meses para que las ruedas giren sin saltos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene elegir caja fija de pared frente a caja con arco tipo candado",
+    "paragraphs": [
+      "Las cajas guardallaves se fabrican en dos formatos principales: montaje atornillado a muro (como el Master Lock 5401EURD Select Access) y cuerpo con grillete colgante para rejas o pomos. Siempre que la comunidad de propietarios o la fachada te permita hacer cuatro taladros, el formato atornillado es técnicamente más seguro porque elimina el arco exterior expuesto a cizallas y reduce el brazo de palanca.",
+      "Si necesitas cambiar combinaciones a distancia sin estar presente en cada entrega de llaves —por ejemplo en gestión remota de apartamentos— una caja mecánica de 4 ruedas te obligará a repetir un código fijo hasta la siguiente visita física; en ese caso compensa dar el salto a un dispositivo inteligente con códigos temporales offline."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cambiar el código de una caja guardallaves si he olvidado la combinación actual?",
+      "answer": "No de manera directa. Por seguridad, todas las cajas mecánicas exigen abrir la puerta con la combinación vigente para acceder a la palanca interna de reseteo A/B. Si la olvidaste, solo puedes probar combinaciones probables o desmontarla si quedó abierta."
+    },
+    {
+      "question": "¿Por qué no entra bien la palanca de la posición B a la A?",
+      "answer": "Ocurre cuando alguna de las cuatro ruedas numéricas ha quedado ligeramente girada a mitad de camino entre dos dígitos. Centra con precisión cada número en línea con las marcas de la carcasa y la palanca regresará suavemente a A sin forzarla."
+    },
+    {
+      "question": "¿Qué hago si el botón de apertura baja pero la puerta no sale hacia fuera?",
+      "answer": "Suele deberse a un llavero voluminoso empujando desde dentro o a suciedad seca en el pestillo. Presiona ligeramente la puerta hacia la pared mientras accionas la palanca de apertura para liberar la tensión y aplica después limpiador seco y PTFE."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-combinacion-taquillas-gimnasio",
+    "mejores-cajas-guardallaves-exterior-airbnb",
+    "master-lock-175eurd-analisis",
+    "master-lock-1500id-speed-dial-analisis"
+  ]
+}

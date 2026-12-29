@@ -1,0 +1,286 @@
+{
+  "id": 34,
+  "slug": "candados-elinksmart-modelos-gamas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "candados-inteligentes-biometricos",
+  "title": "Mejores Candados eLinkSmart: Gamas y Modelos en Amazon",
+  "metaDescription": "Guía completa de candados eLinkSmart: comparamos eLinkSmart P12, eLinkSmart P10 IP67 y sus gamas reales en Amazon para acertar en tu compra.",
+  "primaryKeyword": "mejores candados elinksmart modelos",
+  "secondaryKeywords": [
+    "candados elinksmart",
+    "elinksmart amazon",
+    "elinksmart p12",
+    "elinksmart p10 ip67",
+    "elinksmart p4 mini"
+  ],
+  "searchIntentSummary": "Guía comercial de catálogo, gamas y mejores modelos de la marca eLinkSmart en Amazon",
+  "amazonBrandsModels": [
+    "eLinkSmart P12",
+    "eLinkSmart P10 IP67",
+    "eLinkSmart P4 Mini",
+    "eLinkSmart Cable Biométrico"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "4 - 8 mm (y cable trenzado)",
+    "materialAlloy": "Aleación de zinc / Acero inoxidable",
+    "securityRating": "Biometría + Bluetooth App (riesgo bajo-medio)",
+    "weatherRating": "IP65 - IP67 estanco (según modelo)",
+    "mechanismType": "Sensor capacitivo de huella, Bluetooth y carga USB-C"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "12 min de lectura",
+  "wordCount": 2326,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El eLinkSmart P12 lidera el catálogo de la marca en Amazon con cuerpo robusto de aleación de zinc, doble acceso por huella y Bluetooth App, y batería recargable USB-C. Para lluvia directa destaca el eLinkSmart P10 IP67 sellado; el eLinkSmart P4 Mini es ideal en taquillas y el Cable Biométrico resuelve amarres flexibles.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales gamas y modelos eLinkSmart en Amazon",
+    "headers": [
+      "Modelo",
+      "Arco / Cable",
+      "Material",
+      "Conectividad",
+      "Estanqueidad",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "eLinkSmart P12",
+        "7-8 mm inox",
+        "Aleación de zinc",
+        "Huella + Bluetooth App",
+        "IP65 salpicaduras",
+        "26-38 €"
+      ],
+      [
+        "eLinkSmart P10 IP67",
+        "6-7 mm inox",
+        "Aleación de zinc sellada",
+        "Huella + Bluetooth App",
+        "IP67 inmersión/lluvia",
+        "24-35 €"
+      ],
+      [
+        "eLinkSmart P4 Mini",
+        "4-5 mm inox",
+        "Zinc / Aluminio ligero",
+        "Huella directa (sin app)",
+        "Solo interior / IP54",
+        "16-24 €"
+      ],
+      [
+        "eLinkSmart Cable Biométrico",
+        "Cable acero PVC",
+        "Cabeza zinc + trenzado",
+        "Huella + Bluetooth App",
+        "IP65 exterior ligero",
+        "28-40 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "eLinkSmart P12",
+      "badge": "Más Completo y Robusto",
+      "bestFor": "Cobertizos, trasteros interiores y taquillas compartidas",
+      "shackleSpec": "7-8 mm acero inoxidable",
+      "securitySpec": "Huella capacitiva (hasta 15-20 usuarios) + App Bluetooth",
+      "priceRange": "26 - 38 €",
+      "keySpecs": [
+        "Desbloqueo dual: huella dactilar y aplicación Bluetooth",
+        "Registro histórico de aperturas con fecha y hora",
+        "Batería de litio recargable vía puerto USB-C"
+      ],
+      "pros": [
+        "Gestión remota de permisos temporales desde el móvil",
+        "Respuesta rápida de lectura por debajo de 0,5 segundos",
+        "Cuerpo sólido en aleación de zinc con buen ajuste"
+      ],
+      "cons": [
+        "No sustituye a un candado CEN 4 frente a cizalla pesada",
+        "Resistencia IP65 apta para salpicaduras, no inmersión"
+      ],
+      "analysis": "El eLinkSmart P12 se ha consolidado como el modelo más equilibrado de la marca en Amazon gracias a su combinación de tamaño manejable, buena ergonomía y control dual mediante sensor biométrico y aplicación Bluetooth. Su cuerpo en aleación de zinc aloja un grillete de acero inoxidable de unos 7 a 8 mm de diámetro, suficiente para disuadir tirones manuales y proteger armarios de herramientas, trasteros vigilados o cuartos comunitarios compartidos. Desde la app móvil el administrador puede dar de alta o revocar hasta 15-20 huellas sin tener el dedo del usuario delante en futuras bajas, generar claves de acceso temporal y consultar el registro histórico de aperturas. La batería integrada de litio se recarga por USB-C con autonomía para varios meses de uso habitual (hasta unos 2.000-3.000 desbloqueos según temperatura) y permite desbloquear con un powerbank si se agota por completo. Es la opción de referencia dentro de eLinkSmart para quienes buscan comodidad compartida y control de accesos sin llaves.",
+      "queryES": "eLinkSmart P12 candado huella",
+      "queryUS": "eLinkSmart P12 smart padlock"
+    },
+    {
+      "name": "eLinkSmart P10 IP67",
+      "badge": "Mejor Estanqueidad Exterior",
+      "bestFor": "Verjas, casetas de jardín y patios bajo lluvia",
+      "shackleSpec": "6-7 mm acero inoxidable",
+      "securitySpec": "Huella + Bluetooth App · Sellado IP67",
+      "priceRange": "24 - 35 €",
+      "keySpecs": [
+        "Certificación IP67 frente a lluvia intensa y polvo",
+        "Tapón de silicona hermético sobre puerto USB-C",
+        "Gestión de usuarios y registro vía Bluetooth"
+      ],
+      "pros": [
+        "Sellado superior contra filtraciones y humedad ambiental",
+        "Arco inoxidable que evita corrosión superficial",
+        "Desbloqueo de emergencia mediante cable USB-C"
+      ],
+      "cons": [
+        "Tapón de goma debe cerrarse bien tras cada carga",
+        "Cuerpo de zinc vulnerable a herramientas de corte pesado"
+      ],
+      "analysis": "Cuando un candado inteligente queda instalado en un jardín, una cancela sin tejadillo o una caseta de herramientas al aire libre, la humedad termina arruinando la placa electrónica de los modelos baratos en pocas semanas. El eLinkSmart P10 IP67 ataca directamente ese punto débil incorporando juntas internas alrededor del collarín del arco, sellado perimetral en el lector capacitivo y un tapón de silicona ajustado que protege el puerto USB-C para alcanzar certificación IP67 contra polvo fino y agua abundante. Mantiene la agilidad de desbloqueo por huella en menos de medio segundo junto a la gestión por aplicación Bluetooth para autorizar visitas, repartidores o jardineros sin entregar copias físicas. El arco de acero inoxidable resiste la oxidación tras lluvias continuas, aunque su grosor de 6 a 7 mm y su cuerpo de zinc siguen situándolo en una categoría de riesgo medio-bajo. Si necesitas biometría económica en exterior mojado con control desde el teléfono, es el modelo más preparado de eLinkSmart.",
+      "queryES": "eLinkSmart P10 IP67 candado impermeable",
+      "queryUS": "eLinkSmart P10 IP67 waterproof padlock"
+    },
+    {
+      "name": "eLinkSmart P4 Mini",
+      "badge": "Compacto para Taquilla",
+      "bestFor": "Gimnasios, casilleros escolares y mochilas",
+      "shackleSpec": "4-5 mm acero inoxidable",
+      "securitySpec": "Biometría autónoma (10-15 huellas, sin app)",
+      "priceRange": "16 - 24 €",
+      "keySpecs": [
+        "Formato ultracompacto y peso ligero para bolsillo",
+        "Configuración directa sin depender del teléfono",
+        "Carga rápida USB-C con autonomía prolongada"
+      ],
+      "pros": [
+        "Cabe en cremalleras y ojales estrechos de taquillas",
+        "Sin emparejamiento Bluetooth ni permisos de app",
+        "Precio muy accesible para uso personal diario"
+      ],
+      "cons": [
+        "Grillete fino de 4-5 mm solo apto para interiores",
+        "Sin registro remoto ni revocación individual por móvil"
+      ],
+      "analysis": "Pensado específicamente para el día a día en gimnasios, vestuarios laborales, mochilas y casilleros estudiantiles, el eLinkSmart P4 Mini elimina la conectividad Bluetooth y las aplicaciones móviles para ofrecer simplicidad absoluta. Todo se configura directamente desde el propio sensor táctil mediante pulsaciones largas del primer administrador registrado, permitiendo memorizar entre 10 y 15 huellas en segundos sin depender del smartphone ni de cuentas en la nube. Su reducido tamaño y su grillete de acero inoxidable de 4 a 5 mm atraviesan con facilidad ranuras estrechas de taquillas metálicas o cursores de maletas y bolsas de deporte sin colgar en exceso. La batería recargable por USB-C aguanta meses de entrenamientos semanales con una sola carga, y en caso de descarga total basta conectar una batería portátil durante unos segundos para recuperar el desbloqueo. Conviene recordar que no está homologado como cierre aduanero TSA007 ni diseñado para exteriores exigentes, brillando exclusivamente en seguridad personal interior cotidiana.",
+      "queryES": "eLinkSmart P4 Mini candado huella",
+      "queryUS": "eLinkSmart P4 Mini fingerprint padlock"
+    },
+    {
+      "name": "eLinkSmart Cable Biométrico",
+      "badge": "Mejor Amarre Flexible",
+      "bestFor": "Patinetes, carritos, muebles de jardín y maletas",
+      "shackleSpec": "Cable flexible de acero trenzado recubierto en PVC",
+      "securitySpec": "Huella dactilar + Bluetooth App · Cabeza aleación zinc",
+      "priceRange": "28 - 40 €",
+      "keySpecs": [
+        "Cable retráctil o largo flexible que rodea postes",
+        "Funda de PVC protectora para no rayar cuadros",
+        "Control biométrico y por app con carga USB-C"
+      ],
+      "pros": [
+        "Se adapta donde ningún grillete rígido alcanza",
+        "Protege la pintura de bicicletas y patinetes",
+        "Desbloqueo instantáneo sin buscar llaves en paradas cortas"
+      ],
+      "cons": [
+        "Cable trenzado vulnerable a alicates cortacables",
+        "No válido para estacionamiento nocturno en vía pública"
+      ],
+      "analysis": "El eLinkSmart Cable Biométrico cubre un hueco práctico que ningún candado de arco rígido resuelve: sujetar objetos voluminosos o irregulares a barandillas, portaequipajes, sillas de terraza, cascos o cuadros de patinetes eléctricos durante paradas rápidas a plena vista. Sustituye la U metálica tradicional por un cable de acero trenzado envuelto en PVC suave que evita arañazos sobre pintura y carbono, acoplado a un cabezal inteligente de aleación de zinc con sensor de huella y conectividad Bluetooth App. Al igual que sus hermanos de catálogo, permite registrar múltiples dedos, compartir autorizaciones desde el móvil y recargar la batería interna vía USB-C. No obstante, cualquier usuario debe ser realista respecto a la física de los materiales: un cable trenzado flexible cede con rapidez ante unas tenazas cortacables o una cizalla pequeña, por lo que debe utilizarse exclusivamente como disuasión rápida en entornos vigilados o en combinación con un candado en U cementado principal de alta resistencia.",
+      "queryES": "eLinkSmart candado cable biometrico",
+      "queryUS": "eLinkSmart biometric cable lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gamas-elinksmart-y-conectividad",
+      "heading": "Cómo se organiza el catálogo eLinkSmart: modelos con App frente a modelos autónomos",
+      "level": 2,
+      "paragraphs": [
+        "eLinkSmart se ha posicionado en Amazon como una de las marcas más populares de candados biométricos económicos gracias a ofrecer hardware funcional con carga USB-C a precios contenidos. Su catálogo se divide claramente en dos familias operativas: los candados autónomos de huella directa (como el eLinkSmart P4 Mini) y los modelos híbridos con conectividad Bluetooth Low Energy gestionados desde el smartphone (como el P12, el P10 IP67 y el Cable Biométrico).",
+        "Elegir entre una familia u otra cambia por completo la experiencia diaria. Los modelos sin aplicación son inmediatos para uso individual en una taquilla o casillero porque no requieren crear cuentas ni emparejamientos. En cambio, las versiones con app resultan imprescindibles cuando varias personas comparten un trastero, una caja de llaves o una puerta de patio y necesitas consultar quién abrió o eliminar la huella de un antiguo colaborador sin tenerlo presente."
+      ],
+      "bullets": [
+        "Gama autónoma (P4 Mini): configuración local por pulsación prolongada, cero dependencia del móvil.",
+        "Gama híbrida Bluetooth (P12, P10 IP67, Cable Biométrico): gestión de usuarios, horarios temporales e historial de aperturas.",
+        "Carga universal USB-C en toda la gama actual, eliminando cables propietarios antiguos micro-USB.",
+        "Compatibilidad con apertura mediante smartphone cuando llevas guantes o tienes los dedos húmedos."
+      ],
+      "callout": {
+        "label": "Realidad Técnica",
+        "text": "Un candado biométrico de 25-38 € en aleación de zinc prioriza comodidad y trazabilidad de accesos. Si guardas bicicletas de alto valor o maquinaria cara en un trastero aislado, combínalo siempre con un candado mecánico cementado certificado."
+      }
+    },
+    {
+      "id": "bateria-lluvia-y-fallos-comunes",
+      "heading": "Autonomía real, estanqueidad IP67 y qué pasa si se agota la batería",
+      "level": 2,
+      "paragraphs": [
+        "La pregunta más repetida antes de comprar un candado inteligente es qué ocurre cuando la batería interna llega a cero estando el cierre echado. En toda la gama eLinkSmart analizada, el mecanismo permanece bloqueado en modo seguro (fail-secure) para impedir que una descarga eléctrica abra la puerta por sí sola. Cuando la batería cae por debajo del umbral crítico, el LED parpadea en rojo tras cada lectura válida durante decenas de aperturas de margen.",
+        "Si ignoras los avisos y el candado se apaga por completo, basta conectar una batería externa (powerbank) o un cargador de móvil al puerto USB-C inferior para alimentarlo al instante y desbloquearlo con tu huella habitual. En exteriores húmedos conviene optar por el eLinkSmart P10 IP67 y mantener siempre seco y limpio el sensor capacitivo: las gotas de agua o el sudor intenso reducen la conductividad eléctrica de la yema del dedo y generan lecturas fallidas temporales."
+      ],
+      "bullets": [
+        "Autonomía típica de 3 a 6 meses en uso diario antes de requerir recarga USB-C.",
+        "El frío extremo por debajo de 0 °C reduce temporalmente el rendimiento de las celdas de litio.",
+        "En el P10 IP67, verifica tras cada carga que la junta de silicona del USB-C queda sellada al ras.",
+        "Registra dos o tres dedos distintos (por ejemplo, pulgar e índice de ambas manos) para evitar bloqueos por cortes o rozaduras."
+      ]
+    },
+    {
+      "id": "limites-metalurgicos-y-normativas",
+      "heading": "Límites físicos frente a cizalla, radial y normativas específicas",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista de la metalurgia antirrobo, conviene mantener expectativas claras. Los modelos eLinkSmart utilizan cuerpos de aleación de zinc fundido y arcos de acero inoxidable de 4 a 8 mm de grosor; ofrecen buena resistencia frente a la corrosión y frente a intentos de apertura oportunistas sin herramientas, pero no compiten con el acero cementado ni con el carburo de boro de candados certificados bajo UNE-EN 12320 CEN 3-4 o sellos Sold Secure Gold.",
+        "Tampoco deben confundirse con dispositivos regulados para otros ámbitos: si viajas en avión y facturas equipaje necesitas cerraduras homologadas Travel Sentry TSA007 para evitar que aduanas rompa el cierre, y en mantenimiento eléctrico industrial se exigen candados dieléctricos certificados OSHA LOTO con llave única no duplicable. Cada herramienta responde a una norma distinta."
+      ],
+      "bullets": [
+        "Aleación de zinc + acero inox: excelente relación peso/coste y resistencia a oxidación moderada.",
+        "Arcos de 4 a 8 mm vulnerables a cizallas medianas o amoladora/radial si quedan en lugares sin vigilancia.",
+        "Ideal para controlar accesos internos, disuadir robos por descuido y eliminar el problema de copias de llaves."
+      ]
+    },
+    {
+      "id": "consejos-configuracion-huella",
+      "heading": "Cómo configurar el sensor biométrico para lograr lectura a la primera",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de quejas sobre fallos de reconocimiento en candados capacitivos se deben a un registro apresurado durante la primera configuración. Al dar de alta una huella en el eLinkSmart P12, P10 o P4 Mini, evita pulsar siempre exactamente en el mismo punto plano; rota ligeramente la yema en diferentes ángulos durante las capturas sucesivas para que el algoritmo guarde los bordes laterales de la cresta dactilar.",
+        "Si utilizas una versión con Bluetooth App como el P12 o el P10, conserva los permisos de administrador vinculados a tu cuenta principal y asigna nombres descriptivos a cada usuario registrado. De este modo, si pierdes acceso temporal por un vendaje en el dedo principal, podrás abrir desde el teléfono en dos segundos sin esperar a nadie."
+      ],
+      "bullets": [
+        "Limpia el sensor con un paño seco antes de registrar por primera vez los dedos administradores.",
+        "Graba al menos dos dedos por persona para cubrir pequeños cortes o sequedad invernal.",
+        "En exteriores fríos, el Bluetooth App actúa como respaldo inmediato si la piel seca falla en el lector."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir tu candado eLinkSmart en Amazon",
+    "paragraphs": [
+      "Para acertar en el catálogo eLinkSmart empieza evaluando dónde va instalado el candado y si vas a compartirlo. Si buscas proteger una taquilla de gimnasio, una mochila o un casillero de oficina para uso estrictamente personal, el eLinkSmart P4 Mini es la compra más lógica: compacto, económico, rápido de configurar sin aplicaciones y con arco fino compatible con ranuras estrechas.",
+      "Cuando el cierre vaya a utilizarse entre varias personas —familiares, compañeros de trastero, empleados de una tienda o invitados— da el salto al eLinkSmart P12. Su arco de acero inoxidable más grueso, su cuerpo más amplio y la gestión de permisos e historial mediante Bluetooth App compensan con creces la pequeña diferencia de precio.",
+      "Si el candado queda expuesto a lluvia directa en una verja de jardín o una caseta sin tejadillo, elige el eLinkSmart P10 IP67 por su sellado hermético en puerto y lector. Por último, reserva el eLinkSmart Cable Biométrico para atar objetos voluminosos como carritos, terrazas o patinetes en paradas cortas bajo supervisión, recordando siempre que ningún cable flexible sustituye a un antirrobo rígido cementado en estacionamientos prolongados y que conviene registrar al menos dos dedos distintos por usuario para evitar imprevistos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué ocurre si el candado eLinkSmart se queda sin batería estando cerrado?",
+      "answer": "Permanece bloqueado por seguridad, pero nunca queda inutilizado: basta enchufar una batería externa (powerbank) o cargador estándar al puerto USB-C inferior para darle energía inmediata y desbloquearlo con tu huella o desde la app."
+    },
+    {
+      "question": "¿Cuál es la diferencia práctica entre el eLinkSmart P12 y el P10 IP67?",
+      "answer": "Ambos combinan huella dactilar, Bluetooth App y carga USB-C, pero el P12 prioriza un formato algo más robusto y ergonómico para uso general o semicubierto (IP65), mientras que el P10 IP67 refuerza juntas y tapón de silicona para soportar lluvia directa e inmersión breve."
+    },
+    {
+      "question": "¿Necesito tener el móvil cerca para abrir el eLinkSmart P12 o P10?",
+      "answer": "No. Una vez registradas las huellas en la memoria interna del candado, puedes abrirlo directamente con tu dedo sin llevar el teléfono encima. La aplicación Bluetooth solo es necesaria para añadir o borrar usuarios, abrir de forma alternativa o consultar el historial."
+    },
+    {
+      "question": "¿Son seguros los candados eLinkSmart para dejar una bicicleta eléctrica en la calle toda la noche?",
+      "answer": "No. Tanto los modelos de arco de zinc como el Cable Biométrico están pensados para taquillas, accesos internos, casetas o paradas cortas vigiladas. Para estacionamiento nocturno en vía pública necesitas un candado en U o cadena de acero cementado de alta seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-huella-dactilar-biometricos",
+    "mejores-candados-inteligentes-bluetooth-app",
+    "abus-touch-57-45",
+    "que-pasa-si-candado-biometrico-queda-sin-bateria"
+  ]
+}

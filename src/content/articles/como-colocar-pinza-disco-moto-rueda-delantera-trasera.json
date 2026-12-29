@@ -1,0 +1,197 @@
+{
+  "id": 56,
+  "slug": "como-colocar-pinza-disco-moto-rueda-delantera-trasera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-motocicletas-antirrobo",
+  "title": "Dónde Colocar la Pinza de Disco: Rueda Delantera vs Trasera",
+  "metaDescription": "Guía práctica sobre como colocar pinza disco moto correctamente: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "como colocar pinza disco moto correctamente",
+  "secondaryKeywords": [
+    "como colocar pinza disco moto correctamente",
+    "guia candados",
+    "seguridad fisica",
+    "urban security ur10"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como colocar pinza disco moto correctamente",
+  "amazonBrandsModels": [
+    "Urban Security UR10"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "10 mm (eje de acero cementado)",
+    "materialAlloy": "Acero endurecido / Carcasa blindada",
+    "securityRating": "Homologación SRA / Doble cierre",
+    "weatherRating": "Sellado exterior IP65–IP67 (alarma)",
+    "mechanismType": "Cilindro de discos + sensor 3D 120 dB"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1716,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber como colocar pinza disco moto correctamente, la posición más segura es la rueda trasera junto al basculante o la pinza de freno, siempre orientando la cerradura hacia abajo o hacia dentro para dificultar el taladro. La rueda delantera resulta más cómoda en paradas rápidas, aunque es más vulnerable si el ladrón levanta el tren delantero sobre un patín o desmonta la rueda.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de colocación: rueda delantera vs. rueda trasera",
+    "headers": [
+      "Criterio táctico y mecánico",
+      "Rueda delantera",
+      "Rueda trasera",
+      "Doble freno / Combinado"
+    ],
+    "rows": [
+      [
+        "Resistencia ante robo en furgoneta",
+        "Media-baja (se levanta el eje o se usa patín)",
+        "Mayor (peso motor y tracción detrás)",
+        "Alta (bloqueo de ambos ejes)"
+      ],
+      [
+        "Comodidad de acceso diario",
+        "Muy alta (a la vista, sin agacharse tanto)",
+        "Media (zona más sucia cerca de cadena)",
+        "Media-baja (doble maniobra)"
+      ],
+      [
+        "Riesgo de olvido al arrancar",
+        "Alto si no usas cable recordatorio",
+        "Muy alto (menos visible desde el manillar)",
+        "Bajo si montas cable delantero visible"
+      ],
+      [
+        "Protección frente a ataque con radial",
+        "Media (espacio abierto en la horquilla)",
+        "Mayor (basculante y escape limitan el ángulo)",
+        "Máxima en estacionamiento nocturno"
+      ],
+      [
+        "Calibre mínimo recomendado",
+        "10–14 mm en acero cementado (SRA)",
+        "10–14 mm con alarma 120 dB",
+        "Pinza 10–14 mm + cadena 12–14 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urban Security UR10",
+      "badge": "Referencia Antirrobo de Disco",
+      "bestFor": "Motocicletas y maxiscooters estacionados en vía pública que necesitan alarma sonora y resistencia SRA",
+      "shackleSpec": "Eje de cierre de 10 mm en acero especial endurecido",
+      "securitySpec": "Homologación SRA / Doble bloqueo / Alarma 120 dB",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Eje de bloqueo de 10 mm compatible con la gran mayoría de discos perforados",
+        "Sistema de doble cierre que ancla el bulón por ambos extremos",
+        "Sirena integrada de 120 dB con sensor de movimiento diferenciador",
+        "Cilindro de discos SEK Plus Disctech resistente al ganzuado y taladro"
+      ],
+      "pros": [
+        "Doble bloqueo mecánico frente a intentos de palanca o torsión lateral",
+        "Certificación SRA válida para exigir máxima dureza ante cizalla y sierra",
+        "Permite activarse con o sin alarma según el entorno de estacionamiento"
+      ],
+      "cons": [
+        "Requiere revisar la pila de litio CR2 cada 8–12 meses de uso intenso",
+        "Su peso cercano al kilo exige espacio bajo el asiento o bolsa de depósito"
+      ],
+      "analysis": "El Urban Security UR10 combina un eje pasante de 10 mm con arquitectura de doble bloqueo y certificación SRA, una combinación clave cuando buscas proteger tanto la rueda delantera como la trasera. A diferencia de los antirrobos básicos de pin único, su sistema SEK Plus Disctech protege el bombin frente a ganzúas y taladros portátiles, mientras la alarma de 120 dB delata cualquier intento de mover la moto o apoyarla sobre un patín con ruedas. Gracias a su garganta compacta, se adapta sin holgura excesiva al contorno del disco de freno.",
+      "queryES": "Urban Security UR10 candado disco alarma SRA",
+      "queryUS": "Urban Security UR10 motorcycle disc lock alarm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rueda-delantera-vs-trasera",
+      "heading": "Rueda delantera vs. rueda trasera: qué cambia realmente para el ladrón",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar como colocar pinza disco moto correctamente, la primera decisión es elegir entre el tren delantero y el trasero. La mayoría de motoristas coloca la pinza en el disco delantero por pura inercia: queda a la altura de la mano al bajar de la moto y se ve al instante antes de subir. Sin embargo, el disco delantero es el más rápido de neutralizar mediante métodos sin corte: basta deslizar un patín metálico bajo el neumático delantero o desmontar el eje de la rueda en menos de tres minutos si la banda trabaja con herramientas.",
+        "La rueda trasera ofrece ventajas tácticas claras en la calle. El basculante, el silencioso del escape, la corona y el propio neumático ancho reducen el ángulo libre para encajar una radial o amoladora de disco de 115 mm o una cizalla hidráulica portátil. Además, mover una moto arrastrando la rueda trasera bloqueada exige levantar prácticamente todo el peso del motor y del subchasis, lo que dispara el ruido y activa cualquier sensor de inclinación."
+      ],
+      "bullets": [
+        "Rueda delantera: ideal para recados breves de día a la vista de terrazas o comercios, combinada siempre con bloqueo de dirección.",
+        "Rueda trasera: preferible en estacionamientos prolongados o nocturnos porque dificulta el acceso de herramientas de corte.",
+        "En motos con doble disco delantero: si solo llevas una pinza, colócala en el disco del lado izquierdo, más protegido si giras el manillar a tope hacia ese lado."
+      ]
+    },
+    {
+      "id": "posicion-exacta-en-el-disco",
+      "heading": "En qué punto exacto del disco colocar el bulón para evitar golpes en la pinza de freno",
+      "level": 2,
+      "paragraphs": [
+        "No basta con cerrar el antirrobo en cualquier orificio de ventilación del rotor. Si dejas la pinza en el cuadrante superior o justo en el centro de la zona libre del disco, la rueda podrá girar casi media vuelta antes de hacer tope. Ese recorrido libre permite al motorista despistado coger inercia al arrancar, reventando el soporte de la pinza de freno hidráulica (cáliper), doblando el disco o partiendo el guardabarros delantero.",
+        "El ajuste correcto consiste en colocar el antirrobo pegado por delante o por detrás de la propia pinza de freno o de la botella de la horquilla, dejando apenas uno o dos centímetros de juego. Así, si alguien intenta empujar la moto hacia delante o hacia atrás, el cuerpo del candado choca de inmediato sin acumular energía cinética."
+      ],
+      "bullets": [
+        "Si aparcas cuesta abajo o hacia delante: sitúa la pinza justo detrás de la pinza de freno (en el sentido de giro hacia delante) para impedir el primer centímetro de rodadura.",
+        "Evita los radios internos de aluminio en discos flotantes: pasa el eje de acero por los orificios de la pista de frenado o por un alojamiento específico homologado, sin forzar los remaches flotantes.",
+        "Orienta la bocallave hacia el suelo o hacia el interior de la llanta: impedirás que entre lluvia directa, barro y brocas en ángulo recto."
+      ],
+      "callout": {
+        "label": "Regla Anticaída",
+        "text": "Engancha siempre un cable recordatorio fluorescente desde la pinza hasta el puño del acelerador o la maneta de freno. Aunque lleves alarma, el aviso visual en el manillar evita arrancadas bruscas que pueden superar los 400 € en reparación de disco y botella de horquilla."
+      }
+    },
+    {
+      "id": "errores-mecanicos-y-ataques-comunes",
+      "heading": "Errores mecánicos habituales y cómo evitan los ladrones una pinza mal montada",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al usar antirrobos económicos con bulón fino (de 5 o 6 mm) es creer que todos los orificios del disco ofrecen la misma resistencia. En muchos discos tipo wave o floreados de motos trail y deportivas, el borde exterior perforado tiene apenas 4 mm de acero hasta el canto. Un ladrón con una barra de palanca o una cizalla pequeña no corta el candado: parte el propio disco de freno por ese puente estrecho y saca la pinza entera.",
+        "Otro fallo clásico en scooters y motocicletas urbanas es colocar la pinza de disco en la parte baja del rotor cerca de un bordillo alto. Si golpeas el bordillo al mover la moto en el caballete central o la pata de cabra, la carcasa de la alarma recibe impactos secos que terminan desoldando el módulo piezoeléctrico o filtrando humedad por las juntas tóricas."
+      ],
+      "bullets": [
+        "Nunca fijes la pinza en el canto más estrecho del disco si existe un brazo interior o abertura central más sólida.",
+        "Comprueba el grosor real de tu disco (habitualmente 4 a 5,5 mm) y el diámetro de los taladros antes de comprar un eje de 10 o 14 mm.",
+        "Desconfía de los candados con cierre por simple resorte sin doble enganche por bolas o bulón pasante: ceden ante golpes secos o torsión."
+      ]
+    },
+    {
+      "id": "estrategia-combinada-para-noche",
+      "heading": "Cuándo una pinza no basta: combinación con cadena cementada o candado en U",
+      "level": 2,
+      "paragraphs": [
+        "Por muy buena que sea la metalurgia de una pinza de disco —incluso con acero cementado de 14 mm y homologación SRA o ART 4 estrellas—, sigue siendo un bloqueo de rueda, no un anclaje a un punto fijo. Dos personas con una furgoneta pueden cargar una moto de 190 kg en menos de veinte segundos si la rueda no está amarrada a una farola, argolla de suelo o mobiliario autorizado.",
+        "La técnica profesional para pernoctar en la calle o en garajes comunitarios vulnerables pasa por montar el antirrobo de disco con alarma en la rueda delantera como primer escudo acústico y pasar una cadena de eslabones de 12 a 14 mm (o un arco en U largo) por el basculante o el chasis trasero abrazando un anclaje rígido y manteniendo la cadena tensa lejos del asfalto."
+      ],
+      "bullets": [
+        "Paradas diurnas de menos de 1 hora: pinza de disco con alarma de 110–120 dB + bloqueo de manillar.",
+        "Garaje comunitario o noche en calle: pinza de disco trasera o delantera + cadena cementada atada a anclaje fijo.",
+        "Mantenimiento semestral: limpia el cilindro de discos con spray limpiacontactos seco y lubrica con grafito o PTFE seco (nunca aceite espeso que atraiga polvo de pastillas de freno)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué especificaciones revisar antes de comprar tu pinza de disco",
+    "paragraphs": [
+      "Mide siempre con un pie de rey o calibre el diámetro de los orificios de tu disco de freno y la distancia desde el taladro hasta el borde exterior del rotor. Si tu moto admite ejes de 10 mm o 14 mm, descarta los pasadores de 5,5 mm pensados únicamente para ciclomotores o discos pequeños de scooter; el incremento en sección duplica el tiempo necesario para un corte con radial o amoladora.",
+      "Prioriza cerraduras con cilindro de discos tipo XPlus o SEK Plus Disctech, cuerpo de acero cementado con certificación SRA o ART 4 estrellas y doble bloqueo en el extremo del bulón. Si estacionas cerca de tu vivienda o trabajo, añade sirena de 110–120 dB resistente al agua (IP65 o superior) con pilas reemplazables fácilmente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner la pinza de disco en la rueda trasera de cualquier scooter?",
+      "answer": "No en todos. Muchos scooters de baja cilindrada montan freno de tambor trasero o un disco trasero de diámetro muy reducido casi tapado por el cárter de transmisión y el escape. En esos casos deberás colocar la pinza en el disco delantero y complementar con una cadena al basculante o chasis si duerme en la calle."
+    },
+    {
+      "question": "¿Hacia qué lado debo girar el manillar al poner la pinza delantera?",
+      "answer": "Gira siempre el manillar completamente hacia la izquierda para bloquear la dirección de serie y coloca la pinza de disco en el lado izquierdo si tienes doble disco, o pegada a la pinza de freno para que el giro cerrado dificulte al máximo empujar la moto en línea recta."
+    },
+    {
+      "question": "¿Es malo que le dé la lluvia a una pinza de disco con alarma?",
+      "answer": "Las pinzas de gama media-alta cuentan con electrónica encapsulada y juntas herméticas IP65–IP67 diseñadas para aguantar lluvia intensa y lavado suave. Aun así, orientar la cerradura hacia abajo evita que se acumule agua dentro del cilindro de discos y reduce fallos del sensor por humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-disco-moto-con-alarma",
+    "mejores-cadenas-antirrobo-moto-homologadas-sra",
+    "abus-granit-detecto-xplus-8077-analisis",
+    "candados-urban-security-modelos-gamas"
+  ]
+}

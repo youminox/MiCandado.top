@@ -1,0 +1,195 @@
+{
+  "id": 287,
+  "slug": "peso-tamano-ideal-candado-equipaje-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-maletas-tsa-viaje",
+  "title": "Tamaño y Peso Ideal de un Candado para Equipaje de Mano",
+  "metaDescription": "Guía práctica sobre peso tamano candado equipaje mano: explicación técnica clara, tabla de referencia, errores habituales y recomendación real de Yale.",
+  "primaryKeyword": "peso tamano candado equipaje mano",
+  "secondaryKeywords": [
+    "peso tamano candado equipaje mano",
+    "guia candados",
+    "seguridad fisica",
+    "yale ytp1 tsa"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre peso tamano candado equipaje mano",
+  "amazonBrandsModels": [
+    "Yale YTP1 TSA"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "3 - 3,5 mm (arco metálico o cable fino)",
+    "materialAlloy": "Aleación de zinc ligera + arco de acero",
+    "securityRating": "Certificación Travel Sentry TSA007",
+    "weatherRating": "Acabado lacado / anodizado resistente a humedad",
+    "mechanismType": "Combinación reprogramable de 3 diales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1629,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño y peso ideal de un candado para equipaje de mano se sitúa entre 25 y 32 mm de ancho de cuerpo, un peso inferior a 85 gramos y un arco o cable de 3 a 3,5 mm de grosor. Este formato compacto encaja en los ojales estándar de las cremalleras sin rasgar los carros ni restar margen en básculas de aerolíneas.",
+  "comparisonTable": {
+    "caption": "Guía de medidas y pesos recomendados según tipo de equipaje de mano y mochila",
+    "headers": [
+      "Tipo de bulto o maleta",
+      "Ancho de cuerpo ideal",
+      "Grosor de arco / cable",
+      "Peso máximo recomendable",
+      "Sistema más práctico"
+    ],
+    "rows": [
+      [
+        "Maleta rígida de cabina con carros dobles",
+        "28 – 32 mm",
+        "3,0 – 3,5 mm arco rígido o cable corto",
+        "60 – 85 g",
+        "Combinación TSA007 de 3 diales"
+      ],
+      [
+        "Mochila de viaje / portátil bajo asiento",
+        "22 – 28 mm",
+        "2,5 – 3,2 mm cable de acero revestido",
+        "45 – 70 g",
+        "TSA de cable flexible sin aristas"
+      ],
+      [
+        "Bolsa blanda / macuto deportivo",
+        "28 – 34 mm",
+        "3,0 mm cable trenzado con funda vinilo",
+        "65 – 90 g",
+        "TSA007 de cable para carros separados"
+      ],
+      [
+        "Maletín rígido o estuche de cámara (Pelican/similar)",
+        "35 – 40 mm",
+        "4,5 – 6,0 mm acero endurecido",
+        "110 – 160 g",
+        "Arco rígido reforzado (bodega o equipo pro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yale YTP1 TSA",
+      "badge": "Equilibrio Ideal para Cabina",
+      "bestFor": "Maletas trolley de cabina, mochilas urbanas con cremallera doble y bolsas de fin de semana",
+      "shackleSpec": "Arco de acero de ~3,2 mm optimizado para tiradores de cremallera estándar",
+      "securitySpec": "Certificación oficial TSA007 · Combinación de 3 dígitos reiniciable",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Cuerpo compacto de aleación de zinc alrededor de 30 mm que no sobresale de la maleta",
+        "Peso contenido cercano a 65–75 gramos apto para tarifas estrictas de equipaje de mano",
+        "Mecanismo TSA007 reconocible con rombo rojo para inspecciones aeroportuarias sin cortes"
+      ],
+      "pros": [
+        "Diámetro de arco calibrado para pasar por ojales estrechos de cremalleras YKK del n.º 5 y 8",
+        "Dial de 3 ruedas con lectura frontal cómoda y cero llaves pequeñas fáciles de perder en vuelo",
+        "Resistencia mecánica suficiente frente a tirones accidentales en compartimentos superiores"
+      ],
+      "cons": [
+        "No está diseñado como candado anticizalla de alta seguridad: frena hurtos oportunistas, no herramientas",
+        "El arco rígido requiere que los dos tiradores de la cremallera queden bien alineados al juntarse"
+      ],
+      "analysis": "El Yale YTP1 TSA cumple con precisión las restricciones geométricas y de peso del equipaje de cabina moderno. Con un cuerpo compacto de aleación de zinc de en torno a 30 mm y un peso ligero inferior a los 75 gramos, no añade lastre inútil en aerolíneas de bajo coste ni genera palanca excesiva sobre las costuras de la cremallera cuando la maleta rueda por adoquines o entra ajustada en el compartimento superior del avión. Su arco metálico de aproximadamente 3,2 mm representa el punto justo de compatibilidad: entra holgado en la mayoría de carros metálicos de maletas blandas y mochilas de viaje sin quedar tan fino como un alambre frágil. La cerradura homologada TSA007 permite que agentes aduaneros en EE. UU., Canadá o aeropuertos adheridos abran e inspeccionen el bulto con llave maestra si la maleta acaba facturada en puerta de embarque.",
+      "queryES": "Yale YTP1 TSA",
+      "queryUS": "Yale YTP1 TSA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-diametro-arco-en-cremalleras",
+      "heading": "El parámetro invisible: el diámetro exacto del ojal de la cremallera",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar información sobre peso tamano candado equipaje mano, muchos viajeros cometen el error de comprar un candado doméstico robusto de 35 o 40 mm pensando que ofrecerá mayor protección. Al llegar a casa descubren que el arco de acero de 5 o 6 mm no cabe físicamente por los orificios de los tiradores de su maleta de cabina.",
+        "Las cremalleras estándar de mochilas y trolleys de cabina (habitualmente calibres n.º 5, n.º 8 o n.º 10) disponen de ojales interiores de entre 3,5 y 4,5 mm de luz útil. Por eso la inmensa mayoría de candados de viaje de calidad, como el Yale YTP1 TSA, calibran su arco o cable entre 3 y 3,5 mm. Un grosor superior obliga a forzar los carros metálicos o directamente impide cerrar la maleta."
+      ],
+      "bullets": [
+        "Mide el agujero del tirador con una regla o compara frente a una broca de 3 o 4 mm antes de comprar.",
+        "Arcos de 2 mm resultan demasiado finos y pueden doblarse si alguien tira fuerte de la cremallera.",
+        "El rango óptimo universal para cabina está entre 3,0 y 3,5 mm de diámetro."
+      ]
+    },
+    {
+      "id": "peso-y-volumen-en-aerolineas-low-cost",
+      "heading": "Cuánto debe pesar un candado de cabina para no estorbar ni dañar la maleta",
+      "level": 2,
+      "paragraphs": [
+        "En vuelos con límites estrictos de 7, 8 o 10 kg para el equipaje de mano, llevar tres candados pesados de latón de 180 gramos cada uno consume más de medio kilo en herrajes muertos. Un candado de viaje bien proporcionado en aleación de zinc o aluminio Titalium pesa entre 45 y 85 gramos, manteniendo rigidez estructural sin penalizar la báscula.",
+        "Más importante aún que la báscula es el efecto péndulo sobre la cremallera. Un cuerpo excesivamente grande y pesado colgado de dos tiradores finos golpea la carcasa del trolley en cada escalón y ejerce torsión continua sobre las pestañas de los carros de cremallera, pudiendo partir el ojal de fundición durante un traslado rápido por la terminal."
+      ],
+      "bullets": [
+        "Peso dulce para cabina: 50 a 80 gramos por unidad.",
+        "Altura total recomendable por debajo de 60–65 mm para evitar enganches en medidores metálicos de equipaje.",
+        "Perfiles redondeados y sin aristas vivas que evitan rasgar telas de mochilas vecinas en el portaequipajes."
+      ],
+      "callout": {
+        "label": "Nota sobre Facturación en Puerta",
+        "text": "Aunque viajes solo con maleta de mano, muchas aerolíneas envían los trolleys de cabina a bodega cuando el vuelo va lleno. Elegir desde el principio un tamaño compacto con certificación TSA007 garantiza que, si tu maleta baja a bodega, aduanas pueda revisarla sin reventar las cremalleras."
+      }
+    },
+    {
+      "id": "arco-rigido-vs-cable-acero-para-cabina",
+      "heading": "Arco rígido compacto frente a cable flexible: cuándo conviene cada formato",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de las dimensiones ideales para cabina conviven dos arquitecturas: el candado compacto de arco rígido (como el Yale YTP1 TSA) y el candado de cable flexible de acero trenzado recubierto de vinilo. La elección técnica depende de cómo estén diseñados los carros de tu bolsa.",
+        "En maletas rígidas o semirrígidas cuyos dos tiradores se juntan exactamente cara con cara y quedan planos contra un hueco de la carcasa, el arco rígido ofrece un ajuste limpio, menor desgaste por rozamiento y mayor resistencia frente a torsión con un bolígrafo o palanca improvisada. En cambio, en mochilas de montaña, bolsas de deporte o maletas con ojales desplazados que no alinean en paralelo, un cable flexible de 3 mm atraviesa sin tensión ambos tiradores y permite incluso enganchar la mochila a un reposabrazos mientras esperas en la estación."
+      ],
+      "bullets": [
+        "Arco rígido de 3–3,5 mm: ideal para trolleys con carros enfrentados y taquillas ligeras de hostal.",
+        "Cable flexible de 3 mm: imprescindible si los agujeros de las cremalleras no coinciden en ángulo.",
+        "Para taquillas o casilleros de albergue (hostels), ten a mano un candado separado de 40 mm y arco de 6 mm."
+      ]
+    },
+    {
+      "id": "limites-reales-de-seguridad-y-errores-viaje",
+      "heading": "Qué protege realmente un candado de equipaje y los errores más comunes",
+      "level": 2,
+      "paragraphs": [
+        "Conviene mantener expectativas realistas sobre la cerrajería de viaje: ningún candado de 3 mm convierte una maleta de tela o policarbonato en una caja fuerte. Una cremallera textil tradicional se puede abrir clavando la punta de un bolígrafo entre los dientes si el ladrón no tiene escrúpulos, aunque un candado colocado impide volver a deslizar el carro para disimular el hurto rápido en un autobús, tren o sala de embarque.",
+        "La función real de estos candados compactos es eliminar el hurto oportunista silencioso —evitar que alguien abra el bolsillo del pasaporte o portátil en segundos mientras duermes o cargas otra bolsa— y evitar aperturas accidentales por golpes. Para mejorar la protección de base, busca maletas con cremallera doble antiperforación y evita modelos TSA con llaves simples sin combinación."
+      ],
+      "bullets": [
+        "Error 1: comprar un candado de ferretería de 40 mm que no entra por los carros de la mochila.",
+        "Error 2: usar llaves diminutas de 20 mm que acaban extraviadas en controles de seguridad.",
+        "Error 3: olvidar girar los diales al cerrar y dejar la combinación puesta a la vista."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar tu candado para equipaje de cabina",
+    "paragraphs": [
+      "Mide primero la distancia entre los dos carros cerrados de tu maleta o mochila y comprueba el ancho del orificio. Si los tiradores quedan alineados juntos y buscas ligereza, durabilidad y apertura rápida sin llaves, un modelo compacto entre 28 y 32 mm y menos de 80 gramos como el Yale YTP1 TSA encaja en casi cualquier trolley estándar y responde bien si terminas facturando el bulto en la puerta de embarque.",
+      "Si además vas a dormir en albergues o usar taquillas de gimnasio y consignas en destino, no fuerces el mismo candado fino de maleta en una puerta metálica gruesa: lleva en un bolsillo interior un candado de cuerpo de 40 mm con arco de acero endurecido de 6 mm para la taquilla o casillero y deja el candado TSA ligero exclusivamente para tus cremalleras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se permite pasar controles de aeropuerto con candados puestos en el equipaje de mano?",
+      "answer": "Sí, en la mayoría de aeropuertos internacionales puedes llevar la maleta de cabina cerrada con candado durante el control de seguridad. Si el escáner detecta algún objeto dudoso y necesita inspección manual, el personal te pedirá que la abras delante de ellos, por lo que una combinación de 3 dígitos resulta muy ágil."
+    },
+    {
+      "question": "¿Sirve un candado TSA pequeño de 30 mm para la taquilla o casillero de un hostel?",
+      "answer": "Generalmente no es recomendable. Los ojales de las puertas de taquillas metálicas suelen admitir arcos de 5 a 7 mm y requieren mucha mayor resistencia frente a tirones o palanca. Un arco fino de 3 mm pensado para maletas queda débil y con demasiada holgura en una taquilla."
+    },
+    {
+      "question": "¿Cuántos dígitos son mejores en un candado de equipaje de mano: 3 o 4?",
+      "answer": "Para equipaje de cabina, 3 dígitos ofrecen un tamaño de cuerpo mucho más compacto y ligero (menos de 80 g) con 1.000 combinaciones posibles, más que suficiente para frenar hurtos rápidos en tránsito. Los modelos de 4 diales alargan el cuerpo y pesan algo más."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-tsa-maletas-viaje",
+    "mejores-candados-mochilas-equipaje-estuches",
+    "candado-tsa-forge-cable-acero",
+    "forge-tsa-arco-rigido-alert-analisis"
+  ]
+}

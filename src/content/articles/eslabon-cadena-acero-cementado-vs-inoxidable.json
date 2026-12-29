@@ -1,0 +1,203 @@
+{
+  "id": 176,
+  "slug": "eslabon-cadena-acero-cementado-vs-inoxidable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-portacandados-cadenas-mantenimiento",
+  "title": "Cadena de Acero Cementado vs Inoxidable: Corte y Corrosión",
+  "metaDescription": "Guía práctica sobre cadena acero cementado vs inoxidable seguridad: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "cadena acero cementado vs inoxidable seguridad",
+  "secondaryKeywords": [
+    "cadena acero cementado vs inoxidable seguridad",
+    "guia candados",
+    "seguridad fisica",
+    "abus cadena 10ks"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre cadena acero cementado vs inoxidable seguridad",
+  "amazonBrandsModels": [
+    "ABUS Cadena 10KS"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "8–14 mm eslabón cuadrado / hexagonal",
+    "materialAlloy": "Acero cementado (60+ HRC) vs AISI 316",
+    "securityRating": "Sold Secure Gold / ART 3–4 / SRA",
+    "weatherRating": "Zincado / funda textil vs Inox marino",
+    "mechanismType": "Tratamiento termoquímico vs aleación austenítica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1645,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la comparativa cadena acero cementado vs inoxidable seguridad, el acero cementado ofrece una dureza superficial superior (60–65 HRC) que resiste sierras, cizallas y radiales, mientras que el acero inoxidable AISI 316 es mucho más blando ante el corte pero soporta la corrosión marina indefinidamente. Usa acero cementado para antirrobo y reserva el inoxidable para náutica o cierre ligero.",
+  "comparisonTable": {
+    "caption": "Propiedades metalúrgicas: acero cementado vs. acero inoxidable AISI 304/316",
+    "headers": [
+      "Parámetro técnico",
+      "Acero cementado (ej. ABUS 10KS)",
+      "Acero inoxidable AISI 316",
+      "Acero dulce / sin templar"
+    ],
+    "rows": [
+      [
+        "Dureza superficial",
+        "60 – 65 HRC (cementado)",
+        "18 – 28 HRC (austenítico)",
+        "10 – 15 HRC"
+      ],
+      [
+        "Núcleo interno",
+        "Tenaz (absorbe golpes/frío)",
+        "Dúctil homogéneo",
+        "Blando y maleable"
+      ],
+      [
+        "Resistencia a cizalla 900 mm",
+        "Muy alta (>= 10–12 mm sección)",
+        "Baja-Media (se corta fácil)",
+        "Nula (corte inmediato)"
+      ],
+      [
+        "Resistencia a sierra de mano",
+        "Inmune (desafila la hoja)",
+        "Corta con trabajo moderado",
+        "Corte rápido (< 30 s)"
+      ],
+      [
+        "Corrosión / Salitre",
+        "Media (requiere zincado/funda)",
+        "Excelente (inmersión marina)",
+        "Muy baja (oxida rápido)"
+      ],
+      [
+        "Certificaciones antirrobo",
+        "Sold Secure Gold / ART / SRA",
+        "Ninguna de alta seguridad",
+        "Ninguna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Cadena 10KS",
+      "badge": "Estándar cuadrado de acero cementado",
+      "bestFor": "Anclar motos, e-bikes, portones y generadores a anclajes de suelo o pared",
+      "shackleSpec": "Eslabones cuadrados de 10 mm en acero especial cementado",
+      "securitySpec": "Nivel de seguridad ABUS alto / compatible con candados CEN 4–5",
+      "priceRange": "55 € – 95 € (según longitud 110–200 cm)",
+      "keySpecs": [
+        "Sección cuadrada de 10 mm que dificulta el agarre plano de las mandíbulas de cizalla",
+        "Acero especial cementado en superficie con núcleo dúctil anti-impacto",
+        "Funda textil resistente que protege pinturas, llantas y chasis contra roces",
+        "Disponible en versiones loop (lazo) o estándar para combinar con candados de disco o U"
+      ],
+      "pros": [
+        "Capa exterior de altísima dureza imposible de mellar con sierras de arco manuales",
+        "Geometría cuadrada que reparte la presión y rechaza el filo de cizallas medianas",
+        "Variedad de longitudes reales (110, 140, 170 y 200 cm) para alcanzar anclajes fijos"
+      ],
+      "cons": [
+        "Peso considerable (entre 2,3 y 4,2 kg) poco práctico para llevar en mochila ligera",
+        "Sin funda seca ni mantenimiento, los eslabones pueden marcarse con óxido superficial en costa"
+      ],
+      "analysis": "La ABUS Cadena 10KS ejemplifica por qué el acero cementado manda en seguridad física: sus eslabones cuadrados de 10 mm combinan una corteza carburizada extremadamente dura con un corazón tenaz que no estalla ante golpes de maza ni nitrógeno líquido. Aunque su acabado galvanizado necesita un mínimo cuidado frente a lluvia ácida o salitre marino en comparación con el acero AISI 316, su resistencia frente a cizalla y radial multiplica varias veces la de cualquier cadena inoxidable de igual diámetro.",
+      "queryES": "ABUS cadena 10KS acero cementado",
+      "queryUS": "ABUS 10KS hardened steel security chain"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metalurgia-acero-cementado-vs-inoxidable",
+      "heading": "Diferencia metalúrgica: dureza superficial frente a resistencia química",
+      "level": 2,
+      "paragraphs": [
+        "Elegir mal el metal al comprar una cadena para anclar una motocicleta, una bicicleta eléctrica o la persiana de un local comercial es uno de los errores más caros en cerrajería. El debate sobre cadena acero cementado vs inoxidable seguridad enfrenta dos propiedades físicas que rara vez coexisten al máximo nivel en una misma aleación económica: la dureza mecánica al corte y la pasivación química frente al óxido.",
+        "El acero inoxidable austenítico (como el AISI 304 o el marino AISI 316) incorpora entre un 16 % y un 18 % de cromo, níquel y molibdeno para generar una película pasiva invisible que impide la corrosión incluso sumergido en agua salada. El problema es que no admite temple térmico convencional: su dureza se queda en torno a 20 HRC, de modo que una cizalla de brazo largo o incluso una buena sierra de mano atraviesan un eslabón de 10 mm en pocos segundos. En cambio, el acero cementado (acero al carbono aleado con manganeso, cromo o boro sometido a carburización y temple) alcanza 60 a 65 HRC en su capa externa, manteniendo un núcleo más dúctil y tenaz para que el eslabón no se fracture como un cristal bajo impacto."
+      ],
+      "bullets": [
+        "Acero cementado (case-hardened): capa exterior vitrificada a 60–65 HRC + corazón elástico que absorbe golpes de martillo.",
+        "Acero inoxidable AISI 316: inmejorable frente a humedad extrema, lluvia salina o muelles náuticos, pero blando frente a corte mecánico.",
+        "Geometría del eslabón: la sección cuadrada o hexagonal (como en la ABUS 10KS) reduce los puntos de contacto con la mordaza de la cizalla frente al eslabón redondo."
+      ]
+    },
+    {
+      "id": "comportamiento-frente-a-cizalla-y-radial",
+      "heading": "Respuesta real ante cizalla, sierra y amoladora angular",
+      "level": 2,
+      "paragraphs": [
+        "En ensayos reales con herramientas portátiles, la diferencia entre ambos materiales resulta abismal. Una cadena inoxidable de 10 mm de ferretería náutica cede en menos de cinco segundos bajo una cizalla manual de 750 mm porque sus eslabones redondos permiten que las cuchillas muerdan de lleno y deformen el metal sin oponer resistencia por dureza.",
+        "Por el contrario, un eslabón cuadrado de acero cementado de 10 a 14 mm —especialmente si se combina con un candado de arco de carburo de boro y doble bloqueo por bolas con grado CEN 4 o 5— desafila al instante las hojas de sierra bi-metal y mella los filos de cizallas de mano. Frente a una radial o amoladora a batería con disco fino de 1 mm, ningún acero es indestructible, pero el acero cementado de gran sección obliga a realizar dos cortes completos por eslabón debido a la tensión del enlace, aumentando el tiempo de ataque, las chispas y el consumo de batería."
+      ],
+      "bullets": [
+        "Sierra de arco manual: patina sobre el acero cementado de 62 HRC; corta el inoxidable en menos de un minuto.",
+        "Cizalla de 900 mm: puede vencer eslabones cementados de 8 mm si apoya en el suelo, pero fracasa frente a perfiles cuadrados de 12–14 mm suspendidos en el aire.",
+        "Amoladora (radial): requiere doble corte en cadena tensa; la funda textil de cadenas como la 10KS tiende además a enredarse si el atacante no la retira primero."
+      ],
+      "callout": {
+        "label": "Nota de Ingeniería sobre Sold Secure y SRA",
+        "text": "No existe ninguna cadena puramente inoxidable AISI 304 o 316 capaz de superar los ensayos de corte de Sold Secure Gold, ART 4 o la homologación francesa SRA para seguros de moto. Si el vendedor anuncia una cadena inoxidable como antirrobo de alta seguridad, desconfía."
+      }
+    },
+    {
+      "id": "corrosion-y-mantenimiento-en-exterior",
+      "heading": "Cómo proteger una cadena de acero cementado contra la oxidación",
+      "level": 2,
+      "paragraphs": [
+        "El único punto débil del acero al carbono cementado frente al inoxidable aparece en patios descubiertos, garajes muy húmedos o ciudades costeras expuestas al salitre. Para evitar que la corrosión debilite los eslabones o manche el vehículo, los fabricantes aplican baños electrolíticos de zinc, recubrimientos negros tipo Black Granit y fundas textiles de nailon o cordura que repelen parte de la suciedad.",
+        "Sin embargo, esa misma funda textil puede retener agua durante días tras un aguacero si la cadena descansa tirada sobre un charco en el suelo. Mantener la cadena elevada del pavimento —pasándola entre los radios y un anclaje de pared o un poste alto— y aplicar ocasionalmente una fina película de cera anticorrosión o lubricante seco evita que aparezca óxido superficial en las soldaduras de los eslabones."
+      ],
+      "bullets": [
+        "Evita que la cadena toque el suelo húmedo: además de oxidarse, el pavimento sirve de apoyo al atacante para hacer palanca con la cizalla.",
+        "Si la funda de tela se empapa de agua salada, déjala secar estirada al sol o en interior antes de guardarla en el baúl.",
+        "Empareja la cadena cementada con un candado sellado IP65–IP67 y cilindro de discos para que la humedad tampoco bloquee el rotor."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-comprar-cadenas",
+      "heading": "Errores habituales al elegir cadena para portacandados, motos o trasteros",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es comprar cadenas galvanizadas de ferretería industrial por metros creyendo que un eslabón de 10 mm de acero dulce equivale a una cadena antirrobo de seguridad certificada. Aunque tengan idéntico aspecto exterior, el acero dulce sin tratamiento termoquímico de cementación tiene una dureza muy inferior y cae en un segundo ante una cizalla estándar.",
+        "El segundo fallo habitual es desequilibrar el conjunto: anclar una magnífica cadena ABUS 10KS de acero cementado con un candado barato de latón de lengüeta simple con muelle o en un portacandado fino sin protección anticizalla. La seguridad física siempre cede por el punto más blando: asegúrate de que el candado, el anclaje de suelo o pared y la cadena compartan un mismo nivel CEN, ART o Sold Secure."
+      ],
+      "bullets": [
+        "Nunca compres cadenas sin especificar su dureza o certificación (Sold Secure, ART, SRA o nivel fabricante).",
+        "Comprueba que el ancho interior del eslabón permite introducir el arco del candado que ya posees (11 a 14 mm habituales).",
+        "En zonas marinas donde una cadena de amarre no soporte riesgo de robo con cizalla —como un bote auxiliar o una compuerta de riego—, elige AISI 316 sin dudarlo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de decisión rápida: ¿cementado o inoxidable?",
+    "paragraphs": [
+      "Elige siempre acero cementado de sección cuadrada o hexagonal (mínimo 10 mm para bicicletas y e-bikes, 12 a 14 mm para motocicletas y portones) siempre que exista riesgo real de robo con herramientas. Modelos contrastados como la ABUS Cadena 10KS combinados con un candado de doble bloqueo por bolas y cilindro de discos ofrecen la mejor relación entre peso, manejabilidad y resistencia al corte.",
+      "Reserva las cadenas de acero inoxidable AISI 316 exclusivamente para usos náuticos, ambientes químicos agresivos o cerramientos ligeros en primera línea de mar donde la prioridad absoluta sea evitar la oxidación permanente y el riesgo de ataque con cizalla sea mínimo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se oxida mucho una cadena de acero cementado si llueve en la calle?",
+      "answer": "Los modelos de marca incorporan recubrimiento zincado y funda textil que retrasan la oxidación durante años. Puede aparecer algo de pátina superficial en zonas de roce metal contra metal, pero no compromete la integridad estructural si evitas dejarla sumergida en charcos."
+    },
+    {
+      "question": "¿Por qué las cadenas de seguridad tienen eslabones cuadrados y no redondos?",
+      "answer": "El perfil cuadrado o hexagonal impide que las cuchillas planas de una cizalla apoyen de forma uniforme y concentra la presión en las aristas, reduciendo la mordida de la herramienta y elevando el esfuerzo necesario para cortar el acero cementado."
+    },
+    {
+      "question": "¿Qué candado debería usar con una cadena cementada de 10 mm como la ABUS 10KS?",
+      "answer": "Un candado de cuerpo cerrado o arco corto de 11 a 13 mm en acero cementado o carburo de boro, dotado de doble bloqueo por bolas y certificación mínima UNE-EN 12320 CEN 4 o Sold Secure Gold, para no dejar ningún eslabón débil en el cierre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-suelo-pared-moto-bicicleta",
+    "mejores-portacandados-aldabas-anticizalla-cadenas",
+    "abus-granit-wba-100-anclaje-analisis",
+    "urban-security-ur55-anclaje-analisis"
+  ]
+}

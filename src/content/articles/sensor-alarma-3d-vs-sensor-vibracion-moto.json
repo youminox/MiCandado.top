@@ -1,0 +1,191 @@
+{
+  "id": 110,
+  "slug": "sensor-alarma-3d-vs-sensor-vibracion-moto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-motocicletas-antirrobo",
+  "title": "Sensor 3D de Posición vs Vibración en Pinzas con Alarma",
+  "metaDescription": "Guía práctica sobre sensor alarma 3d vs vibracion candado moto: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "sensor alarma 3d vs vibracion candado moto",
+  "secondaryKeywords": [
+    "sensor alarma 3d vs vibracion candado moto",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit detecto xplus 8077"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre sensor alarma 3d vs vibracion candado moto",
+  "amazonBrandsModels": [
+    "ABUS Granit Detecto XPlus 8077"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "10 - 14 mm (pinzas homologadas SRA)",
+    "materialAlloy": "Acero especial cementado / acero inoxidable forjado",
+    "securityRating": "Homologación SRA · Sold Secure Gold",
+    "weatherRating": "Electrónica encapsulada IP66 / IP67",
+    "mechanismType": "Acelerómetro 3D vs piezoeléctrico + cilindro discos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1748,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sensor de posición 3D mide en los tres ejes cualquier cambio de ángulo o movimiento suave de la motocicleta además de los golpes, reduciendo disparos falsos por viento ligero y detectando cuando alguien intenta levantarla en vilo. Un sensor de vibración simple reacciona ante impactos secos pero puede silenciarse ante maniobras lentas o dispararse al mínimo roce ambiental.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre sensores de posición 3D y sensores de vibración convencionales en candados de disco",
+    "headers": [
+      "Criterio técnico",
+      "Sensor de Posición 3D (Acelerómetro MEMS)",
+      "Sensor de Vibración Simple (Piezo / Muelle)"
+    ],
+    "rows": [
+      [
+        "Qué detecta realmente",
+        "Variación de inclinación en ejes X, Y, Z y aceleración",
+        "Choque mecánico o vibración brusca del chasis"
+      ],
+      [
+        "Respuesta al enderezar la moto con suavidad",
+        "Alta: dispara al cambiar el ángulo respecto a la pata de cabra",
+        "Baja: si no hay golpe seco puede tardar o no activarse"
+      ],
+      [
+        "Resistencia a falsas alarmas (viento/lluvia)",
+        "Alta: filtra microvibraciones y se recalibra al rearmarse",
+        "Media-baja en modelos económicos sin función Warning"
+      ],
+      [
+        "Preaviso (función Warning)",
+        "Presente en gamas medias y altas (pitidos previos)",
+        "Variable: frecuente en gamas SRA, ausente en pinzas baratas"
+      ],
+      [
+        "Autonomía típica de batería",
+        "8–12 meses (2 × AAA o pila litio CR2)",
+        "4–10 meses (pilas botón LR44 o litio CR2)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit Detecto XPlus 8077",
+      "badge": "Referencia en Sensor 3D + SRA",
+      "bestFor": "Motocicletas de media y alta cilindrada que duermen en calle o garaje comunitario",
+      "shackleSpec": "13,5 mm Ø acero especial cementado · garganta para disco hasta 7 mm",
+      "securitySpec": "ABUS Nivel 18 · Homologación SRA · Sold Secure Gold",
+      "priceRange": "135 € – 165 €",
+      "keySpecs": [
+        "Detección de posición 3D que analiza movimientos mínimos en los tres ejes espaciales",
+        "Reconocimiento automático de disco: solo arma la alarma de 100 dB al abrazar el freno",
+        "Cilindro de discos ABUS XPlus de alta resistencia contra ganzuado, taladro y tracción",
+        "Alimentación mediante dos pilas estándar AAA fáciles de sustituir en cualquier establecimiento"
+      ],
+      "pros": [
+        "Permite transportar el candado cerrado bajo el asiento o en mochila sin falsos disparos",
+        "Detecta tanto golpes contra el disco como el gesto suave de quitar la pata de cabra",
+        "Blindaje mecánico muy sólido certificado bajo pruebas SRA y Sold Secure Gold"
+      ],
+      "cons": [
+        "Potencia acústica de 100 dB algo más contenida frente a rivales SRA de 120 dB",
+        "Peso de unos 880 g y pasador de 13,5 mm incompatible con discos de orificios estrechos"
+      ],
+      "analysis": "El ABUS Granit Detecto XPlus 8077 ilustra la diferencia práctica entre un circuito electrónico avanzado con detección de posición 3D y las pinzas baratas con sensor de golpes. En lugar de un contacto mecánico simple que salta al menor trueno o bache en el baúl, combina un acelerómetro triaxial con un sensor de presencia metálica en la ranura del disco. Si cierras el candado en vacío para guardarlo en la mochila, emite un pitido breve y permanece en modo transporte silencioso; solo cuando la pinza detecta el acero del disco de freno se arma la vigilancia 3D tras unos segundos de margen para colocar la moto en su pata de cabra. A partir de ese momento, cualquier intento de enderezar la motocicleta, empujarla hacia atrás o golpear el bulón de 13,5 mm de acero cementado dispara una alarma de 100 dB durante 15 segundos antes de recalibrarse en la nueva posición. Todo ello respaldado por el cilindro de discos ABUS XPlus y la homologación SRA.",
+      "queryES": "ABUS Granit Detecto XPlus 8077",
+      "queryUS": "ABUS Granit Detecto XPlus 8077"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisica-entre-acelerometro-3d-y-vibracion",
+      "heading": "Cómo funciona cada sensor por dentro: acelerómetro MEMS frente a contacto mecánico",
+      "level": 2,
+      "paragraphs": [
+        "Para entender qué ofrece un sensor alarma 3d vs vibracion candado moto conviene abrir conceptualmente el módulo electrónico. Un sensor de vibración básico —muy habitual en pinzas económicas de menos de 30 €— suele emplear un pequeño muelle con una masa en la punta, una cápsula piezoeléctrica sencilla o una bola metálica dentro de una cavidad conductora. Cuando un golpe brusco sacude el disco, la inercia mueve el muelle y cierra el circuito eléctrico que dispara la sirena.",
+        "Un sensor de posición 3D, en cambio, utiliza un acelerómetro MEMS triaxial integrado en placa. En el instante en que la alarma termina su cuenta atrás de armado, el microcontrolador memoriza el vector de gravedad exacto en los ejes X, Y y Z. No espera necesariamente un martillazo: si alguien varía apenas unos grados el plano de inclinación del disco o induce un desplazamiento lineal continuado, la diferencia respecto al vector memorizado activa la alerta."
+      ],
+      "bullets": [
+        "Sensor de vibración simple: reacciona a picos de aceleración bruscos, pero puede ignorar movimientos lentos y fluidos.",
+        "Sensor 3D: detecta tanto el choque mecánico como el cambio de ángulo estático al mover la rueda o enderezar la moto.",
+        "Auto-recalibrado: los módulos 3D modernos vuelven a fijar la posición cero tras sonar 15 segundos, aunque un viento fuerte haya movido la funda."
+      ]
+    },
+    {
+      "id": "ataques-silenciosos-y-levantamiento-moto",
+      "heading": "El punto ciego en ciudad: levantar la moto en vilo o deslizar la rueda",
+      "level": 2,
+      "paragraphs": [
+        "El robo organizado de motocicletas rara vez consiste en intentar partir una pinza homologada SRA a martillazos en mitad de una avenida. El método más rápido en motos medias o deportivas consiste en que dos personas enderecen la moto con suavidad, coloquen un patín con ruedas bajo el neumático bloqueado o la carguen directamente a pulso dentro de una furgoneta en menos de treinta segundos.",
+        "Ante esa maniobra ejecutada sin golpes secos, un sensor de vibración mal calibrado puede permanecer mudo hasta que la moto ya está dentro del vehículo. Por el contrario, una pinza con sensor 3D lee de inmediato el giro de la rueda sobre el disco al avanzar unos centímetros o la variación de inclinación al pasar la motocicleta de la pata lateral a posición vertical, disparando la sirena antes de que la rueda abandone la plaza."
+      ],
+      "bullets": [
+        "Cambio de inclinación al levantar la moto de la pata lateral: lectura inmediata en sensores 3D.",
+        "Rotación mínima de la pinza al topar contra la horquilla o la pinza de freno: registrada en los tres ejes.",
+        "Aun con 100 o 120 dB, una pinza de disco jamás sustituye a una cadena cementada anclada a punto fijo durante pernoctas en calle."
+      ],
+      "callout": {
+        "label": "Aclaración sobre el nivel de decibelios",
+        "text": "Que un candado anuncie 120 dB con un sensor barato no mejora la seguridad frente a uno de 100 dB con sensor 3D y acero cementado SRA: la electrónica barata suele fallar tras la primera lluvia o agotarse en semanas."
+      }
+    },
+    {
+      "id": "falsas-alarmas-lluvia-y-funcion-warning",
+      "heading": "Falsas alarmas, viento, estanqueidad IP67 y función Warning",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los motivos por los que muchos motoristas acaban quitando la pila a su candado con alarma son los disparos nocturnos injustificados bajo una tormenta, cuando pasa un camión pesado o al rozar un peatón el espejo. En las pinzas sin filtrado electrónico, la sensibilidad viene fijada mecánicamente por la rigidez de un muelle y reacciona con el mismo ímpetu ante una ráfaga de viento que ante un intento de robo.",
+        "Las gamas avanzadas combinan el algoritmo 3D o un doble procesado de vibración con dos soluciones prácticas: la función Warning (una serie de 5 o 6 pitidos cortos previos cuando detecta un primer movimiento leve, pasando a sirena continua solo si el movimiento persiste en los segundos siguientes) y módulos sellados con estanqueidad IP66 o IP67 frente a lavados a presión. Además, marcas como ABUS añaden reconocimiento automático de disco para que no suene dentro del baúl, mientras que fabricantes como Urban Security o Artago ofrecen modo seleccionable con o sin alarma."
+      ],
+      "bullets": [
+        "Función Warning: avisa al propietario si olvidó quitar la pinza antes de que suene la sirena completa.",
+        "Sellado electrónico IP67: imprescindible si aparcas a la intemperie o lavas la moto con lanza de agua.",
+        "Pilas AAA o litio CR2: huye de candados que usen 6 pilas botón LR44 en serie, muy propensas a sulfatarse con la humedad."
+      ]
+    },
+    {
+      "id": "resistencia-mecanica-manda-sobre-electronica",
+      "heading": "La electrónica no salva un acero malo: qué exige la homologación SRA",
+      "level": 2,
+      "paragraphs": [
+        "Ningún sensor 3D sirve de nada si el cuerpo de la pinza es de fundición de zinc o el pasador mide 6 mm de acero blando. Un ladrón decidido puede cubrir el altavoz de la sirena con cinta aislante gruesa, masilla o espuma de poliuretano para amortiguar el sonido por debajo de 75 dB y reventar un cuerpo frágil con una palanca en cuestión de segundos.",
+        "Por eso el criterio prioritario de compra sigue siendo la mecánica pura: busca pasadores de 10 a 14 mm de acero cementado o acero inoxidable endurecido con doble cierre (que bloquean el bulón por ambos extremos del cuerpo), cilindro de discos antitaladro y certificación independiente SRA o Sold Secure Gold. La electrónica 3D o de doble impacto actúa como multiplicador de alerta y recordatorio anti-olvido, nunca como sustituto del metal."
+      ],
+      "bullets": [
+        "Doble cierre en el bulón: obliga a cortar dos veces o romper el cuerpo forjado.",
+        "Orificio de sirena protegido o interno: dificulta que el agresor tape la salida acústica con un dedo o goma.",
+        "Usa siempre cable recordatorio amarillo al manillar para no doblar el disco de freno en una arrancada distraída."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre sensor 3D y sistema de vibración con preaviso",
+    "paragraphs": [
+      "Si aparcas en calle con frecuencia, en garajes comunitarios donde cualquiera puede entrar detrás de un coche o tienes una motocicleta llamativa de media-alta cilindrada, elige una pinza con sensor de posición 3D y certificación SRA como el ABUS Granit Detecto XPlus 8077 o modelos de gama alta equivalentes con detección dual. Te asegurarás detección real ante movimientos suaves de elevación y evitarás disparos molestos mientras llevas el candado guardado.",
+      "Si tu presupuesto es más contenido o valoras especialmente alcanzar los 120 dB de volumen máximo con posibilidad de activar el cierre en modo silencioso cuando estacionas dentro de un patio privado, los modelos SRA con sensor de impacto calibrado y función Warning previa (como la serie Urban Security o Artago de 14 mm con electrónica IP67) cumplen con creces siempre que verifiques el diámetro libre de los agujeros de tu disco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El sensor 3D salta cuando pasa un autobús al lado de mi moto aparcada?",
+      "answer": "En condiciones normales no. Los acelerómetros 3D con algoritmo calibrado filtran vibraciones rápidas de baja amplitud sin variación de inclinación sostenida, o emiten únicamente un breve aviso previo antes de disparar la sirena principal si el movimiento continúa."
+    },
+    {
+      "question": "¿Se puede tapar el altavoz de una pinza con alarma para anular el sonido?",
+      "answer": "Un atacante puede amortiguar parcialmente la salida acústica con cinta gruesa o espuma si la rejilla es externa, aunque un altavoz piezoeléctrico de 100–120 dB sigue oyéndose a corta distancia. Precisamente por eso es imprescindible que la pinza tenga bulón de 10–14 mm homologado SRA además de alarma."
+    },
+    {
+      "question": "¿Qué ocurre si se acaba la pila del candado con alarma: puedo abrirlo con la llave?",
+      "answer": "Sí, en todas las pinzas mecánicas con alarma el cilindro y el cierre son 100% independientes de la batería. Si las pilas se agotan, la sirena deja de sonar, pero el candado sigue bloqueando el disco y se abre con total normalidad usando su llave física."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-disco-moto-con-alarma",
+    "mejores-cadenas-antirrobo-moto-homologadas-sra",
+    "abus-granit-detecto-xplus-8077-analisis",
+    "candados-urban-security-modelos-gamas"
+  ]
+}

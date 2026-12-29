@@ -1,0 +1,203 @@
+{
+  "id": 64,
+  "slug": "como-descongelar-candado-helado-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-portacandados-cadenas-mantenimiento",
+  "title": "Cómo Descongelar un Candado Helado sin Usar Agua Hirviendo",
+  "metaDescription": "Guía práctica sobre como descongelar candado helado invierno: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "como descongelar candado helado invierno",
+  "secondaryKeywords": [
+    "como descongelar candado helado invierno",
+    "guia candados",
+    "seguridad fisica",
+    "abus ps88 spray"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre como descongelar candado helado invierno",
+  "amazonBrandsModels": [
+    "ABUS PS88 Spray"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "Cánula de precisión (spray 50–125 ml)",
+    "materialAlloy": "Desbloqueante hidrofóbico sin grafito ni silicona",
+    "securityRating": "Seguro para cilindros CEN 1–6 (UNE-EN 12320)",
+    "weatherRating": "Eficaz hasta -25 °C / desplaza humedad",
+    "mechanismType": "Pernos, discos ABUS-Plus y doble bloqueo por bolas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1598,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca eches agua hirviendo sobre un candado helado: el choque térmico dilata de forma desigual el acero cementado, el latón o el Titalium, y el agua residual vuelve a congelarse minutos después dentro de los pernos y muelles. Para abrirlo sin partir la llave, aplica alcohol isopropílico o un spray específico como ABUS PS88, espera dos minutos y seca el mecanismo.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para descongelar un candado helado en invierno",
+    "headers": [
+      "Método",
+      "Tiempo de acción",
+      "Riesgo de re-congelación",
+      "Seguridad para el cilindro",
+      "Veredicto técnico"
+    ],
+    "rows": [
+      [
+        "Spray específico (ABUS PS88)",
+        "1 – 3 minutos",
+        "Muy bajo (desplaza el agua)",
+        "Alta en pernos, discos y bolas",
+        "Recomendado para uso habitual"
+      ],
+      [
+        "Alcohol isopropílico 99 %",
+        "2 – 4 minutos",
+        "Bajo si se lubrica después",
+        "Alta, aunque desengrasa el bombín",
+        "Mejor solución de emergencia"
+      ],
+      [
+        "Calentar la llave con cuidado",
+        "3 – 5 minutos",
+        "Medio (funde solo hielo local)",
+        "Media (no calentar juntas IP67)",
+        "Útil combinado con alcohol"
+      ],
+      [
+        "Secador o aire tibio",
+        "4 – 8 minutos",
+        "Alto si no se evacua humedad",
+        "Alta si no supera 60 °C",
+        "Válido cerca de enchufe eléctrico"
+      ],
+      [
+        "Agua hirviendo",
+        "Segundos (temporal)",
+        "Extremo (bloqueo peor al enfriar)",
+        "Nula: choque térmico y oxidación",
+        "Prohibido en cerrajería"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS PS88 Spray",
+      "badge": "Desbloqueante y Lubricante de Cerrajería",
+      "bestFor": "Candados de exterior, persianas o cortinas metálicas y cerraduras de moto",
+      "shackleSpec": "Bote de 50 ml o 125 ml con tubo aplicador fino",
+      "securitySpec": "Compatible con cilindros de discos XPlus/ABUS-Plus y pernos",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Fórmula no resinosa libre de grafito y silicona sólida",
+        "Capacidad capilar para desplazar agua condensada dentro del rotor",
+        "Apto para prevención invernal y desbloqueo de candados atascados"
+      ],
+      "pros": [
+        "Desplaza la humedad sin dejar pasta pegajosa que atraiga polvo",
+        "No daña discos giratorios ni muelles finos de latón o inox",
+        "Tamaño compacto fácil de llevar en la guantera o mochila"
+      ],
+      "cons": [
+        "Precio por mililitro más alto que sprays multiuso genéricos",
+        "No derrite capas gruesas de hielo exterior tan rápido como el alcohol puro"
+      ],
+      "analysis": "El ABUS PS88 Spray está formulado específicamente para la tolerancia estrecha de los cilindros de seguridad, desde tambores de pernos convencionales hasta sistemas de discos ABUS-Plus o XPlus presentes en candados de grado CEN 4 a 6 según la norma UNE-EN 12320. A diferencia de los aceites espesos o el polvo de grafito mezclado con humedad, su base ligera penetra por capilaridad hasta las bolas del doble bloqueo y expulsa el agua atrapada antes de la helada. Aplicado al inicio del otoño en cierres de persiana o cortina metálica, verjas y anclajes exteriores, reduce drásticamente el agarrotamiento bajo cero y alarga la vida útil de los resortes.",
+      "queryES": "ABUS PS88 Spray lubricante cerraduras",
+      "queryUS": "ABUS PS88 lock lubricant spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-agua-hirviendo",
+      "heading": "Por qué el agua hirviendo empeora el bloqueo y daña la metalurgia",
+      "level": 2,
+      "paragraphs": [
+        "Verter agua a casi 100 °C sobre un candado que está a -5 °C o -10 °C genera un choque térmico brusco entre materiales con distinto coeficiente de dilatación. En un mismo cierre conviven el acero cementado del arco, el cuerpo de latón, acero laminado o aleación Titalium, y pequeños muelles de bronce fosforoso o acero inoxidable AISI 316 dentro del cilindro.",
+        "Aunque el calor inmediato derrita la escarcha superficial y permita girar la llave una vez, el agua líquida se cuela por capilaridad hasta el fondo del bocallave y las cavidades del doble bloqueo por bolas. En cuanto dejas el candado de nuevo a la intemperie, esa película de agua —ya privada de la poca lubricación original que arrastró el chorro— se congela en bloque sólido y sella el rotor con mucha más fuerza que al principio."
+      ],
+      "bullets": [
+        "Contraste térmico severo: puede microfisurar juntas elastoméricas IP65, IP66 o IP67 y fundas termoplásticas.",
+        "Lavado de película protectora: arrastra aceites finos y deja el acero al desnudo frente a la corrosión.",
+        "Re-congelación profunda: el agua baja hasta el último perno y bloquea la inserción completa de la llave."
+      ]
+    },
+    {
+      "id": "donde-se-forma-el-hielo-por-dentro",
+      "heading": "Dónde se atrapa el hielo dentro de distintos tipos de candados",
+      "level": 2,
+      "paragraphs": [
+        "Un candado exterior rara vez se congela por inmersión; casi siempre falla por condensación diurna seguida de helada nocturna o lluvia batiente sin tapa guardapolvo. En cilindros clásicos de cinco o seis pines, una gota basta para soldar un muelle comprimido en posición baja y bloquear toda la línea de corte del tambor.",
+        "En candados de alta seguridad con discos detainers —como los cilindros ABUS-Plus o XPlus habituales en modelos CEN 4 y 5— no hay muelles frágiles en los discos, pero el hielo puede inmovilizar el trinquete superior o bloquear las dos bolas de acero del grillete. Si el candado está montado boca arriba en una cadena de moto, una taquilla o casillero exterior o el suelo de una persiana o cortina metálica, el agua entra por la ranura del arco y se acumula en la base del cuerpo."
+      ],
+      "callout": {
+        "label": "Advertencia Mecánica",
+        "text": "Si la llave solo entra a medias o gira con dureza metálica seca, detente de inmediato. Las llaves de latón niquelado o alpaca se retuercen y parten dentro del bocallave con apenas unos newtons de par extra."
+      }
+    },
+    {
+      "id": "protocolo-seguro-descongelar-candado",
+      "heading": "Protocolo paso a paso para descongelar un candado sin romper la llave",
+      "level": 2,
+      "paragraphs": [
+        "El método más rápido y seguro cuando llegas a tu furgoneta, trastero o portón congelado consiste en atacar el punto de fusión del hielo químicamente sin aportar agua nueva. El alcohol isopropílico (99 %) o un spray descongelante específico con cánula fina rompen el puente cristalino del hielo en cuestión de un par de minutos, evaporando después la humedad arrastrada.",
+        "Si necesitas un apoyo térmico puntual porque el candado está cubierto de hielo compacto en la entrada del arco, calienta únicamente la hoja metálica de la llave con un mechero o entre las manos protegidas, insértala con suavidad sin forzar el giro y repite dos o tres veces hasta que deslice hasta el tope. Nunca acerques llama directa sobre candados con camisa plástica, cerraduras electrónicas ni modelos con retenes de goma IP66/IP67."
+      ],
+      "bullets": [
+        "Paso 1: retira con un guante seco o cepillo la nieve y el hielo superficial alrededor del bocallave y las bases del grillete.",
+        "Paso 2: introduce la cánula de ABUS PS88 o aplica unas gotas de alcohol isopropílico tanto en el bocallave como en los dos orificios donde entra el arco.",
+        "Paso 3: espera de 90 segundos a 3 minutos para que el disolvente funda los cristales internos antes de meter la llave.",
+        "Paso 4: introduce y extrae la llave dos veces con suavidad, abre el candado y seca el arco con un paño limpio.",
+        "Paso 5: aplica una pulsación corta de lubricante seco PTFE o ABUS PS88 para reponer la barrera hidrófuga."
+      ]
+    },
+    {
+      "id": "prevencion-invierno-y-errores-frecuentes",
+      "heading": "Prevención antes de las heladas y errores habituales en invierno",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre abrir un cierre en tres segundos a -8 °C o llegar tarde al trabajo se decide en otoño. Antes de que bajen las temperaturas, limpia la suciedad acumulada en el bocallave con aire comprimido o limpiador seco y aplica un spray específico hidrofóbico. Si el candado cuelga en posición vertical, colócalo siempre con el bocallave mirando hacia abajo y comprueba que el orificio de drenaje inferior no esté taponado por barro o pintura.",
+        "También conviene revisar la idoneidad del propio candado cuando el problema se repite cada diciembre. Los modelos sin tapa protectora y cuerpos de acero laminado sin funda acumulan mucha más agua que un candado con guardapolvo hermético y cuerpo de latón, Titalium o acero inoxidable AISI 316. En lugares expuestos donde un cierre antiguo queda totalmente soldado por corrosión y hielo, muchos usuarios terminan cortándolo con radial o amoladora, un contratiempo caro que se evita con diez segundos de mantenimiento preventivo."
+      ],
+      "bullets": [
+        "Error 1: echar grasa consistente o vaselina dentro del cilindro; se solidifica con el frío y atrapa arenilla.",
+        "Error 2: usar polvo de grafito en exteriores húmedos; forma una pasta abrasiva conductora de humedad.",
+        "Error 3: girar la llave con unos alicates cuando el rotor está clavado; partirás la cabeza o la paleta de la llave."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué llevar encima y cómo elegir candados resistentes a heladas",
+    "paragraphs": [
+      "Guarda en el maletero del coche, en la mochila o en la caja de herramientas un bote pequeño de alcohol isopropílico con gotero junto a un aerosol de ABUS PS88 o lubricante seco PTFE. El primero actúa rápido ante emergencias bajo cero; el segundo mantiene desplazada el agua durante todo el invierno.",
+      "Si vas a renovar el candado de un portón, cadena o trastero expuesto, busca modelos con certificación climática verificada bajo UNE-EN 12320 (los grados CEN 4 a 6 incluyen ensayos de impacto a -20 °C o -40 °C), tapa estanca en el bocallave o cuerpo encapsulado frente a lluvia batiente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el alcohol etílico de farmacia de 96° si no tengo alcohol isopropílico?",
+      "answer": "Sí sirve como recurso de urgencia porque tiene un punto de congelación muy inferior al del agua y disuelve el hielo rápido. Eso sí, al contener un 4 % de agua y desengrasar el metal, debes secar bien el candado tras abrirlo y lubricar el bombín con spray específico."
+    },
+    {
+      "question": "¿Puedo usar WD-40 multiusos normal para descongelar un candado?",
+      "answer": "Puede ayudar a desplazar humedad en un apuro, pero su fórmula multiuso clásica deja una película aceitosa que con el tiempo fija polvo y suciedad en cilindros de precisión. Para uso continuo es preferible ABUS PS88 o un lubricante seco con PTFE."
+    },
+    {
+      "question": "¿Por qué no funciona echar sal en la cerradura como en la carretera?",
+      "answer": "La sal funde el hielo formando salmuera líquida altamente corrosiva. Esa solución salina ataca en días los muelles internos de acero y corroe los pines de latón, dejando el candado inutilizable aunque pase el invierno."
+    },
+    {
+      "question": "¿Qué hago si la llave ya se ha quedado partida dentro del candado helado?",
+      "answer": "Primero descongela completamente el bombín con spray o alcohol para liberar la presión sobre el trozo roto; nunca tires con el rotor aún congelado. Si asoma un milímetro, extráelo con pinzas finas o hoja de sierra de calar; si quedó al ras, evita usar pegamentos y sustituye el candado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-suelo-pared-moto-bicicleta",
+    "mejores-portacandados-aldabas-anticizalla-cadenas",
+    "abus-granit-wba-100-anclaje-analisis",
+    "urban-security-ur55-anclaje-analisis"
+  ]
+}

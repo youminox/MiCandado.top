@@ -1,0 +1,225 @@
+{
+  "id": 295,
+  "slug": "samsonite-tsa-vs-yale-ytp1-viaje",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "candados-maletas-tsa-viaje",
+  "title": "Samsonite TSA vs Yale YTP1: Comparativa de Equipaje",
+  "metaDescription": "Comparamos Samsonite TSA 3-Dial frente a Yale YTP1 TSA punto por punto: grosor de arco, certificaciones, resistencia al corte y cuál conviene comprar.",
+  "primaryKeyword": "samsonite tsa 3-dial vs yale ytp1 tsa",
+  "secondaryKeywords": [
+    "samsonite tsa 3-dial",
+    "yale ytp1 tsa",
+    "comparativa candados",
+    "cual comprar"
+  ],
+  "searchIntentSummary": "Comparativa cara a cara entre Samsonite TSA 3-Dial y Yale YTP1 TSA en seguridad, medidas y precio en Amazon",
+  "amazonBrandsModels": [
+    "Samsonite TSA 3-Dial",
+    "Yale YTP1 TSA"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "~3,0 mm arco acero (ambos para tiradores estándar)",
+    "materialAlloy": "Cuerpo de aleación de zinc fundido + arco de acero endurecido",
+    "securityRating": "Homologación oficial Travel Sentry TSA007 (3 diales / 1.000 comb.)",
+    "weatherRating": "Uso interior de equipaje / resistente a humedad de bodega",
+    "mechanismType": "Combinación numérica reiniciable de 3 dígitos + bombín maestro TSA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "10 min de lectura",
+  "wordCount": 1930,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el Samsonite TSA 3-Dial como el Yale YTP1 TSA ofrecen la misma certificación Travel Sentry TSA007 y un arco fino de unos 3 mm pensado para ojales de cremalleras de maleta. El Yale YTP1 TSA suele ganar en relación calidad-precio e incluye versiones con indicador rojo de inspección aduanera, mientras que el Samsonite TSA 3-Dial destaca por su tacto suave de ruletas y compatibilidad perfecta con tiradores Samsonite.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Samsonite TSA 3-Dial vs Yale YTP1 TSA",
+    "headers": [
+      "Especificación",
+      "Samsonite TSA 3-Dial",
+      "Yale YTP1 TSA"
+    ],
+    "rows": [
+      [
+        "Certificación aduanera",
+        "Travel Sentry TSA007 oficial",
+        "Travel Sentry TSA007 oficial"
+      ],
+      [
+        "Diámetro del arco",
+        "~3,0 mm acero",
+        "~3,0 – 3,2 mm acero (o cable según pack)"
+      ],
+      [
+        "Material del cuerpo",
+        "Aleación de zinc ergonómica",
+        "Aleación de zinc fundido (aprox. 32 mm)"
+      ],
+      [
+        "Combinación",
+        "3 diales reiniciables (1.000 combinaciones)",
+        "3 diales reiniciables (1.000 combinaciones)"
+      ],
+      [
+        "Indicador de apertura TSA",
+        "No en el modelo básico estándar",
+        "Disponible según variante YTP1 con testigo rojo"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "12 € – 18 € (unidad)",
+        "10 € – 15 € (unidad o multipack)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsonite TSA 3-Dial",
+      "badge": "Ganador en Ergonomía y Ajuste en Maletas Blandas",
+      "bestFor": "Maletas blandas y mochilas de cabina con tiradores finos de cremallera",
+      "shackleSpec": "Arco de acero ~3 mm · cuerpo compacto de aleación de zinc (~60 g)",
+      "securitySpec": "Certificación oficial Travel Sentry TSA007 · 3 dígitos configurables",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Licencia oficial Travel Sentry TSA007 para inspección en aeropuertos de EE. UU., Canadá y otros países",
+        "Ruedas numéricas suaves con muescas definidas fáciles de alinear con poca luz",
+        "Arco delgado de ~3 mm calibrado para entrar en ojales estrechos de cremalleras YKK de maleta",
+        "Cuerpo ligero de bordes redondeados que evita engancharse con las cintas transportadoras"
+      ],
+      "pros": [
+        "Calidad de acabado y giro de ruletas superior al de candados genéricos baratos",
+        "Forma estrecha y redondeada que reduce golpes en las cintas de equipaje facturado",
+        "Encaje natural en tiradores de maletas Samsonite, American Tourister y mochilas"
+      ],
+      "cons": [
+        "Precio algo superior al de Yale para prestaciones mecánicas equivalentes",
+        "Sin testigo visual de inspección aduanera en la versión estándar 3-Dial"
+      ],
+      "analysis": "El Samsonite TSA 3-Dial es el estándar clásico de equipaje diseñado por una marca que fabrica millones de maletas al año y conoce de primera mano dónde sufren los candados en bodega. Su cuerpo de aleación de zinc presenta perfiles biselados sin aristas vivas para minimizar la probabilidad de que un rodillo o una cinta de clasificación enganche el candado y arranque los carros de la cremallera. El arco de acero de aproximadamente 3 mm entra con fluidez por los ojales dobles de casi cualquier maleta textil o mochila de viaje sin forzar las costuras. Aunque mecánicamente comparte la arquitectura básica de tres diales y llave maestra TSA007 común en este segmento, destaca por la precisión táctil de sus ruedas numéricas —que no bailan ni se quedan trabadas a medias— y por un botón o giro de reinicio intuitivo que evita bloqueos accidentales al cambiar la clave antes de salir hacia el aeropuerto.",
+      "queryES": "Samsonite TSA 3-Dial candado",
+      "queryUS": "Samsonite Travel Sentry 3-Dial Lock"
+    },
+    {
+      "name": "Yale YTP1 TSA",
+      "badge": "Ganador en Calidad-Precio y Visibilidad",
+      "bestFor": "Viajeros frecuentes que buscan fiabilidad de cerrajería y bajo coste por unidad",
+      "shackleSpec": "Arco de acero ~3 – 3,2 mm (cuerpo ~32 mm) · ~65 g",
+      "securitySpec": "Certificación oficial Travel Sentry TSA007 · Garantía fabricante Yale",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Respaldo de Yale en tolerancias del mecanismo TSA007 y muelle interno del arco",
+        "Cuerpo sólido de aleación de zinc de 32 mm con acabado discreto y números contrastados",
+        "Combinación reiniciable de 3 dígitos con mecanismo protegido contra cambio involuntario",
+        "Excelente disponibilidad en packs dobles para equipar varias maletas gastando menos"
+      ],
+      "pros": [
+        "Más económico por unidad que Samsonite manteniendo certificación TSA007 real",
+        "Números bien contrastados en blanco sobre negro de lectura muy rápida",
+        "Control de calidad consistente en muelle y engranajes de diales frente a clones sin marca"
+      ],
+      "cons": [
+        "Cuerpo ligeramente más recto y anguloso que el diseño redondeado de Samsonite",
+        "El arco rígido corto requiere que los dos tiradores de la cremallera queden juntos"
+      ],
+      "analysis": "El Yale YTP1 TSA traslada el rigor de una marca histórica de cerrajería al segmento de candados ligeros de viaje sin inflar el precio por llevar logo de equipaje. Su cuerpo compacto de 32 mm fabricado en aleación de zinc aloja tres discos numéricos con numeración de alto contraste fácil de leer en pasillos de aeropuerto poco iluminados. El arco de acero ronda los 3 a 3,2 mm, suficiente para pasar por los ojales metálicos de maletas, fundas rígidas de portátil y taquillas ligeras de hostales cuando te alojas en habitaciones compartidas. En la versión que incorpora indicador de alerta, un pequeño testigo cambia a rojo si un agente aduanero abrió el equipaje con la llave maestra TSA007, permitiéndote verificar de un vistazo en la cinta de recogida si conviene revisar el interior antes de salir de la terminal. Si necesitas comprar dos o tres candados TSA para toda la familia, suele ofrecer mejor retorno por euro invertido que su rival.",
+      "queryES": "Yale YTP1 TSA candado",
+      "queryUS": "Yale YTP1 TSA Travel Padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-protege-realmente-candado-tsa",
+      "heading": "Qué protege de verdad un candado TSA de 3 mm (y qué no debes esperar)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser completamente honestos sobre los límites físicos de cualquier candado para cremalleras de equipaje, incluidos el Samsonite TSA 3-Dial y el Yale YTP1 TSA. Con un arco de acero de apenas 3 mm y un cuerpo pequeño de aleación de zinc, no están pensados para resistir una cizalla, una palanca ni una apertura forzada de cremallera con bolígrafo en maletas blandas sin cremallera doble antirrobo.",
+        "Su propósito real en viajes aéreos, autobuses y trenes es triple: impedir que alguien abra la maleta al descuido en segundos, evitar que las cremalleras se abran solas por golpes en bodega y permitir que los inspectores aduaneros revisen tu equipaje sin reventar el candado ni dañar los carros de la maleta."
+      ],
+      "bullets": [
+        "Nivel TSA007: abre con la llave maestra oficial usada en controles de EE. UU., Canadá, Reino Unido, Japón o Israel.",
+        "Disuasión frente al hurto oportunista y manipulación rápida en hoteles o consignas.",
+        "Protección mecánica para que los tiradores no se suelten durante la carga."
+      ],
+      "callout": {
+        "label": "Precaución con las cremalleras simples",
+        "text": "En maletas textiles de cremallera sencilla, recuerda que un ladrón puede separar los dientes con la punta de un bolígrafo aunque el candado siga intacto; combina siempre el candado TSA con cremallera doble antirrobo o funda elástica si facturas objetos sensibles."
+      }
+    },
+    {
+      "id": "arco-rigido-vs-cable-en-tiradores-cremallera",
+      "heading": "Arco rígido de 3 mm vs cable flexible en maletas, mochilas y casilleros",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Samsonite TSA 3-Dial estándar como el Yale YTP1 TSA básico emplean un arco metálico rígido de unos 3 mm. Este diseño aporta una ventaja importante frente a los candados de cable trenzado muy fino: no se deshilacha con el tiempo ni cede con unas simples tijeras de oficina, además de quedar firme sin colgar excesivamente fuera de la cremallera.",
+        "Sin embargo, el arco rígido exige que los dos tiradores de la cremallera tengan ojales alineados y de al menos 3,2 a 3,5 mm de paso. En mochilas urbanas con tiradores de cordón grueso o en casilleros de albergue donde el pasador está separado del marco, un candado TSA rígido de maleta no llegará a abrazar el herraje; en esos casos conviene elegir una variante con cable de acero trenzado recubierto."
+      ],
+      "bullets": [
+        "Arco rígido de 3 mm: ideal para maletas rígidas con cremallera doble y mochilas de cabina estándar.",
+        "Arco de cable flexible: necesario si los ojales de la cremallera son muy pequeños o están alejados entre sí."
+      ]
+    },
+    {
+      "id": "como-cambiar-combinacion-sin-bloquearlo",
+      "heading": "Cómo cambiar la combinación de 3 dígitos sin bloquear el candado por error",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno de devoluciones y reseñas negativas en candados de combinación TSA de tres dígitos no es un fallo de fabricación, sino girar por descuido uno de los diales mientras el arco está presionado en posición de ajuste. De fábrica, casi todos llegan configurados en 0-0-0.",
+        "Para cambiar la clave con seguridad en ambos modelos, alinea el 0-0-0, levanta el arco, gíralo 90 grados (o presiona el botón lateral empotrado con la punta de un bolígrafo según la variante concreta), mantén fija esa posición mientras eliges tu nueva clave y devuelve el arco o libera el botón antes de mover cualquier rueda. Prueba la combinación nueva tres veces con la maleta abierta antes de cerrar el equipaje."
+      ],
+      "bullets": [
+        "Nunca uses fechas de nacimiento previsibles ni secuencias como 1-2-3.",
+        "Anota tu clave en una nota protegida del teléfono si llevas varias maletas con combinaciones distintas.",
+        "Comprueba que los tres números quedan centrados exactamente sobre la línea de lectura antes de presionar el cierre."
+      ]
+    },
+    {
+      "id": "resistencia-golpes-bodega-aeropuerto",
+      "heading": "Resistencia a golpes en bodega y cintas transportadoras",
+      "level": 2,
+      "paragraphs": [
+        "El entorno más hostil para un candado de equipaje no es un ladrón con herramienta pesada, sino el manejo automatizado de maletas en bodega y rampas de clasificación. Cuando una maleta de 23 kilos cae de canto sobre un candado que sobresale rígido, la palanca puede arrancar la lengüeta metálica del tirador de la cremallera.",
+        "En este punto, el contorno suavemente redondeado y compacto del Samsonite TSA 3-Dial presenta menos aristas vivas que puedan engancharse en mallas o rodillos. Por su parte, el Yale YTP1 TSA compensa con un cuerpo de aleación de zinc compacto de 32 mm y buen asentamiento del arco. Como buena práctica universal, intenta siempre acomodar los tiradores pegados al lateral de la maleta y evita dejar el candado colgando libremente en el borde superior."
+      ],
+      "callout": {
+        "label": "Consejo para vuelos internacionales",
+        "text": "Si tu maleta rígida ya incorpora cerradura TSA007 integrada en la carcasa, usa el candado externo solo en los compartimentos auxiliares o en la mochila de cabina para no duplicar puntos rígidos expuestos a golpes."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál elegir entre Samsonite TSA 3-Dial y Yale YTP1 TSA",
+    "paragraphs": [
+      "Como ambos modelos cumplen la certificación Travel Sentry TSA007, comparten un arco de alrededor de 3 mm en acero y ofrecen exactamente 1.000 combinaciones posibles mediante tres ruedas reiniciables, la decisión entre el Samsonite TSA 3-Dial y el Yale YTP1 TSA se resuelve por pequeños matices de uso y precio. Compra el Yale YTP1 TSA si buscas la mejor relación calidad-precio o necesitas equipar varias maletas familiares a la vez: suele costar entre un 20 % y un 30 % menos por unidad, ofrece números blancos sobre fondo oscuro muy legibles y en sus versiones con testigo rojo te permite saber al recoger la maleta si aduanas inspeccionó tu equipaje.",
+      "Elige en cambio el Samsonite TSA 3-Dial si valoras unas ruletas con tacto algo más fino y un cuerpo de esquinas redondeadas diseñado específicamente para convivir con tiradores blandos y rozamientos en bodega sin engancharse. Recuerda que ninguno sustituye a un candado de seguridad real para una taquilla o trastero: son accesorios de viaje cómodos, legales para pasar controles aduaneros sin roturas y fiables siempre que los combines con cremalleras en buen estado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio usar candado TSA para viajar a Estados Unidos o Europa?",
+      "answer": "En Europa no es obligatorio, aunque sí muy recomendable para proteger las cremalleras. En vuelos hacia, desde o con escala en Estados Unidos, Canadá o países adheridos a Travel Sentry, si facturas con un candado no TSA y la aduana selecciona tu maleta para revisión física, los agentes están autorizados a cortarlo."
+    },
+    {
+      "question": "¿Caben ambos candados en cualquier cremallera de maleta o mochila?",
+      "answer": "Su arco ronda los 3 mm de grosor, por lo que entran en prácticamente todas las maletas de viaje estándar y mochilas con doble tirador perforado. En cremalleras diminutas de neceseres o estuches puede resultar demasiado grueso."
+    },
+    {
+      "question": "¿Qué hago si olvido la combinación de mi Samsonite o Yale TSA?",
+      "answer": "Al tener solo 1.000 combinaciones (del 000 al 999), si olvidaste la clave puedes probar secuencialmente todas las combinaciones en unos 15 a 25 minutos notando la ligera holgura al acercarte al dígito correcto; la cerradura TSA007 no incluye llave para el usuario."
+    },
+    {
+      "question": "¿Sirve el Yale YTP1 TSA o el Samsonite 3-Dial para la taquilla del gimnasio?",
+      "answer": "Pueden sacarte de un apuro puntual, pero no son lo ideal para taquillas o casilleros de uso diario: su arco de 3 mm es fino frente a tirones o tenazas y el mecanismo TSA007 añade una vía de apertura maestra pensada solo para aeropuertos. Para taquillas es mejor un candado de arco de 6 a 8 mm sin llave TSA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-tsa-maletas-viaje",
+    "mejores-candados-mochilas-equipaje-estuches",
+    "candado-tsa-forge-cable-acero",
+    "como-cambiar-combinacion-candado-tsa-paso-a-paso"
+  ]
+}

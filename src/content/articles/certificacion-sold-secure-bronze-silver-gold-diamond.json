@@ -1,0 +1,192 @@
+{
+  "id": 55,
+  "slug": "certificacion-sold-secure-bronze-silver-gold-diamond",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-bicicletas-patinetes",
+  "title": "Certificación Sold Secure (Bronze a Diamond) Explicada",
+  "metaDescription": "Guía práctica sobre certificacion sold secure candados bicicleta: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "certificacion sold secure candados bicicleta",
+  "secondaryKeywords": [
+    "certificacion sold secure candados bicicleta",
+    "guia candados",
+    "seguridad fisica",
+    "kryptonite evolution series 4"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre certificacion sold secure candados bicicleta",
+  "amazonBrandsModels": [
+    "Kryptonite Evolution Series 4"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "8 – 16 mm (según categoría)",
+    "materialAlloy": "Acero cementado / Compuesto antirradial",
+    "securityRating": "Sold Secure Bronze / Silver / Gold / Diamond",
+    "weatherRating": "Ensayo de durabilidad y corrosión estándar",
+    "mechanismType": "Cilindro de discos o pines testado frente a ganzúa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1620,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La certificación Sold Secure mide en pruebas destructivas reales cuánto tiempo y con qué herramientas resiste un candado antes de abrirse. Para bicicletas y patinetes establece cuatro escalones —Bronze, Silver, Gold y Diamond—, siendo Gold el estándar mínimo frente a cizallas y ganzúas, y Diamond el único nivel que exige aguantar ataques con radial o amoladora.",
+  "comparisonTable": {
+    "caption": "Niveles oficiales Sold Secure para bicicletas (Pedal Cycle) y herramientas probadas",
+    "headers": [
+      "Nivel Sold Secure",
+      "Herramientas de ataque ensayadas",
+      "Resistencia mínima aprox.",
+      "Uso recomendado real"
+    ],
+    "rows": [
+      [
+        "Pedal Cycle Bronze",
+        "Herramientas manuales básicas (alicates, palanca corta)",
+        "1 minuto de ataque básico",
+        "Zonas rurales o paradas vigiladas de minutos"
+      ],
+      [
+        "Pedal Cycle Silver",
+        "Cizalla compacta, sierra de arco, palanca media",
+        "3 minutos frente a herramientas",
+        "Paradas diurnas en zonas de riesgo bajo-medio"
+      ],
+      [
+        "Pedal Cycle Gold",
+        "Cizalla grande, martillo, ganzúas, taladro básico",
+        "5 minutos sin apertura mecánica",
+        "Uso urbano habitual en bicis y e-bikes"
+      ],
+      [
+        "Pedal Cycle Diamond",
+        "Incluye ataque con radial o amoladora de disco",
+        "Resistencia prolongada a corte eléctrico",
+        "E-bikes caras, cargo bikes y riesgo alto nocturno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kryptonite Evolution Series 4",
+      "badge": "Estándar Sold Secure Gold",
+      "bestFor": "Ciclistas urbanos que cumplen pólizas de seguro y buscan protección frente a cizalla y palanca sin cargar el peso de un modelo antirradial extremo",
+      "shackleSpec": "Arco de acero cementado MAX-Performance de 14 mm",
+      "securitySpec": "Certificación oficial Sold Secure Pedal Cycle Gold",
+      "priceRange": "55 € – 80 €",
+      "keySpecs": [
+        "Supera pruebas independientes de corte, torsión, tracción y ganzuado nivel Gold",
+        "Doble cerrojo transversal en ambos extremos del grillete de 14 mm",
+        "Cilindro de discos resistente a perforación y extracción con protector deslizante",
+        "Equilibrio real entre peso portátil (~1,5 kg) y resistencia certificada"
+      ],
+      "pros": [
+        "Sello Gold reconocido por aseguradoras especializadas en bicicletas y VMP",
+        "Resiste cizallas manuales grandes gracias a los 14 mm de acero tratado",
+        "Precio mucho más contenido que los candados Diamond con compuesto cerámico"
+      ],
+      "cons": [
+        "Un disco fino de radial o amoladora a batería puede cortarlo en menos de un minuto",
+        "Requiere un buen soporte en el cuadro para evitar vibraciones en marcha"
+      ],
+      "analysis": "El Kryptonite Evolution Series 4 representa la referencia práctica de la certificación Sold Secure Gold. En el laboratorio de ensayos de Rugby (Reino Unido), este nivel garantiza que un técnico experimentado equipado con cizallas de brazo largo, sierras de metal, cuñas y herramientas de ganzuado no logra abrir el candado en el umbral cronometrado de 5 minutos. Para el usuario medio es el punto dulce: ofrece seguridad real frente al 90 % de los robos callejeros silenciosos sin obligar a desembolsar 200 euros ni cargar más de 2 kilos de metal compuesto.",
+      "queryES": "Kryptonite Evolution Series 4 Sold Secure Gold",
+      "queryUS": "Kryptonite Evolution Series 4 U lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-sold-secure-y-quien-audita",
+      "heading": "Qué es Sold Secure y por qué supera a los baremos propios de cada marca",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas información sobre certificacion sold secure candados bicicleta, te encuentras con un problema común en el sector: casi cada fabricante inventa su propia escala numérica interna (del 1 al 10 en Kryptonite o del 1 al 15 en ABUS). Esas puntuaciones ayudan a comparar modelos dentro de una misma marca, pero no permiten equiparar un nivel 8 de un fabricante con un nivel 10 de otro ni validan la resistencia ante terceros.",
+        "Sold Secure es una entidad independiente sin ánimo de lucro nacida en 1992 por iniciativa de fuerzas policiales británicas y gestionada actualmente por la Master Locksmiths Association (MLA). Sus auditores someten cada candado enviado a pruebas destructivas cronometradas empleando el mismo catálogo de herramientas con el que operan los ladrones reales, otorgando el sello únicamente si el diseño supera tanto el ataque físico como el manipulado del cilindro."
+      ],
+      "bullets": [
+        "Independencia total: las marcas pagan por el ensayo, pero no controlan el veredicto ni los criterios de corte.",
+        "Evaluación integral: no basta un arco grueso; si el bombín se abre en 30 segundos con rastrillado o peine, el candado suspende la categoría.",
+        "Validez en seguros: la inmensa mayoría de pólizas antirrobo para bicicletas y e-bikes en Europa exigen explícitamente Sold Secure Silver, Gold o Diamond según el valor asegurado."
+      ]
+    },
+    {
+      "id": "diferencias-bronze-silver-gold-diamond",
+      "heading": "Desglose técnico: qué diferencia a Bronze, Silver, Gold y Diamond",
+      "level": 2,
+      "paragraphs": [
+        "Los niveles Bronze y Silver cubren ataques de oportunidad con herramientas de mano compactas. Un candado Pedal Cycle Bronze resiste durante un minuto herramientas básicas ocultables en un bolsillo (tenazas pequeñas, palanca ligera o destornillador) y suele corresponder a cables gruesos o cadenas de 5–6 mm. El salto a Silver eleva la exigencia a 3 minutos frente a herramientas manuales más capaces, como cizallas medianas o sierras de arco, terreno típico de candados plegables ligeros y U-Locks de 10–12 mm.",
+        "El verdadero cambio de liga llega con Gold y Diamond. Para obtener Sold Secure Gold (5 minutos de ensayo duro), el candado debe frenar cizallas de gran palanca, golpes de maza, torsión y ataques de ganzuado complejo, lo que normalmente exige acero cementado de 13–14 mm en U o eslabones de 10 mm en cadena. Por encima se sitúa Diamond, introducido específicamente para responder a la plaga de radiales portátiles a batería: incluye un ataque cronometrado de 90 segundos con amoladora angular (y discos de repuesto), exigiendo aleaciones o matrices cerámicas que destruyen varios discos abrasivos antes de ceder."
+      ],
+      "bullets": [
+        "Bronze: defensa básica frente a ladrones ocasionales sin herramientas especializadas; útil solo en paradas cortas con bici a la vista.",
+        "Silver: nivel equilibrado para bicicletas urbanas económicas o como segundo candado para asegurar la rueda delantera.",
+        "Gold: el estándar de referencia para ciudades con riesgo medio-alto y bicicletas entre 500 € y 2.000 €.",
+        "Diamond: imprescindible en bicicletas eléctricas, bicicletas de carga o estacionamientos prolongados en grandes capitales."
+      ],
+      "callout": {
+        "label": "Ojo con la Categoría del Sello",
+        "text": "Sold Secure evalúa distintas familias de producto: Pedal Cycle (bicicletas), Powered Cycle (motos/scooters) y Domestic (trasteros). Un candado puede ser Pedal Cycle Gold pero equivaler solo a Powered Cycle Silver, porque las pruebas de moto emplean herramientas aún más pesadas. Comprueba siempre que la pegatina especifique Pedal Cycle o Powered Cycle."
+      }
+    },
+    {
+      "id": "sold-secure-vs-art-sra-y-cen",
+      "heading": "Cómo se compara Sold Secure frente a ART, SRA y la norma UNE-EN 12320",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado europeo conviven cuatro certificaciones técnicas que conviene no confundir. La norma europea UNE-EN 12320 (grados CEN 1 a 6) está diseñada principalmente para candados industriales, persianas o cortinas metálicas y puertas de almacén, evaluando tracción de arco, torsión y ensayo térmico en laboratorio con cargas estandarizadas, no el uso específico en cuadros de bicicleta.",
+        "Por su parte, el sello holandés ART (1 a 5 estrellas) y el sello francés SRA funcionan bajo una filosofía muy parecida a Sold Secure: ensayos prácticos destructivos orientados a bicicletas (ART 2–3 estrellas) y motocicletas (ART 4–5 y SRA). En términos prácticos, un candado Sold Secure Pedal Cycle Gold suele equivaler a un ART 2 o 3 estrellas, mientras que un Sold Secure Diamond o Powered Cycle Gold suele alinearse con modelos ART 4 y homologación SRA."
+      ],
+      "bullets": [
+        "CEN 1–6 (UNE-EN 12320): referencia metalúrgica para candados de trastero, cierre lateral y verja.",
+        "Sold Secure (UK): estándar dominante en aseguradoras británicas, españolas y plataformas de e-commerce.",
+        "ART (Países Bajos) y SRA (Francia): referentes equivalentes en ciclismo urbano pesado y antirrobos de moto."
+      ]
+    },
+    {
+      "id": "errores-interpretar-certificados-seguros",
+      "heading": "Trampas comerciales y errores habituales al leer la certificación",
+      "level": 2,
+      "paragraphs": [
+        "Un truco de marketing habitual en modelos económicos consiste en anunciar 'probado bajo estándares Sold Secure' o estampar un escudo dorado genérico en el embalaje sin haber pasado nunca la auditoría de Rugby. Para verificar si un candado posee certificación auténtica, puedes consultar el buscador público oficial de Sold Secure por marca y referencia exacta del modelo, comprobando si la homologación sigue vigente.",
+        "Otro error frecuente es confiar en que un sello Gold hace invulnerable la bicicleta ante cualquier circunstancia. Ningún candado de bicicleta es indestructible frente a una amoladora con tiempo ilimitado y discos de diamante; incluso un modelo Gold cede rápido ante una radial si se deja la bici toda la noche en una calle solitaria. La certificación garantiza que el ladrón necesitará herramientas ruidosas o mucho más tiempo, desplazando el riesgo hacia objetivos más fáciles."
+      ],
+      "bullets": [
+        "Verifica la referencia exacta: dentro de una misma gama (por ejemplo, cables vs U-Locks), cada formato tiene un nivel distinto.",
+        "Comprueba la póliza de tu seguro: muchas aseguradoras vinculan la cobertura de robo al uso obligatorio de un candado Gold o Diamond junto a foto de factura.",
+        "No descuides el punto fijo: atar un candado Diamond a una valla fina de aluminio convierte la inversión en papel mojado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué nivel Sold Secure elegir según el valor de tu bicicleta o patinete",
+    "paragraphs": [
+      "Como regla práctica, invierte alrededor del 10 % del valor de tu bicicleta en seguridad certificada. Si circulas con una bicicleta urbana de menos de 400 € en localidades tranquilas y paradas breves, un modelo Sold Secure Silver bien colocado resulta razonable. Si te mueves por capitales o dejas la bicicleta varias horas en aparcabicicletas públicos, el nivel Sold Secure Gold (como el Kryptonite Evolution Series 4 o modelos equivalentes de ABUS o Hiplok) debe ser tu punto de partida irrenunciable.",
+      "Para bicicletas eléctricas superiores a 1.800 €, bicicletas de carga o estacionamientos habituales en zonas con historial de robos con radial o amoladora, da el salto directo a la categoría Sold Secure Diamond con blindaje cerámico o compuesto antirradial en el arco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La certificación Sold Secure tiene fecha de caducidad o se actualiza?",
+      "answer": "Sí, los criterios de ensayo se revisan periódicamente conforme evolucionan las herramientas de robo (como la llegada de amoladoras sin cable cada vez más compactas). Un modelo probado hace años puede perder o variar su categoría al renovarse la auditoría anual."
+    },
+    {
+      "question": "¿Un candado Sold Secure Diamond es imposible de cortar con radial?",
+      "answer": "No es imposible, pero está diseñado para destruir varios discos abrasivos y agotar la batería o paciencia del ladrón en la vía pública. Lo que antes llevaba 20 segundos pasa a exigir varios minutos, ruido extremo, chispas y recambio de discos."
+    },
+    {
+      "question": "¿Sirven los candados Sold Secure de bicicleta para un patinete eléctrico?",
+      "answer": "Totalmente, siempre que su geometría permita abrazar el cuello inferior del patinete sin holguras por donde deslizarlo. De hecho, es la mejor referencia de calidad ante la falta de una certificación exclusiva generalizada para VMP."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-bicicleta-antirrobo-seguros",
+    "mejores-candados-plegables-patinete-ebike",
+    "kryptonite-evolution-series-4",
+    "candados-kryptonite-modelos-gamas"
+  ]
+}

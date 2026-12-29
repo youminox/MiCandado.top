@@ -1,0 +1,195 @@
+{
+  "id": 160,
+  "slug": "como-elegir-grosor-cadena-compatible-candado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-portacandados-cadenas-mantenimiento",
+  "title": "Cómo Emparejar el Eslabón de la Cadena con el Arco del Candado",
+  "metaDescription": "Guía práctica sobre grosor eslabon cadena compatible arco candado: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "grosor eslabon cadena compatible arco candado",
+  "secondaryKeywords": [
+    "grosor eslabon cadena compatible arco candado",
+    "guia candados",
+    "seguridad fisica",
+    "abus cadena 10ks"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre grosor eslabon cadena compatible arco candado",
+  "amazonBrandsModels": [
+    "ABUS Cadena 10KS"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "Arco de 11 - 14 mm compatible según diámetro del eslabón",
+    "materialAlloy": "Acero especial cementado de perfil cuadrado o hexagonal",
+    "securityRating": "Equivalente UNE-EN 12320 CEN 3 - 6 / Sold Secure Gold-Diamond",
+    "weatherRating": "Funda textil hidrofóbica y recubrimiento anticorrosión",
+    "mechanismType": "Cierre de doble bola o pasador pasante tipo monobloque"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "10 min de lectura",
+  "wordCount": 1912,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para emparejar correctamente una cadena de seguridad y un candado, el diámetro del arco debe ajustarse al hueco interno útil del eslabón sin dejar holgura para cizallas ni forzar el cierre. Una cadena de 10 mm suele aceptar arcos de 11 a 14 mm cuando pasa un solo eslabón, mientras que cerrar dos eslabones paralelos exige arcos más anchos o eslabones finales alargados.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de compatibilidad entre grosor de cadena cementada, hueco interno útil y arco del candado",
+    "headers": [
+      "Grosor del eslabón",
+      "Hueco interno típico (ancho útil)",
+      "Arco de candado óptimo (1 eslabón / noose)",
+      "Cierre con 2 eslabones paralelos",
+      "Aplicación recomendada"
+    ],
+    "rows": [
+      [
+        "8 mm (cuadrado)",
+        "12 – 13 mm aprox.",
+        "9 – 11 mm Ø (arco corto)",
+        "Exige arco ancho ≥ 20 mm (poco habitual en U corta)",
+        "Bicicletas urbanas, cancelas secundarias, mobiliario"
+      ],
+      [
+        "10 mm (cuadrado, ej. ABUS 10KS)",
+        "14 – 15 mm aprox.",
+        "11 – 14 mm Ø (ej. Granit 37/55 o 37RK/70)",
+        "Solo si lleva eslabón final sobredimensionado o candado ancho",
+        "Motos en garaje comunitario, trasteros, portones"
+      ],
+      [
+        "12 mm (cuadrado o hexagonal)",
+        "16 – 18 mm aprox.",
+        "12 – 16 mm Ø (candado monobloque o U corta)",
+        "Requiere paso interno de arco ≥ 28 mm o cierre tipo lazo",
+        "Motos de gran cilindrada, anclajes suelo SRA/ART 4*"
+      ],
+      [
+        "14 – 16 mm (extrema)",
+        "19 – 22 mm aprox.",
+        "14 – 18 mm Ø (pasador recto o arco protegido)",
+        "Uso casi exclusivo con lazo/noose o pasador de 16 mm",
+        "Garajes sin vigilancia, motos de alta gama, maquinaria"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Cadena 10KS",
+      "badge": "Estándar de Eslabón Cuadrado 10 mm",
+      "bestFor": "Anclajes de pared o suelo en garajes, bicicletas eléctricas, motos medianas y cierres de naves",
+      "shackleSpec": "Eslabón cuadrado de 10 mm Ø (compatible con arcos de candado de 11 a 14 mm)",
+      "securitySpec": "Nivel ABUS 10/10 en cadenas sueltas · Acero especial cementado",
+      "priceRange": "55 € – 85 € (según longitud de 110 a 200 cm)",
+      "keySpecs": [
+        "Eslabones de sección cuadrada de 10 mm que ofrecen mucha mayor resistencia que el acero redondo equivalente",
+        "Acero aleado con temple específico anticorrosivo y funda textil resistente para no dañar pintura ni llantas",
+        "Compatible de forma directa con candados de alta seguridad ABUS Granit 37/55, 37RK/70 y Diskus 20/70"
+      ],
+      "pros": [
+        "Geometría cuadrada que impide que las mandíbulas de cizallas grandes asienten con ángulo plano",
+        "Hueco interno limpio que acepta pasadores de 12–14 mm con mínimo espacio sobrante",
+        "Amplia variedad de largos (110, 140 y 200 cm) para rodear anclajes de suelo o columnas gruesas"
+      ],
+      "cons": [
+        "No incluye eslabón final sobredimensionado tipo lazo (noose) para reducir peso y coste",
+        "A partir de 140 cm supera fácilmente los 3,5 kg, pensada más para punto fijo que para llevar en mochila"
+      ],
+      "analysis": "La ABUS Cadena 10KS es el ejemplo perfecto para explicar cómo emparejar acero cementado con un candado sin caer en el error del eslabón débil. Al usar eslabones de perfil cuadrado de 10 mm fabricados en acero especial endurecido, supera ampliamente en resistencia a las cadenas ferreteras redondas de 10 o incluso 12 mm sin templar. Su hueco interno está calculado para alojar arcos de candado de entre 11 y 14 mm de diámetro, como un ABUS Granit 37/55 o un 37RK/70 con arco protegido. Esa tolerancia ajustada cumple una doble misión mecánica: aprovecha toda la masa del arco del candado para igualar o superar la resistencia al corte de la propia cadena, y al mismo tiempo rellena casi todo el interior del eslabón para impedir que un ladrón introduzca la punta de una barra de uña o una cizalla mediana por el hueco libre.",
+      "queryES": "ABUS Cadena 10KS",
+      "queryUS": "ABUS Chain 10KS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-eslabon-mas-debil-diametros",
+      "heading": "La regla del eslabón más débil: por qué el arco debe igualar o superar a la cadena",
+      "level": 2,
+      "paragraphs": [
+        "Al planificar grosor eslabon cadena compatible arco candado, la primera ley de la seguridad física es inexorable: un conjunto antirrobo solo resiste tanto como su pieza más fina. De nada sirve invertir más de cien euros en una cadena cementada de 12 o 14 mm si finalmente la cierras con un candado económico de latón cuyo arco mide 7 u 8 mm. El ladrón ni siquiera intentará cortar la cadena; atacará directamente el arco del candado con una tenaza de bolsillo.",
+        "La proporción ideal busca la simetría mecánica. Una cadena cuadrada cementada de 10 mm debería emparejarse con un candado cuyo arco mida entre 11 y 14 mm en acero cementado o carburo de boro (equivalente a grado CEN 4 o superior). ¿Por qué el arco suele ser uno o dos milímetros más grueso que el alambre de la cadena? Porque para liberar una cadena tensa basta con hacer dos cortes en un solo eslabón o un corte único en un candado sin doble bloqueo, y el candado además debe soportar intentos de palanca y torsión sobre la cerradura."
+      ],
+      "bullets": [
+        "Cadena de 8 mm: requiere arco de candado de 9 a 11 mm mínimo (grado CEN 3).",
+        "Cadena de 10 mm (como ABUS 10KS): requiere arco de 11 a 14 mm (grado CEN 4–5).",
+        "Cadena de 12 a 14 mm: exige arco o pasador monobloque de 14 a 16 mm (grado CEN 5–6 / SRA)."
+      ]
+    },
+    {
+      "id": "hueco-interno-paso-doble-vs-lazo",
+      "heading": "El problema geométrico de meter dos eslabones en un candado de arco estrecho",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando el diámetro del arco encaja con el grosor de la cadena, existe un bloqueo de montaje que pilla por sorpresa a muchos compradores: el ancho interior horizontal del arco del candado. En una cadena estándar sin eslabón final tipo lazo (noose), para cerrarla formando un circuito necesitas pasar dos eslabones extremos paralelos por el interior del arco del candado.",
+        "Si un eslabón cuadrado de 10 mm tiene un diámetro exterior total de unos 34 o 35 mm y su hueco interno útil ronda los 14 mm, dos eslabones enfrentados suman un grosor combinado de 20 mm de acero solo en el eje de contacto, además de ocupar todo el ancho de la garganta. Muchos candados acorazados o de arco corto (como los Diskus o los modelos con hombros protectores) solo tienen entre 18 y 22 mm de anchura interna entre patas, haciendo físicamente imposible meter dos eslabones de 10 o 12 mm a la vez."
+      ],
+      "bullets": [
+        "Mide siempre el 'ancho interno' (B) y el 'alto interno' (C) de la ficha del candado antes de pedirlo junto a una cadena.",
+        "Los candados de pasador recto (tipo cierre de bloque o pinza en U monobloque) suelen alojar con más holgura dos eslabones paralelos en línea que un candado clásico en U estrecha.",
+        "Las cadenas tipo 'noose' o de lazo llevan un anillo final alargado por donde pasa el resto de la cadena, permitiendo cerrar el candado sobre un único eslabón final y ganando hasta un 35 % de longitud útil."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Holgura",
+        "text": "Si puedes encajar un candado de arco grueso rellenando casi por completo el hueco del eslabón, mejoras doblemente la seguridad: impides introducir herramientas de palanca y evitas que la cadena quede colgando cerca del suelo donde una cizalla apoyaría un mango."
+      }
+    },
+    {
+      "id": "perfil-cuadrado-hexagonal-vs-redondo",
+      "heading": "Eslabones cuadrados y hexagonales frente a redondos: cómo cambian el ajuste",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cadenas de 10 mm ocupan el mismo espacio ni permiten pasar el mismo candado. Las cadenas industriales o ferreteras convencionales usan acero redondo, cuyo punto de contacto con el arco del candado es curvo y deja algo más de paso libre en las esquinas del óvalo. Sin embargo, las cuchillas de una cizalla grande muerden mucho mejor sobre una sección redonda o sobre eslabones largos sin temple.",
+        "Por el contrario, las cadenas de seguridad como la ABUS 10KS o las gamas SRA de Artago y Kryptonite emplean acero aleado con sección cuadrada o hexagonal. Aunque nominalmente midan 10 mm entre caras planas, su diagonal mide aproximadamente 14,1 mm (10 × √2). Esa diagonal extra reduce ligeramente la ventana interna del eslabón, por lo que un candado de 14 mm de arco puede entrar justo a través de un eslabón recto, pero no doblarse si el eslabón vecino choca contra el cuerpo acorazado del candado."
+      ],
+      "bullets": [
+        "Calcula la diagonal del eslabón cuadrado multiplicando su grosor por 1,41 al comprobar si entra en un portacandados o en un hueco estrecho.",
+        "El perfil cuadrado o hexagonal obliga a abrir más la boca de la cizalla para abarcar las aristas opuestas.",
+        "Nunca compres cadenas de acero inoxidable o galvanizado sin certificar cementación para seguridad exterior: el inoxidable estándar es mucho más blando al corte que el acero aleado templado."
+      ]
+    },
+    {
+      "id": "anclaje-portacandados-y-errores-instalacion",
+      "heading": "Compatibilidad con anclajes de suelo, portacandados y errores al dejar la cadena en el suelo",
+      "level": 2,
+      "paragraphs": [
+        "El tercer elemento del triángulo es el punto fijo al que amarras la cadena: un anclaje de suelo en el garaje, una argolla de pared o un portacandados en una persiana o cortina metálica. Si instalas un anclaje de suelo ABUS WBA 100 o Urban UR55, comprueba qué grosor máximo de cadena pasa por su puente interior; muchos anclajes económicos solo aceptan cadenas de hasta 10 mm si además llevan funda de tela gruesa.",
+        "Por último, el error más grave tras acertar con los diámetros consiste en dejar que el conjunto cadena-candado descanse directamente sobre el hormigón o el asfalto. Cuando un eslabón apoya contra el suelo, el ladrón puede apoyar uno de los mangos de una cizalla de 90 cm en el piso y cargar todo el peso de su cuerpo sobre el brazo superior multiplicando la fuerza de corte. Mantener la cadena tensa y elevada al menos 30 centímetros del suelo neutraliza esa ventaja mecánica."
+      ],
+      "bullets": [
+        "Retira unos centímetros la funda textil de los eslabones finales solo si estorba al cerrar el arco, sin cortar la protección del resto de la cadena.",
+        "En garajes, pasa la cadena por el puente del anclaje y alrededor del basculante o chasis principal de la moto, nunca solo por la rueda desmontable.",
+        "Para puertas metálicas y trasteros, combina la cadena con un portacandados blindado de acero cementado fijado con tornillos pasantes ocultos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Combinaciones probadas de cadena y candado que encajan sin sorpresas",
+    "paragraphs": [
+      "Si buscas una solución equilibrada para garaje, trastero o cancela exterior, empareja la ABUS Cadena 10KS (eslabón cuadrado de 10 mm) con un candado de arco corto en acero cementado y cilindro de discos de 11 a 14 mm, como el ABUS Granit 37/55 o el 37RK/70. En esa pareja, el arco rellena la ventana útil del eslabón con holgura mínima y el nivel de resistencia frente a cizalla y maza queda perfectamente compensado.",
+      "Si necesitas asegurar una moto de alto valor en vía pública o parking compartido y quieres máxima comodidad de cierre, elige una cadena de 12 o 14 mm con eslabón final tipo lazo (noose) acompañada de una mini U de 14–16 mm homologada SRA o un candado de pasador recto específico. Ahorrarás peso en longitud y evitarás problemas al intentar encajar dos eslabones gruesos en un mismo arco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cerrar una cadena de 10 mm con un candado Diskus redondo de 70 mm?",
+      "answer": "Sí, en modelos como el ABUS Diskus 20/70 o 24IB/70 con arco de 10 mm suele pasar un eslabón de 10 mm e incluso dos si el espesor del eslabón no supera los 10 mm y la garganta tiene unos 20 mm de ancho libre, pero conviene verificar exactamente la medida interior de apertura del Diskus porque en cadenas de 12 mm ya no entran dos eslabones."
+    },
+    {
+      "question": "¿Qué diámetro de arco necesita una cadena de 12 mm?",
+      "answer": "Necesita un candado con arco o pasador de entre 12 y 16 mm de diámetro en acero aleado cementado (idealmente grado CEN 5 o 6 o homologación SRA). Un arco inferior a 11 mm convertiría al candado en el punto más vulnerable del conjunto."
+    },
+    {
+      "question": "¿Es mejor una cadena más gruesa o un candado con arco protegido?",
+      "answer": "Ambos deben ir parejos, pero un candado con hombros protectores (shackle guard) o de tipo monobloque con pasador recto dificulta enormemente el acceso de las cizallas al arco, evitando que el ladrón aproveche cualquier holgura en el último eslabón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-suelo-pared-moto-bicicleta",
+    "mejores-portacandados-aldabas-anticizalla-cadenas",
+    "abus-granit-wba-100-anclaje-analisis",
+    "urban-security-ur55-anclaje-analisis"
+  ]
+}

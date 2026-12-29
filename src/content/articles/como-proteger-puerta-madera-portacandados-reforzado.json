@@ -1,0 +1,196 @@
+{
+  "id": 240,
+  "slug": "como-proteger-puerta-madera-portacandados-reforzado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anclajes-portacandados-cadenas-mantenimiento",
+  "title": "Cómo Reforzar Puertas de Madera con Portacandados Pasantes",
+  "metaDescription": "Guía práctica sobre instalar portacandados puerta madera trastero: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "instalar portacandados puerta madera trastero",
+  "secondaryKeywords": [
+    "instalar portacandados puerta madera trastero",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 730eurd"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre instalar portacandados puerta madera trastero",
+  "amazonBrandsModels": [
+    "Master Lock 730EURD"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "Argolla 10–11 mm (acero al boro)",
+    "materialAlloy": "Acero endurecido + argolla acero al boro",
+    "securityRating": "Master Lock Nivel 9 · Grado CEN equivalente 3–4",
+    "weatherRating": "Acero galvanizado / bicromatado interior-exterior",
+    "mechanismType": "Doble bisagra oculta + pernos pasantes de carruaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger una puerta de madera de trastero o caseta sin que el atacante la arranque con palanca, nunca uses tornillos tirafondos: debes instalar un portacandados de acero endurecido con tornillos pasantes de cabeza redonda (pernos de carruaje) ocultos bajo la pletina cerrada, reforzando la cara interior de la hoja con arandelas de ala ancha o una pletina metálica de reparto.",
+  "comparisonTable": {
+    "caption": "Comparativa de fijaciones al instalar un portacandados sobre puerta de madera",
+    "headers": [
+      "Sistema de fijación",
+      "Resistencia a palanca frontal",
+      "Riesgo de desgarro de la madera",
+      "Dificultad de desmontaje exterior",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Tirafondos roscamadera cortos",
+        "Muy baja (< 15 segundos)",
+        "Extremo (arranca astillas)",
+        "Muy fácil si quedan a la vista",
+        "Solo armarios interiores ligeros"
+      ],
+      [
+        "Pernos pasantes M6/M8 con tuerca",
+        "Media-Alta",
+        "Medio si la madera es blanda o hueca",
+        "Muy alta si cabeza queda oculta",
+        "Puertas macizas de ≥ 35 mm"
+      ],
+      [
+        "Pernos pasantes + contraplaca acero",
+        "Muy alta (distribuye carga)",
+        "Muy bajo (no atraviesa hoja)",
+        "Máxima con tuerca autoblocante",
+        "Trasteros, casetas y puertas huecas"
+      ],
+      [
+        "Pernos pasantes + portacandados esquina",
+        "Alta (salva escalón a 90°)",
+        "Bajo usando arandelas DIN 9021",
+        "Alta (bisagra acanalada oculta)",
+        "Puertas solapadas o marcos salientes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 730EURD",
+      "badge": "Ideal en Puertas con Escalón o Esquina",
+      "bestFor": "Puertas de madera de trastero, casetas de jardín y arcones con marco a distinto nivel",
+      "shackleSpec": "Argolla de acero al boro de 10–11 mm · Cuerpo articulado 185 mm",
+      "securitySpec": "Master Lock Nivel 9 · Bisagra acanalada y tornillería oculta",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Cuerpo de acero endurecido de 185 mm con doble articulación de 90°",
+        "Argolla fija de acero al boro endurecido resistente a sierra y cizalla",
+        "Tapa completamente las cabezas de los pernos de montaje cuando está cerrado",
+        "Incluye pernos de carruaje y arandelas de montaje pasante"
+      ],
+      "pros": [
+        "Su doble bisagra absorbe escalones entre la hoja de madera y la jamba sin tensionar el acero",
+        "Oculta todos los tornillos exteriores bajo la pletina acanalada",
+        "Admite candados sólidos de arco de hasta 11 mm o modelos Diskus de 70 mm"
+      ],
+      "cons": [
+        "Requiere taladrar la hoja de lado a lado para colocar los pernos pasantes",
+        "En puertas huecas o de aglomerado fino conviene añadir una pletina trasera extra"
+      ],
+      "analysis": "El Master Lock 730EURD encaja a la perfección cuando necesitas instalar portacandados puerta madera trastero y descubres que la hoja de la puerta no queda enrasada con el marco o requiere girar noventa grados sobre el cerco. Gracias a su doble articulación de bisagra oculta y una longitud de 185 mm, trabaja sin forzar la madera ni dejar holguras por donde meter una pata de cabra. Su pletina nervada de acero endurecido oculta por completo los pernos pasantes incluidos una vez abatida sobre la argolla de acero al boro, impidiendo el desmontaje desde fuera y admitiendo candados anticizalla de arco de hasta 11 mm.",
+      "queryES": "Master Lock 730EURD portacandados reforzado",
+      "queryUS": "Master Lock 730EURD heavy duty hasp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-los-tirafondos-en-madera",
+      "heading": "El error número uno: atornillar sobre madera con tirafondos",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual ver trasteros de madera, casetas de herramientas o puertas de bodega equipadas con un buen candado de latón o acero endurecido colgado de un portacandados fijado con simples tornillos roscamadera (tirafondos). Desde el punto de vista estructural, la cadena de seguridad se rompe por el punto más blando: aunque el candado aguante toneladas de tracción, cuatro tirafondos de 25 mm muerden apenas un par de centímetros de madera de pino o tablero aglomerado.",
+        "Al aplicar fuerza con una palanca plana o un destornillador grande entre la pletina y la puerta, la rosca del tirafondo arranca las fibras de la madera como un sacacorchos en cuestión de segundos. Por eso, el requisito técnico innegociable al instalar portacandados puerta madera trastero es sustituir cualquier tornillo ciego por fijación pasante de lado a lado."
+      ],
+      "bullets": [
+        "Los tirafondos no reparten la carga axial: toda la tracción recae sobre unos pocos milímetros de madera superficial.",
+        "Los tornillos de cabeza Phillips o ranurada a la vista invitan a desmontar la aldaba en silencio con un destornillador eléctrico.",
+        "En puertas huecas tipo panel de abeja, el tirafondo solo sujeta una lámina de 3–4 mm de chapa de madera."
+      ]
+    },
+    {
+      "id": "montaje-pasante-pernos-carruaje-y-contraplaca",
+      "heading": "Cómo montar pernos de carruaje pasantes y contraplaca interior",
+      "level": 2,
+      "paragraphs": [
+        "La fijación profesional sobre madera exige perforar completamente el espesor de la puerta con broca para madera y atravesarla con pernos de carruaje (cuello cuadrado bajo cabeza abombada lisa de métrica M6 o M8). Cuando la pletina abatible del portacandados —como en el Master Lock 730EURD— se cierra sobre la argolla, cubre por completo las cabezas lisas, y aunque alguien lograse acceder a un perno lateral, su forma redonda sin ranura impide girarlo desde el exterior.",
+        "Por la cara interior del trastero, no te conformes con colocar una tuerca pequeña directamente contra la madera, porque bajo un tirón fuerte la tuerca se hunde y atraviesa el tablero. Intercala arandelas de ala ancha (norma DIN 9021) o, mejor aún, una pletina plana de acero de 3 mm de espesor que una todos los pernos entre sí convirtiendo la fijación en un sándwich estructural."
+      ],
+      "bullets": [
+        "Usa tuercas autoblocantes de nailon (DIN 985) o fija la rosca sobrante remachando ligeramente el extremo del espárrago tras apretar.",
+        "Si la puerta es hueca, introduce casquillos metálicos distanciadores dentro del taladro para que al apretar las tuercas no aplastes las dos caras de la puerta.",
+        "Comprueba la holgura de cierre: el portacandados debe quedar totalmente plano y sin tensión lateral antes de marcar los agujeros."
+      ],
+      "callout": {
+        "label": "Regla de Seguridad",
+        "text": "Si montas el portacandados en una puerta que abre hacia afuera, revisa también las bisagras del lado opuesto: de nada sirve reforzar el cierre si los pasadores de las bisagras quedan expuestos y se pueden sacar con un botador y un martillo."
+      }
+    },
+    {
+      "id": "como-resolver-marcos-y-jambas-debiles",
+      "heading": "No olvides la otra mitad: el marco de madera y los escalones a 90°",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios instalan pernos pasantes impecables en la hoja móvil de la puerta, pero fijan la placa de la argolla en el marco (jamba) usando tornillos cortos porque detrás del marco hay muro de ladrillo u hormigón. Si la argolla arranca del cerco con un palanquín, toda la resistencia de la hoja resulta inútil.",
+        "Cuando el marco es un listón estrecho de madera atornillado a la pared, taladra a través del listón y fija la placa de la argolla directamente al muro de ladrillo macizo u hormigón mediante tacos metálicos largos o anclaje químico. Si además existe un escalón físico entre la puerta y el marco, evita doblar a martillazos una pletina rígida y elige un portacandados articulado con doble bisagra oculta que absorba el desnivel a 90 grados."
+      ],
+      "bullets": [
+        "Fija la argolla en pared sólida siempre que el marco de madera tenga menos de 4 cm de fondo.",
+        "Si el marco y la puerta presentan un desnivel de 5–15 mm en el mismo plano, utiliza placas de calzo metálicas detrás de la base.",
+        "Mantén el hueco entre la argolla y el arco del candado al mínimo (1,5–2,5 mm) para impedir la entrada de cizallas o palancas."
+      ]
+    },
+    {
+      "id": "equilibrio-entre-portacandados-y-candado-anticizalla",
+      "heading": "Qué candado emparejar para no crear un punto débil",
+      "level": 2,
+      "paragraphs": [
+        "Al reforzar una puerta de madera de trastero, caseta de obra o garaje, el diámetro interior de la argolla dicta qué candados puedes montar. Un portacandados de acero endurecido con argolla de acero al boro de 10–11 mm soporta sobradamente los ataques manuales habituales si lo acompañas de un candado de arco protegido (shrouded) o un candado circular tipo Diskus cuyo cuerpo cubre casi todo el grillete.",
+        "Evita colgar un candado de arco largo expuesto de latón blando de 40 mm en una aldaba reforzada: el ladrón cortará el arco expuesto con una cizalla pequeña de bolsillo sin llegar a poner a prueba los pernos pasantes. Busca un ajuste ceñido donde el cuerpo del candado quede pegado contra el borde del portacandados."
+      ],
+      "bullets": [
+        "Candados tipo Diskus de 70 mm: ideales cuando el diámetro útil de la argolla ronda los 10–11 mm.",
+        "Candados rectangulares de arco oculto (monobloque): reducen al mínimo la exposición del grillete frente a sierras y cizallas.",
+        "Protege el cilindro en exteriores con un modelo que incorpore tapa guardapolvo y lubricación seca anual."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico antes de comprar e instalar tu portacandados",
+    "paragraphs": [
+      "Mide primero la geometría exacta entre tu puerta de madera y el cerco: si ambas superficies están enrasadas, una pletina recta reforzada funciona perfecta; si hay escalón lateral, esquina a 90° o marco solapado, el Master Lock 730EURD con doble articulación y argolla de acero al boro simplifica el montaje sin debilitar la madera con cortes raros.",
+      "Prepara antes del montaje broca de metal/madera de 8 mm, arandelas de ala ancha o contraplaca interior de acero, y un candado de arco corto o tipo Diskus cuyo diámetro quepa justo en la argolla para eliminar espacio de palanca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner pernos pasantes si la puerta de mi trastero da a una zona comunitaria donde no quiero que se vean tuercas?",
+      "answer": "Las tuercas y la contraplaca siempre quedan por la cara interior del trastero, nunca por fuera. Desde el pasillo comunitario solo se verá la pletina cerrada de acero cubriendo las cabezas lisas de los pernos."
+    },
+    {
+      "question": "¿Qué hago si mi puerta es de madera hueca con refuerzo perimetral estrecho?",
+      "answer": "Si el bastidor macizo del borde de la puerta mide menos de 6–7 cm, utiliza una placa interior larga de acero inoxidable o galvanizado que abrace todo el ancho del portacandados y coloca casquillos metálicos en los taladros para no hundir el panel al apretar."
+    },
+    {
+      "question": "¿Es mejor un portacandados con candado o una cerradura embutida de llave en madera?",
+      "answer": "En puertas delgadas de trastero o caseta (30–40 mm), vaciar la madera para embutir una caja de cerradura debilita muchísimo la estructura alrededor del canto. Un portacandados pasante con contraplaca interior suele ser mucho más resistente al apalancamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anclajes-suelo-pared-moto-bicicleta",
+    "mejores-portacandados-aldabas-anticizalla-cadenas",
+    "abus-granit-wba-100-anclaje-analisis",
+    "urban-security-ur55-anclaje-analisis"
+  ]
+}

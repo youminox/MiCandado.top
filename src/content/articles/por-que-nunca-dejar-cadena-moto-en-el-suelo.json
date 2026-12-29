@@ -1,0 +1,191 @@
+{
+  "id": 58,
+  "slug": "por-que-nunca-dejar-cadena-moto-en-el-suelo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-motocicletas-antirrobo",
+  "title": "Por Qué Nunca Debes Dejar la Cadena de Moto en el Suelo",
+  "metaDescription": "Guía práctica sobre no dejar cadena moto tocando el suelo: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "no dejar cadena moto tocando el suelo",
+  "secondaryKeywords": [
+    "no dejar cadena moto tocando el suelo",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit citychain xplus 1060"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre no dejar cadena moto tocando el suelo",
+  "amazonBrandsModels": [
+    "ABUS Granit CityChain XPlus 1060"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "10 mm (eslabón hexagonal cementado)",
+    "materialAlloy": "Acero endurecido hexagonal + funda textil",
+    "securityRating": "Nivel ABUS 15/20 / SRA / Sold Secure Gold",
+    "weatherRating": "Funda hidrofóbica + tapa antipolvo manual",
+    "mechanismType": "Cilindro de discos ABUS XPlus + Power Cell"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1594,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes procurar no dejar cadena moto tocando el suelo porque el asfalto actúa como punto de apoyo rígido y como yunque. Si los eslabones descansan en el pavimento, el ladrón apoya un brazo de una cizalla de 90 cm contra el suelo y descarga todo su peso corporal sobre el otro, multiplicando la fuerza de corte y facilitando golpes de maza o cincel.",
+  "comparisonTable": {
+    "caption": "Impacto físico de la altura de montaje sobre el tiempo de ataque a una cadena",
+    "headers": [
+      "Posición de la cadena",
+      "Ventaja para el ladrón",
+      "Riesgo de corte con cizalla / maza",
+      "Desgaste de cerradura y funda"
+    ],
+    "rows": [
+      [
+        "Apoyada en el asfalto (suelta)",
+        "Apoyo completo para cizalla y yunque sólido",
+        "Alto (usa peso corporal y golpe directo)",
+        "Alto (agua, sal, barro y rozaduras)"
+      ],
+      [
+        "Colgada a 15–30 cm del suelo (tensa)",
+        "Mínima: eslabones oscilan al intentar cortar",
+        "Muy bajo con cizalla manual",
+        "Bajo (ventilación y secado rápido)"
+      ],
+      [
+        "Enlazada por chasis / basculante a punto alto",
+        "Nula: requiere sujetar cizalla en el aire",
+        "Mínimo sin herramienta eléctrica",
+        "Muy bajo (limpia y elevada)"
+      ],
+      [
+        "Atada a argolla de suelo sin holgura",
+        "Muy reducida si la cadena queda suspendida",
+        "Bajo (poco espacio para apalancar)",
+        "Medio-bajo (revisar altura de anclaje)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit CityChain XPlus 1060",
+      "badge": "Cadena Antirrobo de Alta Gama",
+      "bestFor": "Motoristas que amarran su moto a farolas o anclajes elevados buscando resistencia certificada sin peso extremo",
+      "shackleSpec": "Eslabones hexagonales de 10 mm de acero cementado",
+      "securitySpec": "Nivel ABUS 15/20 / Homologado SRA y Sold Secure Gold",
+      "priceRange": "135 € – 185 €",
+      "keySpecs": [
+        "Cadena hexagonal de 10 mm que dificulta el agarre de mordazas de cizalla",
+        "Tecnología ABUS Power Cell para absorber golpes y tracción sobre el cuerpo",
+        "Cilindro ABUS XPlus de discos resistente a manipulación y taladro",
+        "Funda textil reforzada que protege la pintura de llantas y basculante"
+      ],
+      "pros": [
+        "Longitud de 110 a 170 cm ideal para rodear puntos altos sin que toque el suelo",
+        "Certificación SRA con peso más manejable que las cadenas masivas de 14 mm",
+        "Tapa deslizante manual que sella la bocallave frente a suciedad y lluvia"
+      ],
+      "cons": [
+        "Un eslabón de 10 mm sigue cediendo antes ante una amoladora que uno de 14–16 mm",
+        "El modelo largo de 170 cm pesa alrededor de 3,7 kg en mochila o baúl"
+      ],
+      "analysis": "La ABUS Granit CityChain XPlus 1060 demuestra cómo aprovechar la técnica de tensado elevado. Sus eslabones hexagonales de 10 mm en acero cementado cuentan con homologación SRA y ofrecen la longitud justa (en versiones de 110, 140 y 170 cm) para abrazar el chasis o el basculante y rodear un poste firme manteniendo todo el conjunto suspendido a media altura. Al eliminar el apoyo en el pavimento y proteger la cerradura con el cilindro XPlus encapsulado en tecnología Power Cell, las cizallas manuales pierden su principal palanca.",
+      "queryES": "ABUS Granit CityChain XPlus 1060 cadena moto",
+      "queryUS": "ABUS Granit CityChain XPlus 1060 chain lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-palanca-cizalla-en-suelo",
+      "heading": "La física de la cizalla: por qué el suelo multiplica la fuerza del ladrón",
+      "level": 2,
+      "paragraphs": [
+        "El consejo clásico de no dejar cadena moto tocando el suelo no es una manía estética, sino pura mecánica de palancas. Una cizalla de obra capaz de morder acero cementado de 10 o 12 mm mide entre 90 y 110 centímetros de longitud y pesa más de 5 kilos. En el aire, a la altura de la cintura o la rodilla, una persona apenas logra aplicar la fuerza de sus brazos y pectorales para cerrar las dos empuñaduras.",
+        "Cuando un eslabón o el candado reposa directamente sobre el asfalto o las losas de hormigón, el escenario cambia por completo. El ladrón apoya una de las asas firmemente contra el pavimento, encaja la mordaza en el eslabón tumbado y se deja caer con todo su peso corporal —75 u 85 kilos— sobre el brazo superior. Esa transferencia convierte un corte imposible en el aire en una presión concentrada capaz de vencer aceros de calidad media."
+      ],
+      "bullets": [
+        "En el aire: los eslabones se mueven y giran al apretar la cizalla, dificultando alinear la mordaza a 90 grados.",
+        "En el suelo: la superficie rígida inmoviliza el eslabón y multiplica el par aplicado con todo el peso del torso.",
+        "Con radial o amoladora: sujetar un eslabón suspendido obliga a trabajar con una mano mientras la cadena baila, aumentando el riesgo de que el disco se trabe y parta."
+      ]
+    },
+    {
+      "id": "efecto-yunque-martillo-y-gatos",
+      "heading": "El efecto yunque: martillos, cinceles y gatos hidráulicos",
+      "level": 2,
+      "paragraphs": [
+        "Además de facilitar el trabajo con cizallas, el hormigón de la calle o del garaje comunitario proporciona un yunque gratuito de masa infinita. Para partir un candado de latón, fundición o acero mal templado con un cortaffríos o una maza, es indispensable contar con una base sólida detrás de la pieza que absorba y devuelva la energía del impacto en lugar de disiparla en movimiento.",
+        "Si dejas la cadena tendida en el suelo con bastante holgura, también abres la puerta a ataques silenciosos con gatos de botella hidráulicos o cuñas mecánicas apoyadas entre la acera y el interior del lazo, o incluso al aplastamiento en frío tras aplicar espráis congelantes. Mantener la cadena tensa y elevada anula por completo la estabilidad necesaria para golpear con precisión."
+      ],
+      "bullets": [
+        "Sin base sólida detrás, un golpe de martillo solo hace rebotar el eslabón suspendido.",
+        "Con holgura en el suelo, el ladrón dispone de margen para colocar un calzo de acero bajo el eslabón y golpear desde arriba.",
+        "Los candados de arco largo que cuelgan hasta rozar la acera sufren el mismo riesgo de impacto directo."
+      ],
+      "callout": {
+        "label": "Regla de Altura Mínima",
+        "text": "Tensa la cadena de forma que el eslabón más bajo y el cuerpo del candado queden como mínimo a 20 o 30 centímetros del suelo. Si te sobra longitud, da una vuelta extra alrededor del poste o atraviesa dos puntos distintos del chasis antes de cerrar."
+      }
+    },
+    {
+      "id": "corrosion-humedad-y-suciedad-en-cerradura",
+      "heading": "Suciedad, charcos y sal: el enemigo silencioso de tu cilindro",
+      "level": 2,
+      "paragraphs": [
+        "El robo no es el único problema de arrastrar la cadena por el pavimento. Cuando llueve en ciudad o nieva y se esparce sal fundente en la calzada, el agua sucia cargada de arenilla silícea, aceite de motor y partículas metálicas de pastillas de freno se acumula junto al bordillo. Si el cuerpo de cierre o la funda textil tocan ese charco, la humedad penetra por capilaridad hasta el interior del bombín.",
+        "Con el paso de los meses, la combinación de arena y corrosión agarrota los discos o pines del cilindro, oxida los muelles internos y provoca que la llave se quede atascada justo cuando tienes prisa. Además, una funda empapada y llena de gravilla termina rayando el basculante o los radios de la llanta cada vez que la pasas alrededor de la rueda."
+      ],
+      "bullets": [
+        "Coloca el cuerpo de cierre con la bocallave mirando hacia abajo o protegida tras su tapa deslizante.",
+        "Evita aparcar la cadena sobre rejillas de alcantarilla o zonas donde escurra el agua de lavado de garajes.",
+        "Seca la funda textil si se empapa antes de guardarla en el cofre o mochila para no trasladar corrosión al hueco bajo el asiento."
+      ]
+    },
+    {
+      "id": "como-atar-la-moto-sin-holgura",
+      "heading": "Método práctico para amarrar chasis, basculante y punto fijo sin tocar el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Para conseguir un amarre tenso y elevado necesitas elegir bien tanto el punto de la moto como el anclaje exterior. En la motocicleta, evita pasar la cadena únicamente por la rueda delantera si ésta se suelta fácilmente con una llave Allen de eje; busca siempre el basculante trasero, un travesaño cerrado del subchasis o, como mínimo, la llanta trasera abrazando el brazo del basculante.",
+        "En cuanto al mobiliario o anclaje fijo, rodea el poste a unos 50 o 60 centímetros de altura (asegurándote de que no pueda sacarse la cadena deslizándola por arriba en bolardos bajos) y da un giro adicional si la cadena es de 150–170 cm. Cierra el candado en la parte más alta accesible del bucle, lejos del borde de la acera."
+      ],
+      "bullets": [
+        "Anclaje en la moto: chasis o basculante trasero antes que rueda delantera desmontable.",
+        "Longitud equilibrada: 110–120 cm para anclajes cercanos en garaje; 140–170 cm para postes urbanos gruesos.",
+        "Complemento perfecto: añade una pinza de disco con alarma en el freno delantero para disuadir incluso antes de que toquen la cadena."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la longitud y grosor ideales para que nunca roce el asfalto",
+    "paragraphs": [
+      "Un error muy frecuente consiste en comprar una cadena corta de 85 cm pensando en ahorrar peso y descubrir después que no llega hasta la farola, obligando a atar solo la rueda cerca del suelo. Mide la distancia habitual en tu plaza de garaje o aparcamiento y elige entre 120 cm y 150 cm si amarras a postes urbanos.",
+      "Combina siempre eslabones cementados de 10 a 14 mm (preferiblemente de sección hexagonal o cuadrada y homologación SRA o ART 4/5 estrellas) con una argolla fija anclada en pared o suelo mediante tacos expansivos de seguridad con bolas de acero en las cabezas Allen."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué hago si tengo un anclaje de suelo en el garaje y la cadena toca el hormigón?",
+      "answer": "En anclajes fijados al suelo es casi inevitable que algún eslabón se acerque al pavimento. La solución es pasar la cadena lo más tensa posible por el basculante o la llanta en altura y dar una vuelta de ajuste para que no quede cadena sobrante tendida formando un bucle largo sobre el suelo."
+    },
+    {
+      "question": "¿Es mejor una cadena de 10 mm elevada o una de 14 mm apoyada en el suelo?",
+      "answer": "Una cadena de 14 mm ofrece mayor masa de acero frente a amoladoras, pero si queda tendida en el suelo con holgura facilita el apoyo de cizallas gigantes de dos manos o gatos. Lo óptimo es un grosor mínimo de 12–14 mm montado siempre tenso y separado del pavimento."
+    },
+    {
+      "question": "¿Puedo atar dos motos juntas si no tengo punto fijo cerca?",
+      "answer": "Sí, unir los chasis o basculantes de dos motos elevando la cadena entre ambas reduce drásticamente el riesgo de que se las lleven andando o en volandas, manteniendo la cadena alejada del suelo. Aun así, un anclaje fijo al suelo o poste sólido siempre ofrece mayor seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-disco-moto-con-alarma",
+    "mejores-cadenas-antirrobo-moto-homologadas-sra",
+    "abus-granit-detecto-xplus-8077-analisis",
+    "candados-urban-security-modelos-gamas"
+  ]
+}

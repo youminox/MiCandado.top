@@ -1,0 +1,202 @@
+{
+  "id": 202,
+  "slug": "que-es-acero-carbonitrurado-cementado-cerrajeria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-anticizalla-negocios-persianas",
+  "title": "Qué Es el Acero Cementado y Carbonitrurado en Cerrajería",
+  "metaDescription": "Guía práctica sobre que es acero cementado carbonitrurado: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "que es acero cementado carbonitrurado",
+  "secondaryKeywords": [
+    "que es acero cementado carbonitrurado",
+    "guia candados",
+    "seguridad fisica",
+    "abus granit 37rk/70"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre que es acero cementado carbonitrurado",
+  "amazonBrandsModels": [
+    "ABUS Granit 37RK/70"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "11–14 mm",
+    "materialAlloy": "Acero cementado / Carbonitrurado",
+    "securityRating": "UNE-EN 12320 CEN 5–6",
+    "weatherRating": "Black Granit / IP65",
+    "mechanismType": "Cilindro de discos + doble bola"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1429,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El acero cementado y el carbonitrurado son tratamientos termoquímicos que endurecen la superficie del candado por encima de 60 HRC al difundir carbono (y nitrógeno en el carbonitrurado) a alta temperatura, manteniendo un núcleo tenaz de 35–42 HRC. Así el arco resiste sierras, brocas y cizallas sin quebrarse como un cristal ante golpes de martillo.",
+  "comparisonTable": {
+    "caption": "Comparativa metalúrgica de materiales y tratamientos térmicos en cerrajería",
+    "headers": [
+      "Tratamiento / Aleación",
+      "Dureza superficial",
+      "Comportamiento núcleo",
+      "Resistencia a sierra y cizalla",
+      "Resistencia a impacto"
+    ],
+    "rows": [
+      [
+        "Acero cementado (carburizado)",
+        "58 – 64 HRC (capa 0,6–1,5 mm)",
+        "Tenaz (35 – 42 HRC)",
+        "Muy alta; mella hojas de sierra",
+        "Excelente (no estalla a -40 °C)"
+      ],
+      [
+        "Acero carbonitrurado",
+        "60 – 65 HRC (capa 0,2–0,8 mm)",
+        "Tenaz y uniforme",
+        "Muy alta contra desgaste y lima",
+        "Alta; menor distorsión en piezas"
+      ],
+      [
+        "Carburo de boro (aleado)",
+        "62 – 65 HRC",
+        "Alta rigidez estructural",
+        "Máxima frente a cizalla manual",
+        "Muy buena en arcos 9–12 mm"
+      ],
+      [
+        "Acero templado integral básico",
+        "48 – 55 HRC uniforme",
+        "Frágil si supera 55 HRC",
+        "Media; cede ante cizalla 90 cm",
+        "Riesgo de fractura con frío"
+      ],
+      [
+        "Inoxidable AISI 316 / Titalium",
+        "25 – 35 HRC (sin cementar)",
+        "Dúctil y anticorrosivo",
+        "Baja-media frente a corte",
+        "Alta tenacidad; ideal humedad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ABUS Granit 37RK/70",
+      "badge": "Acero Cementado CEN 5",
+      "bestFor": "Persianas o cortinas metálicas comerciales, almacenes y naves",
+      "shackleSpec": "Arco cementado 14 mm con protector lateral",
+      "securitySpec": "UNE-EN 12320 CEN 5 / Cilindro ABUS Plus",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "Cuerpo y arco de aleación de acero cementado especial",
+        "Cilindro de discos ABUS Plus antitaladro y antiganzúa",
+        "Recubrimiento Black Granit frente a corrosión exterior",
+        "Versión reconfigurable (RK) para igualamiento de llaves"
+      ],
+      "pros": [
+        "Doble barrera de dureza extrema contra cizalla, sierra y broca HSS",
+        "Núcleo tenaz que supera pruebas de impacto a temperaturas bajo cero",
+        "Hombros blindados que bloquean el acceso lateral de herramientas"
+      ],
+      "cons": [
+        "Peso elevado (alrededor de 800 g) poco práctico para uso portátil",
+        "Precio profesional superior al de candados domésticos"
+      ],
+      "analysis": "El ABUS Granit 37RK/70 aprovecha la metalurgia de cementación profunda tanto en su arco extraíble de 14 mm como en la carcasa que rodea las cerraduras. Mientras su piel martensítica frena hojas de sierra bimetálicas y brocas de cobalto, el corazón dúctil absorbe golpes de maza sin fracturarse de forma frágil.",
+      "queryES": "ABUS Granit 37RK/70 candado alta seguridad",
+      "queryUS": "ABUS Granit 37RK/70 high security padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-metalurgico-dureza-vs-tenacidad",
+      "heading": "El dilema del cerrajero: por qué un acero duro de extremo a extremo se rompe",
+      "level": 2,
+      "paragraphs": [
+        "Quien investiga que es acero cementado carbonitrurado en cerrajería suele descubrir enseguida la contradicción básica de la metalurgia: en los aceros al carbono, dureza y tenacidad evolucionan en direcciones opuestas. Si fabricas un arco con acero muy rico en carbono y lo temples por completo por encima de 60 HRC, resistirá una sierra de mano sin problema, pero se comportará como cerámica ante un golpe seco.",
+        "Bastaría enfriar ese arco con spray refrigerante o darle un golpe fuerte con una maza de 2 kg para que saltara en dos trozos por fractura frágil. A la inversa, un acero dulce o un inoxidable AISI 316 soporta golpes y torsión sin partirse, pero una hoja de sierra o una cizalla lo muerde con facilidad. La cementación y el carbonitrurado resuelven este conflicto combinando dos propiedades opuestas en una misma pieza."
+      ],
+      "bullets": [
+        "Piel externa (case): dureza de 58 a 65 HRC para que dientes de sierra, limas, brocas y cizallas resbalen.",
+        "Núcleo interno (core): dureza moderada de 35 a 42 HRC para absorber energía cinética de martillazos y palancas.",
+        "Capa de transición gradual: evita que la corteza dura se desprenda por impacto como un recubrimiento superficial fino."
+      ]
+    },
+    {
+      "id": "como-funciona-cementado-y-carbonitrurado",
+      "heading": "Cómo se fabrican: difusión de carbono frente a carbono más nitrógeno",
+      "level": 2,
+      "paragraphs": [
+        "La cementación (carburización) parte de aceros de bajo carbono (en torno al 0,15–0,22 %) con elementos aleantes como cromo, níquel o molibdeno. Las piezas se introducen en hornos con atmósfera rica en carbono entre 880 °C y 930 °C durante varias horas. Los átomos de carbono migran hacia el interior formando una capa enriquecida de 0,6 a 1,5 mm; tras el temple en aceite y un revenido controlado, solo esa zona exterior alcanza una estructura martensítica ultradura.",
+        "El carbonitrurado trabaja a menor temperatura (entre 800 °C y 870 °C) inyectando simultáneamente carbono y amoniaco para aportar nitrógeno. El nitrógeno estabiliza la austenita, permite templar con enfriamiento más suave —reduciendo alabeos y deformaciones en cuerpos complejos o discos internos— y genera carbonitruros extremadamente resistentes al desgaste abrasivo y a las brocas."
+      ],
+      "callout": {
+        "label": "Nota Metalúrgica",
+        "text": "Una capa cementada en candados de gama CEN 5–6 suele medir alrededor de 1 mm de profundidad. En piezas baratas apenas supera 0,15 mm (temple flash): una vez que la broca o la radial atraviesa esa película, el resto del metal cae blando."
+      }
+    },
+    {
+      "id": "ataques-en-persianas-y-cierres-comerciales",
+      "heading": "Comportamiento ante taladro, sierra, cizalla y nitrógeno líquido",
+      "level": 2,
+      "paragraphs": [
+        "En una persiana o cortina metálica comercial, los ataques silenciosos combinan taladro a batería sobre el cilindro y cizalla o sierra sobre el bulón. Si el cuerpo y la placa frontal antitaladro están carbonitrurados, la broca HSS patina sobre la superficie y pierde su filo por fricción en segundos, a menudo partiéndose por torsión.",
+        "Respecto al mítico ataque con gas refrigerante o nitrógeno líquido seguido de martillazo, la norma UNE-EN 12320 exige ensayos de impacto tras enfriar el candado a -40 °C en los grados CEN 4, CEN 5 y CEN 6, igual que los sellos Sold Secure Gold/Diamond, SRA y ART. El núcleo tenaz de un buen acero cementado absorbe la onda de choque sin propagar grietas, aunque frente a una radial o amoladora con disco abrasivo la única defensa real es aumentar el espesor y proteger el arco dentro del cuerpo."
+      ],
+      "bullets": [
+        "Frente a sierra manual: los dientes de acero rápido (~62 HRC) empatan o pierden frente a una capa cementada de 62–64 HRC.",
+        "Frente a taladro: los modelos con placas giratorias carbonitruradas sobre cilindros ABUS-Plus o XPlus desvían la broca.",
+        "Frente a cizalla: el arco de carburo de boro o acero cementado de 12–14 mm con doble bloqueo por bolas impide el corte y la palanca."
+      ]
+    },
+    {
+      "id": "proteccion-anticorrosion-y-errores-de-compra",
+      "heading": "Por qué el acero cementado se oxida y cómo evitar errores al comprar",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto poco divulgado es que los aceros al carbono aleados para cementación y carbonitrurado no son inoxidables. Sin protección superficial, la lluvia o la salinidad marina oxidan rápidamente el arco o las bolas internas de retención, provocando bloqueos en el cilindro.",
+        "Por eso los fabricantes serios aplican acabados como Black Granit, cromo duro multicapa, zinc-níquel o fundas selladas hasta alcanzar estándares IP65 o IP66. Nunca compres un candado de acero cementado sin sello anticorrosión para la intemperie, ni confundas la palabra «endurecido» (case-hardened genérico en gamas económicas) con piezas certificadas bajo ensayo CEN."
+      ],
+      "bullets": [
+        "Evita confundir latón cromado o aluminio Titalium con acero cementado: son ligeros y resistentes al agua, pero mucho más blandos al corte.",
+        "Comprueba el peso y las especificaciones: un candado de persiana de 70 mm realmente cementado suele superar los 550–750 g.",
+        "Aplica lubricante seco (PTFE) o aceite específico en cerraduras de discos exteriores dos veces al año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena invertir en acero cementado o carbonitrurado",
+    "paragraphs": [
+      "Reserva la metalurgia cementada o carbonitrurada para puntos expuestos a robo deliberado: persianas comerciales, almacenes, furgonetas, trasteros y anclajes de moto. Busca siempre doble bloqueo por bolas, cilindros de discos de alta seguridad y una certificación verificable como UNE-EN 12320 CEN 4–6 o Sold Secure Gold.",
+      "Para taquillas de gimnasio, equipaje TSA007 o bloqueos de seguridad industrial OSHA LOTO en interiores, ese sobrepeso y coste no aportan ventaja real; ahí resultan más prácticos el aluminio anodizado, el latón o el acero inoxidable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor el acero cementado o el carburo de boro para un candado?",
+      "answer": "Ambos ofrecen una dureza superficial muy alta (60–65 HRC). El carburo de boro suele usarse en arcos para maximizar la resistencia al cizallamiento en diámetros de 9 a 11 mm, mientras que el acero cementado aleado destaca en candados macizos de 12 a 16 mm (CEN 5–6) por su equilibrio entre piel dura y núcleo tenaz frente a golpes."
+    },
+    {
+      "question": "¿El tratamiento carbonitrurado evita que el candado se oxide bajo la lluvia?",
+      "answer": "Solo aporta una leve mejora frente al acero crudo, pero no sustituye a un recubrimiento anticorrosión. En exterior necesitas baños zinc-níquel, pintura epoxi técnica como Black Granit o tapones estancos que protejan el cilindro de discos."
+    },
+    {
+      "question": "¿Cómo saber si un candado barato realmente está cementado?",
+      "answer": "Desconfía si no indica norma UNE-EN 12320, peso ni fabricante reconocido. Una prueba sencilla en talleres es pasar suavemente una lima de acero nueva por una zona no visible del arco: si la lima muerde y saca viruta con facilidad, el acero es blando."
+    },
+    {
+      "question": "¿Puedo usar un candado de acero cementado en un puerto o barco?",
+      "answer": "Solo si cuenta con recubrimiento marino certificado y mantenimiento frecuente. Para ambientes de salinidad extrema donde la corrosión es el riesgo principal, suelen funcionar mejor modelos en acero inoxidable AISI 316 con cuerpo cerrado o sellado IP67."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-anticizalla-persianas-comerciales",
+    "mejores-candados-furgonetas-reparto-arco-oculto",
+    "abus-diskus-24ib-70-analisis",
+    "candados-ifam-modelos-gamas"
+  ]
+}

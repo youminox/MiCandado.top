@@ -1,0 +1,191 @@
+{
+  "id": 172,
+  "slug": "funcionan-candados-huella-manos-humedas-sudor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-inteligentes-biometricos",
+  "title": "¿Funcionan los Candados de Huella con Sudor o Lluvia?",
+  "metaDescription": "Guía práctica sobre candado huella dactilar manos mojadas sudor: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "candado huella dactilar manos mojadas sudor",
+  "secondaryKeywords": [
+    "candado huella dactilar manos mojadas sudor",
+    "guia candados",
+    "seguridad fisica",
+    "elinksmart p10 ip67"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre candado huella dactilar manos mojadas sudor",
+  "amazonBrandsModels": [
+    "eLinkSmart P10 IP67"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "6–7 mm",
+    "materialAlloy": "Aleación de zinc / Acero inoxidable",
+    "securityRating": "Uso interior / exterior ligero",
+    "weatherRating": "IP65–IP67 (sellado)",
+    "mechanismType": "Sensor capacitivo + respaldo Bluetooth/USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1434,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los candados de huella dactilar fallan con frecuencia cuando el dedo está empapado de agua o sudor salino, incluso si el cuerpo cuenta con certificación IP67. El agua rellena los valles de la epidermis y cortocircuita la lectura eléctrica del sensor capacitivo; por ello es imprescindible secar superficialmente la yema y el lector o disponer de apertura secundaria por app Bluetooth.",
+  "comparisonTable": {
+    "caption": "Comportamiento del sensor biométrico según condición de la piel y entorno",
+    "headers": [
+      "Estado del dedo / sensor",
+      "Efecto físico en sensor capacitivo",
+      "Fiabilidad en 1er intento",
+      "Solución práctica"
+    ],
+    "rows": [
+      [
+        "Dedo seco y limpio",
+        "Contraste neto entre cresta y aire en valle",
+        "Muy alta (> 95 %)",
+        "Lectura directa en < 0,5 s"
+      ],
+      [
+        "Sudor ligero tras entrenar",
+        "Conductividad moderada; lectura aceptable si se registró así",
+        "Media-alta (70 % – 85 %)",
+        "Registrar una huella adicional tras ejercicio"
+      ],
+      [
+        "Manos mojadas o bajo lluvia",
+        "Película de agua puentea microcondensadores",
+        "Baja (< 35 %)",
+        "Secar sensor y dedo; usar app Bluetooth"
+      ],
+      [
+        "Piel arrugada (piscina / frío)",
+        "Deformación temporal de crestas papilares",
+        "Baja-media (40 % – 60 %)",
+        "Registrar pulgar e índice en distintos estados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "eLinkSmart P10 IP67",
+      "badge": "Biométrico Sellado IP67",
+      "bestFor": "Taquillas de gimnasio, mochilas, bicicletas urbanas en paradas cortas y trasteros secos",
+      "shackleSpec": "Arco de acero inoxidable de 6 mm",
+      "securitySpec": "Sensor capacitivo 360° + respaldo por aplicación Bluetooth",
+      "priceRange": "28 € – 42 €",
+      "keySpecs": [
+        "Certificación IP67 frente a polvo e inmersión temporal",
+        "Respaldo de apertura mediante app Bluetooth (iOS/Android)",
+        "Puerto USB-C protegido con tapón de silicona",
+        "Hasta 15–20 huellas registradas con memoria no volátil"
+      ],
+      "pros": [
+        "La app Bluetooth evita quedar bloqueado cuando tienes las manos empapadas",
+        "El sellado IP67 protege la placa base y el motor frente a salpicaduras o vapor",
+        "Cuerpo compacto y ligero fácil de transportar en bolsa deportiva"
+      ],
+      "cons": [
+        "Arco de 6 mm en cuerpo de aleación de zinc no apto para alta seguridad exterior",
+        "Si agotas la batería por completo necesitas un powerbank USB-C para despertar el lector"
+      ],
+      "analysis": "El eLinkSmart P10 IP67 ejemplifica por qué la conectividad dual es tan importante en biometría portátil. Aunque su chasis sellado IP67 soporta lluvia y vapor de vestuario sin dañar la electrónica ni el puerto USB-C, su lector capacitivo sigue sujeto a las leyes físicas de la humedad sobre la piel. Contar con apertura secundaria desde la aplicación Bluetooth permite desbloquear la taquilla al salir de la piscina o bajo un chaparrón sin frustrantes rechazos repetidos.",
+      "queryES": "eLinkSmart P10 IP67 candado huella",
+      "queryUS": "eLinkSmart P10 IP67 fingerprint padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-sensor-capacitivo-humedad",
+      "heading": "Por qué el agua y el sudor engañan a un lector capacitivo",
+      "level": 2,
+      "paragraphs": [
+        "Para entender el comportamiento de un candado huella dactilar manos mojadas sudor, hay que mirar qué ocurre bajo la superficie del cuadrado táctil. Casi todos los candados biométricos portátiles utilizan sensores capacitivos de semiconductor compuestos por miles de microcondensadores dispuestos en matriz.",
+        "Con la piel seca, las crestas de tu huella tocan el recubrimiento del sensor mientras los valles quedan separados por una diminuta cámara de aire dieléctrico, generando un mapa eléctrico nítido. Cuando una gota de lluvia o sudor cubre la yema, el agua —especialmente el sudor rico en sales— actúa como conductor y rellena los valles. El sensor deja de distinguir crestas de depresiones, lee una masa uniforme conductora y dispara la tasa de falso rechazo (FRR)."
+      ],
+      "bullets": [
+        "Puenteo eléctrico: la película líquida iguala la capacitancia en toda la matriz de píxeles.",
+        "Efecto salinidad: el sudor altera la constante dieléctrica mucho más que el agua dulce limpia.",
+        "Gotas sobre el marco metálico: si el agua une el anillo detector de dedo con la superficie activa, el chip interpreta un toque fantasma y bloquea temporalmente tras varios fallos."
+      ]
+    },
+    {
+      "id": "ip67-no-significa-lectura-subacuatica",
+      "heading": "La confusión entre certificación IP67 y capacidad de lectura en mojado",
+      "level": 2,
+      "paragraphs": [
+        "Un error comercial extendido es asumir que un sello IP65, IP66 o IP67 garantiza que el lector reconocerá el dedo bajo la lluvia o recién salido de la ducha. En realidad, el código IP mide exclusivamente la estanqueidad de la carcasa frente a polvo y entrada de agua hacia la batería, el micromotor y la placa electrónica.",
+        "Un candado IP67 puede sumergirse accidentalmente en un charco sin cortocircuitarse y seguirá funcionando al secarse, pero ningún sensor capacitivo estándar de bolsillo está diseñado para capturar una huella nítida mientras hay agua libre encima del cristal o silicio del lector."
+      ],
+      "bullets": [
+        "IP65: resiste chorros de agua y vapor intenso de vestuario si el tapón USB-C está bien cerrado.",
+        "IP67: tolera inmersión temporal (hasta 1 m durante 30 minutos) sin filtraciones en el motor.",
+        "Superficie real: en ambos casos deberás pasar la yema por la toalla o camiseta antes de apoyar el dedo."
+      ],
+      "callout": {
+        "label": "Truco de Registro",
+        "text": "Aprovecha que estos candados permiten guardar entre 10 y 20 huellas. Registra el mismo dedo índice dos veces: una plantilla completamente en seco al estrenar el candado, y una segunda plantilla justo después de entrenar o con la mano ligeramente húmeda, girando el ángulo de apoyo."
+      }
+    },
+    {
+      "id": "fallos-electronicos-frio-y-bateria",
+      "heading": "Otros enemigos silenciosos: piel arrugada, bajas temperaturas y micromotores",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la gota superficial, nadar veinte minutos en piscina o exponerse al frío invernal modifica físicamente la geometría de la piel. La maceración por agua arruga las crestas papilares y reduce la elasticidad, mientras que el frío intenso reseca la epidermis y disminuye la conductividad necesaria para activar el sensor capacitivo.",
+        "A esto se suma el factor electromecánico en exteriores: las baterías de litio internas (generalmente de 100 a 300 mAh) pierden capacidad de descarga por debajo de 0 °C. Si el pequeño servo o solenoide encargado de retraer el pasador no recibe el pico de amperaje necesario —o si hay condensación helada alrededor del arco—, el lector pitará en verde pero el arco no se liberará."
+      ],
+      "bullets": [
+        "Registra dos dedos distintos (índice y pulgar) por si sufres un corte, ampolla o desgaste por pesas en uno de ellos.",
+        "Verifica la estanqueidad del puerto USB-C: si la goma de sellado queda abierta en el vestuario, el vapor oxidará los contactos de carga.",
+        "No dependas solo de la biometría en portones exteriores helados; el metal tradicional sin batería sigue siendo más fiable bajo cero."
+      ]
+    },
+    {
+      "id": "respaldo-bluetooth-pin-o-llave",
+      "heading": "Por qué nunca debes comprar un candado biométrico sin método de respaldo",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre una buena compra y quedar atrapado frente a tu propia taquilla reside en el sistema secundario de desbloqueo. Los candados biométricos básicos «solo huella» te obligan a buscar un cargador o cortar el arco si el sensor se daña por un golpe o rechaza tu dedo tras una sesión de natación.",
+        "Los modelos modernos mejor resueltos integran respaldo mediante aplicación Bluetooth en el móvil, código de pulsaciones Morse sobre el propio sensor o una llave mecánica de emergencia oculta bajo el cuerpo. Para gimnasios y desplazamientos diarios, la combinación de huella + app Bluetooth ofrece rapidez en el 90 % de las aperturas y tranquilidad absoluta cuando las manos están mojadas o vendadas."
+      ],
+      "bullets": [
+        "Huella + Bluetooth: permite abrir desde el teléfono y compartir accesos temporales con terceros.",
+        "Huella + código táctil o teclado: evita depender del móvil si lo dejaste dentro de la propia taquilla.",
+        "Huella + llave física de respaldo: recomendable en cajas o trasteros donde puedas guardar la llave fuera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué exigir antes de comprar un candado de huella para deporte o exterior",
+    "paragraphs": [
+      "Si vas a usar un candado de huella en gimnasio, piscina o bicicleta urbana, exige como mínimo protección IP65 o IP67 real con tapón hermético en el puerto USB-C y un método de desbloqueo alternativo (Bluetooth o código de emergencia). Comprueba también que el arco sea de acero inoxidable o acero endurecido de al menos 6 mm para encajar en taquillas estándar sin oxidarse con el vapor.",
+      "Recuerda que la gran mayoría de candados biométricos de bolsillo priorizan la comodidad sobre la resistencia bruta frente a cizallas, radiales o amoladoras. Úsalos para taquillas, mochilas, cajas de herramientas o cierres vigilados, y reserva los candados mecánicos CEN 4 a CEN 6 para portones exteriores, trasteros vulnerables o vehículos sin vigilancia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se borran las huellas guardadas si el candado se queda sin batería?",
+      "answer": "En la gran mayoría de modelos actuales con memoria flash no volátil, las huellas permanecen almacenadas indefinidamente aunque la batería llegue al 0 %. Bastará conectar una batería externa (powerbank) por USB-C unos segundos para recuperar la apertura."
+    },
+    {
+      "question": "¿Puedo abrir un candado IP67 bajo el chorro directo de la ducha o piscina?",
+      "answer": "Aunque el cuerpo no se estropee, la tasa de fallo será muy alta mientras haya agua entre tu dedo y el sensor. Seca rápidamente la superficie del lector y la yema con una toalla seca antes de apoyar el dedo, o utiliza la apertura por Bluetooth."
+    },
+    {
+      "question": "¿Qué hago si el candado reconoce la huella (luz verde) pero el arco no sale?",
+      "answer": "Suele ocurrir por tensión lateral sobre el arco o por batería muy baja incapaz de mover el motor con fuerza. Empuja ligeramente el arco hacia adentro mientras apoyas el dedo para aliviar la fricción del pestillo, o conéctalo a un cable USB-C para darle carga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-huella-dactilar-biometricos",
+    "mejores-candados-inteligentes-bluetooth-app",
+    "abus-touch-57-45",
+    "candados-elinksmart-modelos-gamas"
+  ]
+}

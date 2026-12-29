@@ -1,0 +1,198 @@
+{
+  "id": 79,
+  "slug": "en-que-paises-aeropuertos-exigen-candado-tsa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-maletas-tsa-viaje",
+  "title": "En Qué Países y Aeropuertos Operan los Controles TSA",
+  "metaDescription": "Guía práctica sobre en que paises es obligatorio candado tsa: explicación técnica clara, tabla de referencia, errores habituales y recomendación real.",
+  "primaryKeyword": "en que paises es obligatorio candado tsa",
+  "secondaryKeywords": [
+    "en que paises es obligatorio candado tsa",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 4688eurd"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre en que paises es obligatorio candado tsa",
+  "amazonBrandsModels": [
+    "Master Lock 4688EURD"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "3 - 4 mm (cable o arco aleación zinc)",
+    "materialAlloy": "Cuerpo de aleación de zinc / cable acero trenzado",
+    "securityRating": "Homologación oficial Travel Sentry (TSA007)",
+    "weatherRating": "Interior / manipulación aeroportuaria",
+    "mechanismType": "Combinación 3 dígitos con cilindro maestro TSA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1522,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los candados homologados TSA no son legalmente obligatorios para facturar una maleta, pero sí imprescindibles si quieres cerrar tu equipaje al viajar hacia o desde Estados Unidos, Canadá, Japón, Reino Unido y más de 65 países adheridos a Travel Sentry. Si usas un candado convencional y tu maleta requiere inspección secundaria, los agentes tienen autorización para cortarlo.",
+  "comparisonTable": {
+    "caption": "Mapa operativo de inspecciones aeroportuarias compatibles con llaves maestras TSA",
+    "headers": [
+      "País / Región",
+      "Agencia de seguridad",
+      "Uso de llaves TSA",
+      "Qué ocurre con candado no TSA",
+      "Nivel de recomendación",
+      "Coste candado TSA"
+    ],
+    "rows": [
+      [
+        "Estados Unidos y territorios",
+        "TSA (Transportation Security Admin.)",
+        "Universal en todos los aeropuertos",
+        "Cizallado sin indemnización por daños",
+        "Imprescindible si cierras la maleta",
+        "10 € - 22 €"
+      ],
+      [
+        "Canadá",
+        "CATSA",
+        "Universal en red nacional",
+        "Apertura forzada si salta alerta RX",
+        "Imprescindible",
+        "10 € - 22 €"
+      ],
+      [
+        "Reino Unido, Japón, Australia y N. Zelanda",
+        "DfT / MLIT / ABF / AvSec",
+        "Aeropuertos internacionales principales",
+        "Posible corte del candado o cremallera",
+        "Muy recomendable",
+        "12 € - 25 €"
+      ],
+      [
+        "Unión Europea y Latinoamérica",
+        "Aena / EASA / DGAC nacionales",
+        "Adopción creciente en hubs grandes",
+        "Corte si hay inspección en bodega o escala",
+        "Recomendable en vuelos internacionales",
+        "10 € - 25 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 4688EURD",
+      "badge": "Estándar versátil de cable TSA",
+      "bestFor": "Maletas blandas, mochilas de cabina, bolsas de deporte y cremalleras con ojales estrechos o desalineados",
+      "shackleSpec": "Cable flexible de acero trenzado recubierto de vinilo de 3 mm y cuerpo de 30 mm",
+      "securitySpec": "Certificación oficial Travel Sentry TSA007 con combinación reconfigurable de 3 dígitos",
+      "priceRange": "11 € - 16 €",
+      "keySpecs": [
+        "Logo oficial del diamante rojo Travel Sentry visible para inspectores",
+        "Cable flexible que enlaza tiradores de cremallera sin forzarlos",
+        "Cuerpo metálico resistente a impactos en cintas de equipaje",
+        "Combinación personal de 3 cifras sin llaves que perder durante el viaje"
+      ],
+      "pros": [
+        "El cable de 3 mm absorbe golpes en bodega sin partir el tirador de la cremallera",
+        "Apto para múltiples tipos de cierre y casilleros/taquillas de hostales en destino",
+        "Ligero, económico y reconocido de inmediato por el personal de seguridad"
+      ],
+      "cons": [
+        "Un cable de 3 mm resiste manipulaciones oportunistas pero cede ante alicates de corte",
+        "No incluye indicador visual de apertura por llave maestra (bandera roja)"
+      ],
+      "analysis": "El Master Lock 4688EURD ilustra por qué el diseño de cable flexible domina el equipaje facturado frente a los candados TSA de arco rígido en viajes con múltiples escalas. Cuando una maleta cae desde una cinta transportadora o recibe presión en bodega, un arco metálico rígido transmite toda la palanca directamente a los delgados ojales de las cremalleras, llegando a arrancarlos. El cable de acero trenzado recubierto de vinilo del 4688EURD cede lateralmente sin dañar el equipaje y atraviesa sin holguras tiradores pequeños en mochilas, fundas o maletas rígidas con cierre auxiliar. Su cuerpo metálico de 30 mm aloja una rueda de combinación de 3 dígitos sencilla de programar y un bombín homologado TSA007 reconocido por los sistemas de inspección de Estados Unidos, Canadá y aeropuertos internacionales.",
+      "queryES": "Master Lock 4688EURD candado TSA cable",
+      "queryUS": "Master Lock 4688EURD TSA luggage lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-legal-vs-realidad-aeroportuaria",
+      "heading": "Mito vs realidad: ¿es obligatorio por ley o obligatorio en la práctica?",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar una confusión muy extendida entre viajeros de España y Latinoamérica: ninguna aerolínea te prohibirá facturar una maleta abierta o sin candado, y tampoco existe una multa por colocar un candado normal. Lo que sí establece la normativa federal estadounidense (y de sus agencias homólogas) es el derecho de los oficiales de seguridad a inspeccionar físicamente cualquier bulto facturado que genere dudas en el escáner de rayos X o en los detectores de trazas de explosivos.",
+        "Cuando esa inspección secundaria ocurre tras haber entregado la maleta en el mostrador, el pasajero ya no está presente para entregar la llave ni dictar la combinación. Si el equipaje lleva un candado convencional o una cerradura integrada sin sello TSA, el agente corta el arco, rompe el puente de la cremallera o fuerza el cierre, dejando dentro un aviso impreso de inspección y sin obligación de reponer el candado destruido."
+      ],
+      "bullets": [
+        "Travel Sentry (diamante rojo) es el estándar internacional creado tras 2001 junto a la TSA estadounidense.",
+        "Safe Skies es otro sistema reconocido, aunque Travel Sentry (códigos TSA001 a TSA008) concentra casi todo el parque aeroportuario.",
+        "Las inspecciones en mano (equipaje de cabina frente al pasajero) se abren por el propio dueño, pero los controles en bodega ocurren a puerta cerrada."
+      ],
+      "callout": {
+        "label": "Atención a las escalas en EE. UU.",
+        "text": "Incluso si vuelas entre dos países fuera de Norteamérica (por ejemplo, Madrid-Lima o Ciudad de México-Tokio) con escala en Miami, Atlanta o Houston, tu equipaje facturado pasa por controles TSA."
+      }
+    },
+    {
+      "id": "paises-y-aeropuertos-con-control-tsa",
+      "heading": "Países y hubs internacionales donde operan llaves maestras Travel Sentry",
+      "level": 2,
+      "paragraphs": [
+        "La red de aeropuertos equipados con juegos de llaves maestras Travel Sentry abarca actualmente más de 750 aeropuertos distribuidos en alrededor de 65 países. Estados Unidos (bajo la Transportation Security Administration) y Canadá (CATSA) mantienen cobertura en prácticamente el 100 % de sus terminales comerciales, tanto en salidas como en conexiones internacionales.",
+        "Fuera de Norteamérica, la adopción es muy sólida en Reino Unido (London Heathrow, Gatwick, Manchester), Japón (Narita, Haneda, Kansai), Australia (Sídney, Melbourne), Nueva Zelanda, Corea del Sur, Israel, Emiratos Árabes Unidos y los grandes aeropuertos europeos como Frankfurt, Ámsterdam Schiphol, París CDG, Zúrich o Madrid-Barajas. En Latinoamérica también existen protocolos equivalentes en aeropuertos de alta conectividad internacional como Cancún, Ciudad de México, Bogotá o São Paulo, si bien la uniformidad de herramientas depende de cada terminal."
+      ],
+      "bullets": [
+        "Norteamérica: EE. UU., Puerto Rico y Canadá operan el estándar de forma sistemática.",
+        "Asia-Pacífico: Japón, Australia, Nueva Zelanda, Singapur y Corea del Sur disponen de dotación oficial en hubs.",
+        "Europa: Alemania, Países Bajos, Reino Unido, Suiza, Bélgica, Austria y los principales aeropuertos de España y Francia."
+      ]
+    },
+    {
+      "id": "como-funciona-el-sistema-tsa007-y-sus-limites",
+      "heading": "Cómo funciona un cilindro TSA007 y qué nivel real de seguridad ofrece",
+      "level": 2,
+      "paragraphs": [
+        "Un candado TSA combina dos vías de acceso independientes: el usuario utiliza su combinación numérica (normalmente de 3 o 4 rodillos) o su llave personal para mover el mecanismo de cierre, mientras que en la base o lateral existe una cerradura maestra identificada con el código del cilindro (por ejemplo TSA002 o TSA007). Al insertar la llave maestra correspondiente en la oficina de inspección, los agentes liberan el arco o cable y vuelven a dejar el candado operativo con tu misma combinación intacta.",
+        "Desde el punto de vista estrictamente físico y de cerrajería, conviene ser realista: un candado de equipaje TSA no está diseñado como elemento antirrobo de alta seguridad frente a herramientas, sino como precinto disuasorio y protector contra aperturas accidentales o hurtos rápidos oportunistas. Sus arcos y cables de 3 a 4 mm permiten evitar que alguien abra la cremallera en un descuido o manipule el interior durante el manejo en cintas, pero no resisten alicates pesados ni reemplazan el sentido común al transportar objetos de valor."
+      ],
+      "bullets": [
+        "El indicador de alerta (anilla roja que salta al usar llave maestra) permite detectar al recoger la maleta si fue inspeccionada.",
+        "Los cilindros TSA007 y TSA002 son los más extendidos en maletas rígidas modernas y candados de cable.",
+        "En maletas con cremallera, recuerda que un bolígrafo puede separar los dientes si el tirador no queda fijo a un anclaje."
+      ]
+    },
+    {
+      "id": "cable-flexible-vs-arco-rigido-y-consejos-de-uso",
+      "heading": "Cable flexible vs arco rígido: errores frecuentes al facturar",
+      "level": 2,
+      "paragraphs": [
+        "Al preparar el equipaje, el fallo más repetido consiste en comprar un candado TSA de arco rígido grueso (4 mm) cuyos extremos apenas pasan por los ojales pequeños de los carros de cremallera. Durante el traslado en bodega, las maletas soportan apilamientos de más de 100 kg y caídas desde clasificadores automáticos; si el candado rígido hace palanca contra el tirador de zamak, el ojal se parte y la maleta llega abierta aunque el candado siga cerrado.",
+        "Por esa razón, para equipaje blando o mochilas conviene un candado TSA de cable flexible de 3 mm como el Master Lock 4688EURD, dejando los modelos de arco rígido para maletas rígidas con cierre lateral integrado o casilleros/taquillas en hoteles. Y recuerda la regla de oro de la aviación: electrónica, documentación, dinero y joyas viajan siempre en el equipaje de mano contigo, nunca en bodega."
+      ],
+      "bullets": [
+        "Comprueba antes de salir de casa que cambiaste el código de fábrica (0-0-0) y probaste la apertura tres veces.",
+        "Asegúrate de que el logotipo del diamante rojo Travel Sentry sea claramente visible para el inspector.",
+        "Para maletas sin TSA integrado, una cinta de equipaje TSA adicional evita roturas si falla la cremallera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo viajar a Estados Unidos sin candado TSA?",
+      "answer": "Sí, puedes viajar sin candado (dejando la maleta sin cerrar o usando bridas desechables). Lo desaconsejable es cerrar la maleta con un candado normal no TSA, porque si seleccionan tu bulto para inspección secundaria lo cortarán."
+    },
+    {
+      "question": "¿El candado TSA evita que roben de la maleta?",
+      "answer": "Frena al oportunista en traslados rápidos y evita que la cremallera se abra por golpes, pero su cable o arco fino de 3-4 mm es ligero y las llaves maestras son un estándar conocido. Por eso los objetos de alto valor deben ir siempre en cabina."
+    },
+    {
+      "question": "¿Qué significa el código TSA007 grabado junto a la cerradura?",
+      "answer": "Indica cuál de las llaves maestras estandarizadas de Travel Sentry necesita el inspector de aeropuerto para abrir y volver a cerrar el mecanismo sin romper tu candado ni alterar tu combinación."
+    },
+    {
+      "question": "¿Sirve un candado TSA también para las taquillas o casilleros de un hotel?",
+      "answer": "Sí, los modelos de cable o arco de 3-4 mm sirven para casilleros básicos en alojamientos o gimnasios, aunque para taquillas de uso continuo con bienes de valor es preferible un candado de latón o acero endurecido sin ranura maestra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-tsa-maletas-viaje",
+    "mejores-candados-mochilas-equipaje-estuches",
+    "candado-tsa-forge-cable-acero",
+    "forge-tsa-arco-rigido-alert-analisis"
+  ]
+}

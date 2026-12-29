@@ -1,0 +1,196 @@
+{
+  "id": 170,
+  "slug": "proteccion-antitaladro-placas-acero-manganeso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-anticizalla-negocios-persianas",
+  "title": "Protección Antitaladro con Placas Giratorias de Manganeso",
+  "metaDescription": "Guía práctica sobre proteccion antitaladro candados acero manganeso: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "proteccion antitaladro candados acero manganeso",
+  "secondaryKeywords": [
+    "proteccion antitaladro candados acero manganeso",
+    "guia candados",
+    "seguridad fisica",
+    "ifam h80 monoblock"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre proteccion antitaladro candados acero manganeso",
+  "amazonBrandsModels": [
+    "IFAM H80 Monoblock"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "12 mm (pasador giratorio)",
+    "materialAlloy": "Latón blindado + acero al manganeso",
+    "securityRating": "UNE-EN 12320 CEN 4–5 / Anticizalla",
+    "weatherRating": "Acabado cromado exterior protegido",
+    "mechanismType": "Placa giratoria antitaladro + doble retención"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1504,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las placas giratorias de acero al manganeso protegen el cilindro del candado combinando una aleación que se endurece por impacto con un disco libre que rota junto a la broca. Cuando la punta de acero rápido o cobalto apoya sobre la placa, el disco gira sin ofrecer fricción de corte, neutralizando el avance del taladro hacia los pines o discos internos.",
+  "comparisonTable": {
+    "caption": "Eficacia de distintas barreras antitaladro frente a brocas portátiles",
+    "headers": [
+      "Solución antitaladro",
+      "Material habitual",
+      "Comportamiento ante broca HSS-Co",
+      "Debilidad principal",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Sin protección (rotor directo)",
+        "Latón macizo",
+        "Perforación en menos de 25 s",
+        "Muy blando; la viruta sale fácil",
+        "Taquillas e interior básico"
+      ],
+      [
+        "Pines insertados de acero",
+        "Acero templado (HRC 58–62)",
+        "Desvía ligeramente la broca",
+        "Se puede esquivar atacando al lado",
+        "Gamas medias CEN 2 – CEN 3"
+      ],
+      [
+        "Placa fija endurecida",
+        "Acero cementado",
+        "Resiste broca HSS; cede ante carburo",
+        "La broca logra mordida continua",
+        "Candados CEN 3 – CEN 4"
+      ],
+      [
+        "Placa giratoria de manganeso",
+        "Acero al manganeso libre",
+        "Gira con la broca e impide corte",
+        "Sensible a falta de blindaje lateral",
+        "Persianas comerciales CEN 4 – CEN 6"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "IFAM H80 Monoblock",
+      "badge": "Blindaje Comercial",
+      "bestFor": "Persianas enrollables, cortinas metálicas de locales, trasteros y cierres al suelo",
+      "shackleSpec": "Pasador recto giratorio de acero templado de 12 mm",
+      "securitySpec": "Placa antitaladro de acero al manganeso + cuerpo acorazado",
+      "priceRange": "42 € – 62 €",
+      "keySpecs": [
+        "Cuerpo monoblock de 80 mm en latón con coraza de acero endurecido",
+        "Disco giratorio antitaladro en la entrada del cilindro",
+        "Pasador antisierra de 12 mm que gira libre sobre su eje",
+        "Cilindro de llave de puntos con 5 llaves incluidas"
+      ],
+      "pros": [
+        "Minimiza el hueco expuesto frente a cizallas y palancas",
+        "La placa giratoria frustra ataques rápidos con taladro de batería",
+        "Construcción robusta adaptada a cajetines de cierre al suelo"
+      ],
+      "cons": [
+        "Peso elevado (~900 g) poco práctico para uso portátil",
+        "Requiere comprobar el ancho exacto de la pletina de la persiana"
+      ],
+      "analysis": "El IFAM H80 Monoblock aplica la lógica de la protección por giro libre tanto en su acceso frontal como en el elemento de cierre. Delante del rotor incorpora una arandela de acero al manganeso que rota al contacto con la broca, mientras su pasador de 12 mm también gira sobre su propio eje si intentan atacarlo con sierra manual. Encapsulado dentro de un bloque blindado de 80 mm, resuelve las vulnerabilidades típicas de persianas y cortinas metálicas urbanas.",
+      "queryES": "IFAM H80 Monoblock candado persiana",
+      "queryUS": "IFAM H80 Monoblock shutter padlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metalurgia-acero-manganeso-hadfield",
+      "heading": "Por qué el acero al manganeso se endurece bajo presión y calor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se analiza la proteccion antitaladro candados acero manganeso, el primer factor diferencial es la metalurgia de la aleación (inspirada en el acero austenítico tipo Hadfield, con un 11 % a 14 % de manganeso y alto contenido en carbono). A diferencia de un acero templado convencional cuya dureza es uniforme desde la superficie, el acero al manganeso posee una tenacidad excepcional que sufre endurecimiento por acritud al recibir fricción o impacto.",
+        "En la práctica, cuanto más aprieta el atacante el taladro de batería contra la placa frontal, más se transforma la microestructura superficial en contacto con los filos de la broca. Su dureza local se dispara por encima de los 500 HB, embotando las aristas de corte de brocas HSS estándar o incluso de acero rápido al cobalto (HSS-Co) antes de lograr abrir un paso útil."
+      ],
+      "bullets": [
+        "Endurecimiento por trabajo mecánico: la presión axial de la broca endurece la zona atacada al instante.",
+        "Alta tenacidad al impacto: no se astilla con golpes de martillo o punzón como ocurre con placas cerámicas o de fundición frágil.",
+        "Barrera térmica: disipa mal el calor puntual en los filos de la broca, acelerando el destemplado de la herramienta atacante."
+      ]
+    },
+    {
+      "id": "mecanica-disco-giratorio-libre",
+      "heading": "El principio de giro libre: por qué una placa suelta vence a la broca",
+      "level": 2,
+      "paragraphs": [
+        "Incluso el metal más duro puede ser rebajado lentamente si permanece inmóvil frente a una broca de carburo de tungsteno con refrigeración. Para anular esa ventaja, los candados acorazados montan la placa de acero al manganeso alojada en una ranura circular con holgura calibrada delante del rotor, sin fijarla con soldadura ni pasadores rígidos.",
+        "En el momento en que la punta helicoidal muerde la ranura estrecha del disco, la placa comienza a girar exactamente a las mismas revoluciones que el portabrocas. Sin velocidad relativa entre el filo cortante y la pieza de acero, la broca patina en vacío sin arrancar viruta, se engancha bruscamente en los bordes de la ranura de la llave y acaba fracturando su cuello por torsión."
+      ],
+      "bullets": [
+        "Velocidad relativa nula: si el disco gira solidario con la broca, el filo no puede cortar metal.",
+        "Protección simultánea del extractor: la misma placa impide roscar un tirafondo templado en el núcleo del rotor para arrancarlo.",
+        "Ranura justa para la llave: su abertura central reproduce únicamente el grosor necesario de la pala, guiando la llave sin juego excesivo."
+      ],
+      "callout": {
+        "label": "Advertencia de Instalación",
+        "text": "La placa giratoria solo cubre el frontal del cilindro. Si instalas un candado monoblock dejando la carcasa mal apoyada o con tornillos de fijación accesibles desde el exterior, un atacante esquivará la placa taladrando los remaches del portacandado."
+      }
+    },
+    {
+      "id": "puntos-criticos-taladrado-candados",
+      "heading": "Dónde intenta taladrar un atacante más allá de la bocallave",
+      "level": 2,
+      "paragraphs": [
+        "Un ataque con taladro rara vez se limita al centro del cilindro; el objetivo técnico suele ser destruir la línea de corte de los pines (justo encima o debajo del perfil de llave) o perforar lateralmente el cuerpo para alcanzar la leva y el tornillo de retención que sujeta el cilindro dentro del bloque.",
+        "Por ello, los modelos certificados bajo la norma UNE-EN 12320 grados CEN 4 a CEN 6 o con sellos Sold Secure Gold, SRA o ART combinan la arandela giratoria frontal de manganeso con insertos cilíndricos de acero cementado a ambos lados del rotor y una coraza exterior continua. De este modo, si el taladro intenta atacar en diagonal hacia los alojamientos de los muelles, encuentra una pared continua resistente a la penetración."
+      ],
+      "bullets": [
+        "Ataque a la línea de corte: busca triturar los pines superiores y liberar el giro del rotor con un destornillador plano.",
+        "Ataque al retenedor del cilindro: pretende liberar el pasador lateral para extraer todo el bombín de una pieza.",
+        "Ataque al alojamiento de las bolas: en cuerpos sin coraza de acero, intenta taladrar directamente la cámara de retención del arco."
+      ]
+    },
+    {
+      "id": "aplicacion-en-persianas-comerciales-y-errores",
+      "heading": "Uso en persianas metálicas, furgonetas y errores habituales de compra",
+      "level": 2,
+      "paragraphs": [
+        "En negocios a pie de calle, almacenes y furgonetas de reparto, el candado queda expuesto en una zona baja donde trabajar con taladro inalámbrico resulta cómodo y rápido. Aquí los formatos monoblock de pasador recto de 11 a 14 mm o los candados de arco oculto superan ampliamente a los modelos clásicos de arco abierto, porque protegen simultáneamente contra el corte con cizalla y contra el ataque frontal al bombín.",
+        "Un error recurrente consiste en medir únicamente el grosor del pasador e ignorar la apertura útil de la garganta (entre 14 y 26 mm según modelo). Si la pletina de la persiana o cortina metálica no encaja con holgura mínima dentro del canal del candado, el cierre quedará forzado o dejará demasiado metal expuesto a una radial o amoladora portátil."
+      ],
+      "bullets": [
+        "Comprueba la garganta y el diámetro del agujero de la pletina antes de comprar un monoblock de 70, 80 o 90 mm.",
+        "Evita instalar el candado directamente a ras de suelo sin cajetín protector: el polvo y el agua de baldeo atascan el giro libre de la placa.",
+        "Asegúrate de que el pasador sea giratorio o de acero al carburo de boro para acompañar la defensa antitaladro con resistencia antisierra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo verificar si un candado incorpora verdadera placa antitaladro giratoria",
+    "paragraphs": [
+      "Al inspeccionar la ficha técnica o el candado en mano, comprueba que la entrada de llave muestre un disco metálico independiente de color acero mate o cromado con ligero juego rotacional, nunca una simple chapa pintada ni el latón directo del bombín. Para persianas comerciales o anclajes de alto riesgo, exige un cuerpo monoblock con coraza de acero endurecido o certificación mínima CEN 4, acompañado de pasador giratorio de 12 mm o arco de carburo de boro.",
+      "Complementa el candado con un buen portacandado o cajetín de acero soldado con tornillería oculta. De nada sirve una placa giratoria de acero al manganeso si el atacante puede cortar o desatornillar el herraje de anclaje en diez segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La placa giratoria de manganeso puede oxidarse y quedar bloqueada?",
+      "answer": "En ambientes húmedos o con polvo urbano de persianas a ras de acera, la suciedad acumulada en la ranura circular puede frenar su giro libre. Un mantenimiento semestral con aire comprimido y una mínima aplicación de lubricante seco PTFE mantiene el disco suelto sin atraer tierra."
+    },
+    {
+      "question": "¿Detiene también una amoladora o radial portátil?",
+      "answer": "No. La placa giratoria de acero al manganeso está diseñada específicamente contra brocas helicoidales y extractores de cilindro. Frente a un disco abrasivo o de diamante de amoladora, lo que marca la diferencia es el espesor de la coraza blindada, el pasador de 12–14 mm y los compuestos cerámicos o de carburo de boro."
+    },
+    {
+      "question": "¿Se nota alguna diferencia al meter la llave en un candado con disco giratorio?",
+      "answer": "Sí, ligeramente. Si el disco se ha movido unos grados tras retirar la llave, basta alinear suavemente su ranura con la punta de la propia llave al insertarla. Es un gesto natural de medio segundo que confirma que el disco está libre y operativo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-anticizalla-persianas-comerciales",
+    "mejores-candados-furgonetas-reparto-arco-oculto",
+    "abus-diskus-24ib-70-analisis",
+    "candados-ifam-modelos-gamas"
+  ]
+}

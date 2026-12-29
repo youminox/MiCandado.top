@@ -1,0 +1,195 @@
+{
+  "id": 124,
+  "slug": "como-compartir-acceso-temporal-candado-bluetooth",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "candados-inteligentes-biometricos",
+  "title": "Cómo Dar y Revocar Accesos Temporales desde la App",
+  "metaDescription": "Guía práctica sobre compartir acceso temporal candado bluetooth: explicación técnica clara, tabla de referencia, errores habituales y recomendación.",
+  "primaryKeyword": "compartir acceso temporal candado bluetooth",
+  "secondaryKeywords": [
+    "compartir acceso temporal candado bluetooth",
+    "guia candados",
+    "seguridad fisica",
+    "master lock 4401eurdlh"
+  ],
+  "searchIntentSummary": "Guía informativa educativa y de tendencia en español sobre compartir acceso temporal candado bluetooth",
+  "amazonBrandsModels": [
+    "Master Lock 4401EURDLH"
+  ],
+  "lockSpecBadge": {
+    "shackleDiameterMm": "9 mm Ø carburo de boro",
+    "materialAlloy": "Cuerpo de aleación de zinc blindado / Arco de boro",
+    "securityRating": "Uso exterior medio-alto · Cifrado BLE grado militar",
+    "weatherRating": "Sellado exterior IP65/IP66 con goma protectora",
+    "mechanismType": "Motor actuador Bluetooth BLE + teclado direccional de respaldo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1783,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para compartir acceso temporal en un candado Bluetooth de forma segura, envía desde la aplicación del fabricante una invitación acotada por fechas y franja horaria (o un código numérico rotativo offline si el candado lo genera), evitando prestar tu cuenta principal; así puedes revocar el permiso al instante y auditar quién abrió y a qué hora.",
+  "comparisonTable": {
+    "caption": "Tipos de permisos temporales en candados Bluetooth y cómo funcionan sin Wi-Fi",
+    "headers": [
+      "Modalidad de acceso temporal",
+      "Requiere app en el móvil del invitado",
+      "Requiere cercanía del propietario al revocar",
+      "Seguridad ante reenvío a terceros",
+      "Caso de uso óptimo"
+    ],
+    "rows": [
+      [
+        "Invitación BLE por franja horaria (ej. lunes 9:00–13:00)",
+        "Sí (cuenta propia del invitado)",
+        "No si el teléfono invitado sincroniza por red móvil antes de expirar",
+        "Muy alta (vinculado a dispositivo e identidad)",
+        "Personal de limpieza, mantenimiento o empleados fijos"
+      ],
+      [
+        "Acceso único (One-Time) Bluetooth",
+        "Sí",
+        "Caduca automáticamente tras registrar 1 apertura",
+        "Muy alta",
+        "Entregas puntuales de paquetería o visitas únicas"
+      ],
+      [
+        "PIN temporal algorítmico (generado por app, sin app para el invitado)",
+        "No (se teclea en el pad del candado)",
+        "Para anular antes de hora exige conectar por BLE o borrar en el candado",
+        "Media (el huésped puede compartir el número)",
+        "Alquiler vacacional Airbnb, repartidores o familiares sin móvil"
+      ],
+      [
+        "Acceso permanente compartido (Admin/Familiar)",
+        "Sí",
+        "Sí, debe sincronizarse la revocación o quitarse de la nube",
+        "Alta, pero excesiva para terceros",
+        "Pareja, socios o encargados de almacén"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Master Lock 4401EURDLH",
+      "badge": "Referencia Bluetooth Exterior",
+      "bestFor": "Almacenes, obras, portones compartidos, cuartos de contadores y trasteros con múltiples usuarios",
+      "shackleSpec": "9 mm Ø de carburo de boro (arco largo de 51 mm)",
+      "securitySpec": "Cifrado BLE · Registro de auditoría y teclado direccional de respaldo",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Gestión de permisos permanentes, programados por calendario o temporales desde Vault Enterprise / Home",
+        "Cuerpo metálico ancho de 56 mm con cubierta protectora frente a lluvia y polvo",
+        "Respaldo físico mediante código direccional en el frontal y bornes inferiores para pila de 9 V"
+      ],
+      "pros": [
+        "Permite dar y quitar acceso a distancia sin entregar llaves físicas ni cambiar el candado",
+        "Arco de 9 mm de carburo de boro con resistencia mecánica muy superior a los candados Bluetooth genéricos",
+        "Historial detallado de aperturas y alertas por batería baja o intento de manipulación"
+      ],
+      "cons": [
+        "La revocación instantánea de códigos ya sincronizados offline tiene matices si el invitado está desconectado",
+        "La pila CR2 ofrece gran autonomía, pero exige revisión anual en climas muy fríos"
+      ],
+      "analysis": "El Master Lock 4401EURDLH resuelve el mayor punto débil de la mayoría de candados inteligentes baratos: combinar conectividad útil con metalurgia seria de exterior. Frente a modelos genéricos con cuerpo ligero y arco fino de 6 mm, incorpora un grillete largo de 9 mm en carburo de boro (útil para abrazar cadenas cementadas o pestillos gruesos de portón) y un cuerpo de 56 mm encapsulado contra intemperie. A través de la app Master Lock Vault, el propietario puede enviar invitaciones Bluetooth acotadas a días concretos de la semana —perfecto para personal de jardinería o mantenimiento— o crear un código direccional de respaldo en el propio candado. Si alguien se queda sin batería en el teléfono o falla la pila interna CR2, permite abrir con el código direccional o alimentar el circuito desde el exterior aplicando una pila estándar de 9 V en los contactos inferiores.",
+      "queryES": "Master Lock 4401EURDLH",
+      "queryUS": "Master Lock 4401DLH Bluetooth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-acceso-temporal-sin-wifi",
+      "heading": "Cómo funciona realmente un permiso temporal en un candado Bluetooth sin Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Una duda técnica muy habitual sobre compartir acceso temporal candado bluetooth es cómo sabe el candado qué hora es o a quién debe dejar entrar si no lleva tarjeta SIM ni está conectado al router Wi-Fi de casa. La clave reside en la arquitectura de cifrado asimétrico y sincronización por tokens que utilizan plataformas como Master Lock Vault, ABUS One o eGeeTouch.",
+        "Cuando tú otorgas un permiso temporal en la app (por ejemplo, de martes a jueves entre las 08:00 y las 18:00), tu teléfono envía la autorización firmada criptográficamente a los servidores del fabricante y, si estás cerca, sincroniza el reloj interno del candado. Cuando llega el técnico o invitado con su propio móvil, su aplicación descarga el certificado temporal cifrado con fecha de inicio y caducidad, y lo presenta al candado vía Bluetooth Low Energy (BLE). El microcontrolador del candado verifica la firma criptográfica con su reloj interno y, si está dentro del rango válido, acciona el motor para liberar el arco y guarda el evento en la memoria de auditoría."
+      ],
+      "bullets": [
+        "El candado no necesita Internet directo: el teléfono de cada usuario actúa como puente de datos.",
+        "El reloj interno del candado puede sufrir ligeros desfases si pasa meses sin sincronizar con el móvil del administrador.",
+        "Cada apertura queda registrada con usuario, fecha y hora exacta para consultarla en cuanto tu móvil vuelva a acercarse."
+      ]
+    },
+    {
+      "id": "paso-a-paso-otorgar-y-revocar-accesos",
+      "heading": "Cómo dar y revocar permisos temporales sin cometer errores de sincronización",
+      "level": 2,
+      "paragraphs": [
+        "El flujo correcto para delegar acceso comienza invitando al destinatario por correo electrónico o número desde la sección de 'Invitados / Usuarios' de la app oficial, nunca dándole tu usuario y contraseña personal. El sistema te permitirá elegir entre acceso permanente, programación recurrente (solo lunes y miércoles de 10:00 a 12:00) o ventana temporal de un solo uso o fecha límite.",
+        "A la hora de revocar un acceso anticipadamente porque ha terminado una obra o ha cambiado el inquilino, conviene entender un matiz vital del protocolo Bluetooth: borrar al invitado en la nube impide que su app renueve el token en futuras consultas, pero si ese invitado ya descargó previamente una clave válida sin fecha vencida o un PIN numérico offline en su teléfono y mantiene su dispositivo en modo avión, tu candado aislado no sabrá que le retiraste el permiso hasta que tú te acerques físicamente con tu móvil o hasta que caduque el reloj de esa ventana."
+      ],
+      "bullets": [
+        "Paso 1: Crea perfiles individuales para cada operario, repartidor o huésped en lugar de compartir una misma cuenta.",
+        "Paso 2: Acota siempre fecha de fin y franja horaria exacta (no dejes permisos abiertos 'por si acaso').",
+        "Paso 3: Si revocas un acceso crítico antes de tiempo, acércate al candado con tu app para actualizar la lista negra local y rota el código numérico de respaldo."
+      ],
+      "callout": {
+        "label": "Precaución en Revocaciones Urgentes",
+        "text": "En candados exclusivamente Bluetooth (sin puente Wi-Fi cercano), la revocación inmediata de un código numérico de respaldo solo surte efecto real cuando tu smartphone se empareja físicamente por BLE con el candado y borra o sobrescribe dicho código."
+      }
+    },
+    {
+      "id": "acceso-offline-teclado-y-emergencia-bateria",
+      "heading": "Qué pasa si el invitado no quiere instalar la app o si se agota la pila",
+      "level": 2,
+      "paragraphs": [
+        "Pedirle a un repartidor de paquetería o a un albañil que descargue una aplicación, cree una cuenta y active permisos de Bluetooth suele generar fricción y llamadas de soporte evitables. Por ese motivo, modelos bien pensados como el Master Lock 4401EURDLH integran un teclado físico o pad direccional frontal que permite abrir tecleando una secuencia manual cuando la app no es viable.",
+        "El segundo punto crítico en cerraduras y candados motorizados de exterior es el agotamiento de la batería interna (habitualmente pila de litio CR2 de 3 V), especialmente bajo heladas invernales donde la tensión de la celda cae en picado. Un candado Bluetooth serio siempre avisa con semanas de antelación mediante notificaciones en la app y LED rojo en el cuerpo, y dispone además de dos contactos metálicos externos protegidos bajo un tapón de goma para acoplar temporalmente una pila alcalina de 9 V y energizar el motor sin cortar el arco."
+      ],
+      "bullets": [
+        "Verifica antes de comprar que incluya método secundario de apertura (código direccional, teclado PIN o huella).",
+        "Exige bornes externos de emergencia (pila 9 V o puerto USB-C sellado) para evitar quedarte encerrado si muere la batería.",
+        "En zonas con temperaturas bajo cero, utiliza pilas de litio originales y sustitúyelas preventivamente cada 12–18 meses."
+      ]
+    },
+    {
+      "id": "errores-seguridad-fisica-y-digital-en-candados-ble",
+      "heading": "Errores frecuentes que comprometen la seguridad física y digital de un candado Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más extendido es deslumbrarse por la comodidad de la aplicación móvil y montar un candado Bluetooth de cuerpo de zinc fino y arco de 5 o 6 mm en un portón exterior expuesto a la calle. El ladrón común no intenta hackear el cifrado AES-128 ni interceptar paquetes BLE: ataca el arco con una cizalla o arranca el portacandados débil en segundos. La electrónica de acceso solo aporta valor real cuando respalda a una estructura mecánica sólida con arco de acero al boro o cementado de al menos 8 a 10 mm.",
+        "El segundo descuido es dejar activado el modo 'desbloqueo automático por proximidad' (Auto-Unlock / Touch-to-Open) cerca de viviendas o almacenes donde sueles pasar con el teléfono en el bolsillo. Si dejas el móvil sobre una mesa a pocos metros de la puerta, cualquiera que pulse el botón del candado desde el exterior podría abrirlo si el umbral de señal Bluetooth sigue dentro del alcance de recepción."
+      ],
+      "bullets": [
+        "Desactiva el desbloqueo automático sin confirmación si duermes o trabajas a menos de 10 metros del candado.",
+        "No reutilices el mismo PIN direccional de respaldo para todos tus empleados: cámbialo tras finalizar cada obra.",
+        "Comprueba que el candado no tenga tornillo accesible desde fuera para abrir el compartimento de la pila con el arco cerrado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el candado Bluetooth adecuado para gestionar accesos",
+    "paragraphs": [
+      "Si vas a gestionar entregas esporádicas, cuadrillas de obra o acceso compartido a un trastero o nave sin electricidad ni Wi-Fi, prioriza candados que combinen arco de acero al boro de al menos 9 mm, sellado exterior frente a lluvia y un respaldo físico independiente del teléfono —como el Master Lock 4401EURDLH—. Evita modelos baratos sin marca cuya app pueda desaparecer de las tiendas móviles en dos años dejando el candado inservible.",
+      "Para alquileres turísticos (Airbnb o apartamentos) donde decenas de huéspedes distintos llegan a deshoras cada mes, suele resultar aún más práctico complementar o sustituir el candado Bluetooth por una caja guardallaves inteligente fijada a pared o puerta que genere códigos PIN temporales algorítmicos sin obligar al viajero a instalar ninguna aplicación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesita Wi-Fi o Internet el candado Bluetooth para que funcione un acceso temporal?",
+      "answer": "No. El candado se comunica directamente por Bluetooth Low Energy (BLE) con el teléfono del usuario autorizado. Basta con que quien envía y quien recibe la invitación tengan conexión a Internet en sus móviles en el momento de emitir y descargar el permiso digital."
+    },
+    {
+      "question": "¿Se puede abrir un candado Bluetooth si se agota la pila por completo?",
+      "answer": "En modelos fiables de gama media y alta, sí: disponen de dos contactos externos inferiores donde puedes apoyar una pila cuadrada estándar de 9 V (o conectar un powerbank si llevan USB-C de emergencia) para dar corriente temporal al candado y abrirlo con tu app o código."
+    },
+    {
+      "question": "¿Qué pasa si quiero revocar un permiso y el usuario ya descargó el acceso?",
+      "answer": "Cuando borras al usuario en la app, el servidor anula futuras renovaciones de su pase. Para evitar que use un código numérico de respaldo o un permiso ya cacheado antes de expirar, debes acercarte una vez al candado con tu móvil para sincronizar el borrado local y cambiar el código manual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-candados-huella-dactilar-biometricos",
+    "mejores-candados-inteligentes-bluetooth-app",
+    "abus-touch-57-45",
+    "candados-elinksmart-modelos-gamas"
+  ]
+}
