@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelPadlockScrollFilm from "@/components/home/RavelPadlockScrollFilm";
 import RavelPadlockShowcaseSection from "@/components/home/RavelPadlockShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import PadlockInteractiveSelector from "@/components/PadlockInteractiveSelector";
 
 export const revalidate = 86400;
@@ -106,6 +107,9 @@ export default function HomePage() {
           <PadlockInteractiveSelector publishedSlugs={publishedSlugs} />
         </div>
       </section>
+
+      {/* 3b. Live Amazon ES Showcase (Strict Hybrid Mode, 4 Flagship Models) */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 4. Featured Transactional Visual Gallery (Strictly ONLY the 20 WebP < 100 KB articles) */}
       {featuredWithPhotos.length > 0 && (

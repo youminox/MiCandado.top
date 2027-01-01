@@ -89,6 +89,7 @@ export default function ClientEffects() {
       if (!target || typeof target.closest !== "function") return;
       const anchor = target.closest("a[href]") as HTMLAnchorElement | null;
       if (!anchor || !anchor.href) return;
+      if (anchor.hasAttribute("data-skip-global-track")) return;
 
       try {
         const parsed = new URL(anchor.href);

@@ -745,8 +745,8 @@ export default function PadlockInteractiveSelector({
                     </span>
                     <h3 className="mt-1.5 text-base font-black text-[#100d0c]">{lock.name}</h3>
                   </div>
-                  <span className="shrink-0 rounded-full bg-[#0a2a9c]/10 px-2.5 py-0.5 font-mono text-[11px] font-bold text-[#0a2a9c]">
-                    {lock.priceRange}
+                  <span className="shrink-0 rounded-full bg-[#0a2a9c]/10 px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#0a2a9c]">
+                    {lock.material.split("+")[0].trim()}
                   </span>
                 </div>
                 <p className="mt-1.5 font-mono text-[11px] font-bold text-[#7a4a00]">
